@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-28T15:53:13.014Z",
-  "status": "healthy",
+  "timestamp": "2026-11-29T15:55:36.817Z",
+  "status": "degraded",
   "sources": {
     "gnews": {
       "ok": false,
@@ -9,12 +9,12 @@
     },
     "newsapi": {
       "ok": true,
-      "count": 71,
+      "count": 73,
       "error": null
     },
     "googlenews": {
       "ok": true,
-      "count": 128,
+      "count": 120,
       "error": null
     },
     "rss": {
@@ -22,12 +22,12 @@
       "feeds": {
         "ThisDay": {
           "ok": true,
-          "count": 3,
+          "count": 5,
           "error": null
         },
         "Premium Times": {
           "ok": true,
-          "count": 1,
+          "count": 0,
           "error": null
         },
         "BusinessDay": {
@@ -37,7 +37,7 @@
         },
         "Nairametrics": {
           "ok": true,
-          "count": 3,
+          "count": 2,
           "error": null
         },
         "Daily Trust": {
@@ -79,14 +79,14 @@
     }
   },
   "counts": {
-    "raw": 230,
-    "filtered": 8,
-    "analyzed": 8,
-    "aiFallbacks": 0
+    "raw": 224,
+    "filtered": 5,
+    "analyzed": 2,
+    "aiFallbacks": 2
   },
   "synthesis": {
     "ok": true,
-    "themes": 4
+    "themes": 2
   },
   "email": {
     "sent": true
@@ -94,6 +94,7 @@
   "pipelineGate": false,
   "warnings": [
     "Sources down: RSS Estate Intel (HTTP 403); RSS Guardian Nigeria (Property) (HTTP 403)",
-    "Note: GNews (0 articles) — known issue, excluded from down-count"
+    "Note: GNews (0 articles) — known issue, excluded from down-count",
+    "100% of articles had no AI summary."
   ]
 }

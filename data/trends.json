@@ -1,95 +1,26 @@
 {
   "7day": {
-    "articleCount": 8,
+    "articleCount": 2,
     "sentimentBreakdown": {
-      "bullish": 3,
-      "neutral": 4,
-      "bearish": 1
+      "neutral": 2
     },
-    "topTopics": [
-      {
-        "topic": "high-yield financing",
-        "count": 1
-      },
-      {
-        "topic": "non-interest commercial paper",
-        "count": 1
-      },
-      {
-        "topic": "investor appetite",
-        "count": 1
-      },
-      {
-        "topic": "Lagos real estate",
-        "count": 1
-      },
-      {
-        "topic": "capital markets",
-        "count": 1
-      }
-    ],
+    "topTopics": [],
     "averageSentiment": "neutral"
   },
   "30day": {
-    "articleCount": 8,
+    "articleCount": 2,
     "sentimentBreakdown": {
-      "bullish": 3,
-      "neutral": 4,
-      "bearish": 1
+      "neutral": 2
     },
-    "topTopics": [
-      {
-        "topic": "high-yield financing",
-        "count": 1
-      },
-      {
-        "topic": "non-interest commercial paper",
-        "count": 1
-      },
-      {
-        "topic": "investor appetite",
-        "count": 1
-      },
-      {
-        "topic": "Lagos real estate",
-        "count": 1
-      },
-      {
-        "topic": "capital markets",
-        "count": 1
-      }
-    ],
+    "topTopics": [],
     "averageSentiment": "neutral"
   },
   "90day": {
-    "articleCount": 8,
+    "articleCount": 2,
     "sentimentBreakdown": {
-      "bullish": 3,
-      "neutral": 4,
-      "bearish": 1
+      "neutral": 2
     },
-    "topTopics": [
-      {
-        "topic": "high-yield financing",
-        "count": 1
-      },
-      {
-        "topic": "non-interest commercial paper",
-        "count": 1
-      },
-      {
-        "topic": "investor appetite",
-        "count": 1
-      },
-      {
-        "topic": "Lagos real estate",
-        "count": 1
-      },
-      {
-        "topic": "capital markets",
-        "count": 1
-      }
-    ],
+    "topTopics": [],
     "averageSentiment": "neutral"
   }
 }

@@ -4813,6 +4813,15 @@
           "count": 1
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "articleCount": 2,
+      "sentimentBreakdown": {
+        "neutral": 2
+      },
+      "averageSentiment": "neutral",
+      "topTopics": []
     }
   ]
 }

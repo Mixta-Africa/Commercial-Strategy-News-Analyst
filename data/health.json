@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T15:55:36.817Z",
+  "timestamp": "2026-11-30T19:48:34.296Z",
   "status": "degraded",
   "sources": {
     "gnews": {
@@ -9,16 +9,16 @@
     },
     "newsapi": {
       "ok": true,
-      "count": 73,
+      "count": 72,
       "error": null
     },
     "googlenews": {
       "ok": true,
-      "count": 120,
+      "count": 128,
       "error": null
     },
     "rss": {
-      "total": 31,
+      "total": 32,
       "feeds": {
         "ThisDay": {
           "ok": true,
@@ -27,7 +27,7 @@
         },
         "Premium Times": {
           "ok": true,
-          "count": 0,
+          "count": 1,
           "error": null
         },
         "BusinessDay": {
@@ -37,12 +37,12 @@
         },
         "Nairametrics": {
           "ok": true,
-          "count": 2,
+          "count": 6,
           "error": null
         },
         "Daily Trust": {
           "ok": true,
-          "count": 4,
+          "count": 0,
           "error": null
         },
         "The Punch (Business)": {
@@ -79,14 +79,14 @@
     }
   },
   "counts": {
-    "raw": 224,
-    "filtered": 5,
-    "analyzed": 2,
+    "raw": 232,
+    "filtered": 15,
+    "analyzed": 15,
     "aiFallbacks": 2
   },
   "synthesis": {
-    "ok": true,
-    "themes": 2
+    "ok": false,
+    "themes": 0
   },
   "email": {
     "sent": true
@@ -95,6 +95,6 @@
   "warnings": [
     "Sources down: RSS Estate Intel (HTTP 403); RSS Guardian Nigeria (Property) (HTTP 403)",
     "Note: GNews (0 articles) — known issue, excluded from down-count",
-    "100% of articles had no AI summary."
+    "Executive briefing failed to generate (digest fell back to article list)."
   ]
 }

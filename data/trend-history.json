@@ -4822,6 +4822,37 @@
       },
       "averageSentiment": "neutral",
       "topTopics": []
+    },
+    {
+      "date": "2026-11-30",
+      "articleCount": 15,
+      "sentimentBreakdown": {
+        "neutral": 8,
+        "bullish": 7
+      },
+      "averageSentiment": "neutral",
+      "topTopics": [
+        {
+          "topic": "investment",
+          "count": 2
+        },
+        {
+          "topic": "real‑estate",
+          "count": 2
+        },
+        {
+          "topic": "Lagos real estate",
+          "count": 2
+        },
+        {
+          "topic": "Lagos housing",
+          "count": 2
+        },
+        {
+          "topic": "affordable housing",
+          "count": 2
+        }
+      ]
     }
   ]
 }

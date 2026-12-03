@@ -4885,6 +4885,38 @@
           "count": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "articleCount": 13,
+      "sentimentBreakdown": {
+        "bearish": 5,
+        "bullish": 3,
+        "neutral": 5
+      },
+      "averageSentiment": "bearish",
+      "topTopics": [
+        {
+          "topic": "infrastructure",
+          "count": 4
+        },
+        {
+          "topic": "Lagos real estate",
+          "count": 3
+        },
+        {
+          "topic": "land grabbing",
+          "count": 1
+        },
+        {
+          "topic": "property fraud",
+          "count": 1
+        },
+        {
+          "topic": "regulatory crackdown",
+          "count": 1
+        }
+      ]
     }
   ]
 }

@@ -4917,6 +4917,38 @@
           "count": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "articleCount": 15,
+      "sentimentBreakdown": {
+        "bearish": 3,
+        "neutral": 6,
+        "bullish": 6
+      },
+      "averageSentiment": "neutral",
+      "topTopics": [
+        {
+          "topic": "Lagos real estate",
+          "count": 4
+        },
+        {
+          "topic": "housing deficit",
+          "count": 2
+        },
+        {
+          "topic": "fraud allegations",
+          "count": 2
+        },
+        {
+          "topic": "project delays",
+          "count": 2
+        },
+        {
+          "topic": "mixed‑use",
+          "count": 2
+        }
+      ]
     }
   ]
 }

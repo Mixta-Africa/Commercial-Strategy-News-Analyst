@@ -4949,6 +4949,38 @@
           "count": 2
         }
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "articleCount": 12,
+      "sentimentBreakdown": {
+        "bullish": 4,
+        "neutral": 7,
+        "bearish": 1
+      },
+      "averageSentiment": "neutral",
+      "topTopics": [
+        {
+          "topic": "Lagos-real-estate",
+          "count": 2
+        },
+        {
+          "topic": "REIT",
+          "count": 1
+        },
+        {
+          "topic": "capital-raising",
+          "count": 1
+        },
+        {
+          "topic": "investor-confidence",
+          "count": 1
+        },
+        {
+          "topic": "environmental compliance",
+          "count": 1
+        }
+      ]
     }
   ]
 }

@@ -4981,6 +4981,37 @@
           "count": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "articleCount": 4,
+      "sentimentBreakdown": {
+        "bullish": 1,
+        "neutral": 3
+      },
+      "averageSentiment": "neutral",
+      "topTopics": [
+        {
+          "topic": "trust",
+          "count": 2
+        },
+        {
+          "topic": "homeownership",
+          "count": 1
+        },
+        {
+          "topic": "community planning",
+          "count": 1
+        },
+        {
+          "topic": "delivery",
+          "count": 1
+        },
+        {
+          "topic": "residential development",
+          "count": 1
+        }
+      ]
     }
   ]
 }

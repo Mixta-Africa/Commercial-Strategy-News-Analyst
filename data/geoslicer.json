@@ -1,32 +1,14 @@
 {
-  "generatedAt": "2026-12-06T16:04:08.447Z",
-  "total": 106,
+  "generatedAt": "2026-12-07T20:25:32.769Z",
+  "total": 107,
   "byScope": {
-    "global": 21,
-    "africa": 45,
-    "nigeria": 23,
+    "global": 20,
+    "africa": 48,
+    "nigeria": 22,
     "lagos": 17
   },
   "aiSentimentApplied": false,
   "articles": [
-    {
-      "title": "Real estate: The Red Thread – Alternatives",
-      "description": "Real estate: The Red Thread – Alternatives&nbsp;&nbsp;UBS",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONHMtZTlLclBITFRGOUhBZmNTR05ndFhXbHczMGlfeUJZVUlKOXkwMklwbWxNVTM3RzVOQUd0QXh1dXJGOWpTRE1YVUk4UnZwTDFlUlQwSlMxQ1VCYmxyQlYyM1JUUzBjTmZVLVcwX2l1MnY3aWxYWjRTd2xlSTJaLVJHUnk4Q3ZwaUFmWDhPR1pvRGhPS3JLUU4yRVZnTi1fRkNFdGpRYmhMaXZsQXBycGo1NDAzUnoyWlcydmdtWmI2b1hEZVFCR0Q1QVlUMzM2b2ZWa2s3SjFuQWlRS1kwdmtaWTJOeWZBd01nTXFyQ1dNQTI2RFE?oc=5",
-      "source": "UBS",
-      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "geoScope": "global",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Fidelity International Real Estate Fund Q3 2026 Commentary (FIREX)",
-      "description": "Fidelity International Real Estate Fund Q3 2026 Commentary (FIREX)&nbsp;&nbsp;Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVXFvXzUwZ2ptYUZHcUFDOHdSa1JGb1cwazM4T0hJMmlERUs1Y2h3dDk1aEFSUVVNSnFIVzZMQXdBQ3IxV3dQLWhUQ1lWRGthcE54dEpNYlZ0bTE3MG5rYUtZMlBzWDdweXlUZWtTaEJKZmRNSUVOcUhSSF9hZVpRejZVVEZZeUJueHVqcHNvYzlibUV4SW1MQk1UQ09VMVhw?oc=5",
-      "source": "Seeking Alpha",
-      "publishedAt": "Thu, 03 Dec 2026 06:25:00 GMT",
-      "geoScope": "global",
-      "sentiment": "neutral"
-    },
     {
       "title": "Global real estate outlook mid-year update",
       "description": "Global real estate outlook mid-year update&nbsp;&nbsp;JLL",
@@ -37,11 +19,11 @@
       "sentiment": "neutral"
     },
     {
-      "title": "Global Real Estate Rebounded and Outperformed in October as North America Leads",
-      "description": "Global Real Estate Rebounded and Outperformed in October as North America Leads&nbsp;&nbsp;Nareit",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNHhLS3hXZDNYb2ttVE95TE14anh6U1gtQzUzVE40SUhDLUhTMW1wWklXSU5nbGJFd2l4bDYySFZ3VzZsT0hmbC1UZDc1VWkzY3p6QlN5MjBPdFNSdmtfWkg0RXkzWm5BdnpJM3NGd0QxZDRFd2lHekViUHEtcnpJb290UUx6cV9XUEpOWGNQNGh3Q1RkVUx3QVM5TlQ3Yy1NS2FuS1hUOU1sVktrXzkxdGF6NkZOcnM?oc=5",
-      "source": "Nareit",
-      "publishedAt": "Wed, 11 Nov 2026 16:14:46 GMT",
+      "title": "Global real estate outlook – Edition December 2026",
+      "description": "Global real estate outlook – Edition December 2026&nbsp;&nbsp;UBS",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZ2dURzNOSE5vZDZjTllDWXI2TVNFdENOS0R5QnlvdlRzdEY3c1RBbjJWTDlEdE9ZYUNTUDVHTFNjWm9vaXg1Ny1IN3BkREhnbTZkUUVIUGxBcG5JSGhXbm1pcl9BQ2ZkcmItQTJ0dDN5SUxYcVdHTXJhaEF5eERlYWN0NGtjNC0xMnZDR3VFMTVZWmF6WkpfeHZlWllHcmV4R3JRYXVEYzVGWlgtSU9yZmxoX0tIel9DRWFEaW5ueVdWZmpmVHFoMXpNUFh5bDQ5WWRrSkpZSmNjaEFMN19fQ3AxVmxuS2MtYktwRnFkTGczLUpMdWJWTjJkNnE2Z3M?oc=5",
+      "source": "UBS",
+      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
       "geoScope": "global",
       "sentiment": "neutral"
     },
@@ -55,11 +37,29 @@
       "sentiment": "neutral"
     },
     {
-      "title": "Real Estate Market Transparency Determines Where Global Capital Goes",
-      "description": "Real Estate Market Transparency Determines Where Global Capital Goes&nbsp;&nbsp;Propmodo",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONHUzSDVfWU14NU9ESEo4Mldfd3dSTEhORG03LVJsa2RNdnpqV0k3a25Zc01FOUwtRHBHSUJETXhtZTJVaHJ3Q0dYVnIxTEdqX2hMQzRvVUFDUkgzZlE1SlVwYjM1NERUSUhtcDN0eElKUjVMZDQ4V2dFM2lyVDRZSWdMeWpFQjhkRlBnZ3ppTmJPNDVJ?oc=5",
-      "source": "Propmodo",
-      "publishedAt": "Sun, 15 Nov 2026 08:00:00 GMT",
+      "title": "Fidelity International Real Estate Fund Q3 2026 Commentary (FIREX)",
+      "description": "Fidelity International Real Estate Fund Q3 2026 Commentary (FIREX)&nbsp;&nbsp;Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVXFvXzUwZ2ptYUZHcUFDOHdSa1JGb1cwazM4T0hJMmlERUs1Y2h3dDk1aEFSUVVNSnFIVzZMQXdBQ3IxV3dQLWhUQ1lWRGthcE54dEpNYlZ0bTE3MG5rYUtZMlBzWDdweXlUZWtTaEJKZmRNSUVOcUhSSF9hZVpRejZVVEZZeUJueHVqcHNvYzlibUV4SW1MQk1UQ09VMVhw?oc=5",
+      "source": "Seeking Alpha",
+      "publishedAt": "Thu, 03 Dec 2026 06:25:00 GMT",
+      "geoScope": "global",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Hye Springs Ranch, Shovel-Ready Residential Development Along Texas Hill Country Wine Trail Hits Market with Hilco Real Estate, LLC",
+      "description": "Hye Springs Ranch, Shovel-Ready Residential Development Along Texas Hill Country Wine Trail Hits Market with Hilco Real Estate, LLC&nbsp;&nbsp;PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQN2VFS01pVE1FbFI5NG1iR3lTUjF1TkdjMTdRcy1KazNRb1k0UnQ1Z2o0ajRxVWtHUHhucncwVlZYMjg4b283X2tkRnFMVXQ5MHFpMUJ1SmdCaThfNzlKSXk4clpkVXFwODFtNXNLS1JJRWpSTEtWX0kxeFk4R04wUW5NVE5FTWpWN2g1U1BwYVhjdzZnMGFkTGh0dXBwT2FUdTNVZlNPZ19kd3JkSU45eXFPb3VsWXJpNnhVV1VKMmFSNDk2cjNka2ZxM1k5bHVfb2JXazdIbjRNX1ZmR0o2SlkzQlVLUmNwaTlBd2V3RFlXaUpoYW9IcDltYUtvbmlwMUNEWXg3S0tTcUpHLTVySGpmZw?oc=5",
+      "source": "PR Newswire",
+      "publishedAt": "Mon, 07 Dec 2026 15:15:00 GMT",
+      "geoScope": "global",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Real estate builds on new terrain",
+      "description": "Real estate builds on new terrain&nbsp;&nbsp;McKinsey & Company",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYVdwWTNRZEV6OXpxQXRzT0l5UGNIQjNpVnlnaHA0MmJaTFlxaVlmcVNCZ2lKMHN5TkZXMUp6RUtJZW9Cc2xTRnJxOEhUdlc3bUdwWk1CWm51anlydUJuZXJERExyX1RoWFFrcjVJQTA1ZU50SDMyRU5nRnpMc1J3UVlWd1kxbWpEU1VMZzF4SDlSLTM4UDAzbzk0VFVCV1hUSlM0ano2TWc5UQ?oc=5",
+      "source": "McKinsey & Company",
+      "publishedAt": "Tue, 10 Mar 2026 07:00:00 GMT",
       "geoScope": "global",
       "sentiment": "neutral"
     },
@@ -82,6 +82,15 @@
       "sentiment": "neutral"
     },
     {
+      "title": "2026 commercial real estate outlook",
+      "description": "2026 commercial real estate outlook&nbsp;&nbsp;J.P. Morgan",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZFBNZzlWMTZyazM5WjlqenUzT1MtRUFMYTI0bWRuUVFWR1dYZEZ6RU9MV3J2WE9wN1V5SjR1Rmwxb2ttTkRNMVR6aElFdGZCS0JmdFRJQ3lId0ZIUnNCSi1femczWnRtYlVnekpPNmN1MHkwYi1UVXFCYmZFaEt3bmttaldnWDV0WUxZVllWcEZqYnRFVjJRWUtjUUZHMzA?oc=5",
+      "source": "J.P. Morgan",
+      "publishedAt": "Tue, 06 Jan 2026 08:00:00 GMT",
+      "geoScope": "global",
+      "sentiment": "neutral"
+    },
+    {
       "title": "Emerging Trends 2027: Get Ready to ‘Work for It’",
       "description": "Emerging Trends 2027: Get Ready to ‘Work for It’&nbsp;&nbsp;CommercialSearch",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVHlUQktzREFwc1JxODhPdFhzM1VRR05nYVktMGx6UHcyaGZVc3hGMVBSck1Yd2pnVUJxNTVDcmZYUVJBYXVzVVd6TWtmSXA0Yk1lbUdxTWJmTkdCQ1EtR1pQN2tpeUZ2NFVXWnRndXN2bjl1TlFteW9YUmNwWUFZcldNZkJLRzF5bk04RA?oc=5",
@@ -91,11 +100,11 @@
       "sentiment": "neutral"
     },
     {
-      "title": "2026 commercial real estate outlook",
-      "description": "2026 commercial real estate outlook&nbsp;&nbsp;J.P. Morgan",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZFBNZzlWMTZyazM5WjlqenUzT1MtRUFMYTI0bWRuUVFWR1dYZEZ6RU9MV3J2WE9wN1V5SjR1Rmwxb2ttTkRNMVR6aElFdGZCS0JmdFRJQ3lId0ZIUnNCSi1femczWnRtYlVnekpPNmN1MHkwYi1UVXFCYmZFaEt3bmttaldnWDV0WUxZVllWcEZqYnRFVjJRWUtjUUZHMzA?oc=5",
-      "source": "J.P. Morgan",
-      "publishedAt": "Tue, 06 Jan 2026 08:00:00 GMT",
+      "title": "The Best REITs to Buy for 2027",
+      "description": "The Best REITs to Buy for 2027&nbsp;&nbsp;Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KMTFmVzh2Yk5WemxQdUZpck9haktvNnptRUQyVzVQQmtsRXNtOEtpUzBpZ2RWbFE1dE1vUVhUQU53RUJhOUJkYm5CaTRzanc1SC0xU3R6S0ExZ1RISXc?oc=5",
+      "source": "Morningstar",
+      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
       "geoScope": "global",
       "sentiment": "neutral"
     },
@@ -127,15 +136,6 @@
       "sentiment": "neutral"
     },
     {
-      "title": "H&R Real Estate Investment Trust (TSX:HR.UN): Distribution Reinstatement and Portfolio Restructuring Shape Investment Outlook",
-      "description": "H&R Real Estate Investment Trust (TSX:HR.UN): Distribution Reinstatement and Portfolio Restructuring Shape Investment Outlook&nbsp;&nbsp;kalkine.ca",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZFJ1SGw5M1pTNGc2SnhLZGNHOUZhVFI3ZlVDdGs5bW5UeFVMTTRuWHdEeEZSYjI0M2VwNVNiSzRJRW1pbnJwQ3NQQzVRYkNxUzRPN0wwbHlXRXVIVHBMVENTWnNIR1pxdTJSNmwteXZXLUJmODZrRGFlOGJNcXpZRWxiVllhZmVLel9DNVVfeEJkRmw0V1JlbHZRRXlKYWo5QkdsQkM1YUNMYmZwa0FZcFBLRmpIZnRyTDFrc0daZUYydTNPLTV5T0xqWllsSEJLYnYyQ2M3WHRXWVk2UXJZd29tbkx4dlA4ZjNz?oc=5",
-      "source": "kalkine.ca",
-      "publishedAt": "Wed, 02 Dec 2026 12:56:00 GMT",
-      "geoScope": "global",
-      "sentiment": "neutral"
-    },
-    {
       "title": "5 Best Housing Stocks for 2026 and How to Invest",
       "description": "5 Best Housing Stocks for 2026 and How to Invest&nbsp;&nbsp;The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNWNEVElITXRULTNvdzNHTUdZUllFR3lqN0tqRnZFT1ZCZEpKX2RpNzFQM2Z4RHo1d256YWJGZVAtbk9LT3JIT2Q5ZEpyQnNNVnhGd21ReXkxLWVXVDZ4SzFpOUdveElqYk1TNG1hTFZEX0VVNUpJNC1WSjI3MXB1MWVJWUpPOXBFVnJJM0RHM0NMVXRaejVuT0RkR3Z5UVNsZE5oUWJPb2lIdw?oc=5",
@@ -145,20 +145,11 @@
       "sentiment": "neutral"
     },
     {
-      "title": "India REIT Market Report 2026 & InvIT Outlook",
-      "description": "India REIT Market Report 2026 & InvIT Outlook&nbsp;&nbsp;Colliers",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOGFzWUJPYXBGRkZlZW1YOEdUclpVOGhpbUpzWm5WanRIMmhfVTJkdU9NVFhVV3J6TmJRdjlMcWI3amc0UmhVMFFTczRRbGhaRWR5N3d6S1lXM1VGUl8zVTBSLTNKNlhaa2ZZMTBFcF94MEtDYVVSbk5XWm9OMjY3RFhReWVEbXYxMHhMeUxR?oc=5",
-      "source": "Colliers",
-      "publishedAt": "Thu, 18 Jun 2026 07:00:00 GMT",
-      "geoScope": "global",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Global real estate outlook – Edition December 2026",
-      "description": "Global real estate outlook – Edition December 2026&nbsp;&nbsp;UBS",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOd2xkVGRaam1wd0JXZHRMd1dpUVRXMmZ5ZkNodFFPSGVZX1lsUXFuUU0xR2NyeklvcUV3NWxLY1BhZWtrWjk2SE1VZEJsWl9wOXl0NWJWNzNEYTNfVXN6X1NCUl9Eel9oX0xjN0N3ZEZYOFJzR2x2R09EbGcyc2lMclFSMEROX1hoeVlPS25PVmNxZkVmTy1RYjQwRkxpNXdCYnNkdS1MeXY5VTEwU2RxZ01WOTctem41amFhRmdfZThEaGFWcXVURU83RUtQaVlDaF92YlZUUTZWcUNEejBTR0JSSVFpVVIxaFhGN0k4bzQzdEVwMjdCNzZuYUY4dDhjMUVOTA?oc=5",
-      "source": "UBS",
-      "publishedAt": "Thu, 03 Dec 2026 07:18:45 GMT",
+      "title": "Flagship Communities REIT Stock Falls 2.17%: Interest Rate Pressure and Real Estate Market Risks Weigh on TSX:MHC.U Sentiment",
+      "description": "Flagship Communities REIT Stock Falls 2.17%: Interest Rate Pressure and Real Estate Market Risks Weigh on TSX:MHC.U Sentiment&nbsp;&nbsp;kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMHJva0lhaE5tUkNkTDZJQlZFWV9vc0dmOXNRTGU4cE5QSjkyT3AxSWdibDRoNTZmc3BVc2RLbzVteFl3eTVmUnJmdU15YURyN2p1aWw1YVhEZXBYOVAtZURzcDladjZ0VzAwX3RqLXNZdXQteE9tYnh6bENTUjY1RjdlU3ZIUFBObk5qX2Vlalh5YXNqZUVfbHJMZ1RYOWY1T1pGRFJ3eVQ1aGs1TDNBeXg0ZWhxdXdGWnZVQ1I0ZVhFTTNhN3h6TUhNblBfc3diRTBtWVo4bG1zYTBwaU1sbWw5Zm9VNE8wMmh5UQ?oc=5",
+      "source": "kalkine.ca",
+      "publishedAt": "Fri, 28 Aug 2026 07:00:00 GMT",
       "geoScope": "global",
       "sentiment": "neutral"
     },
@@ -166,6 +157,15 @@
       "title": "France's Residential Property Market Analysis 2026",
       "description": "France's Residential Property Market Analysis 2026&nbsp;&nbsp;Global Property Guide",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSY0ZPX0Fld0ZRSXVBWURNRHFZVWdhdGZlaXhtZGgtX1pXMmowX2k2REYxSGp5aTFkeXNrdklNSnc0TVpqM2FwdHIyUjBQX0FkSXBfaFM2VlVINDFtaHZUTWdvSGRkd0Y2NHB6V3RKaUM?oc=5",
+      "source": "Global Property Guide",
+      "publishedAt": "Tue, 01 Sep 2026 07:00:00 GMT",
+      "geoScope": "global",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "The Netherlands’ Residential Property Market Analysis 2026",
+      "description": "The Netherlands’ Residential Property Market Analysis 2026&nbsp;&nbsp;Global Property Guide",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IU0lucVg2WWt5NE9EUGdidUcyZ09neU56d3JpWmc0NmFDVkppckJmemEzSWJsWnlYeDlTOTU4ZUp0MXNSc2x2bjQ3NG93X3ZZZ0dWNW5jMXdqcUNZclJRM1ZnS0xxWGFTdE5iMEhFckJEMXRibDdR?oc=5",
       "source": "Global Property Guide",
       "publishedAt": "Tue, 01 Sep 2026 07:00:00 GMT",
       "geoScope": "global",
@@ -181,15 +181,6 @@
       "sentiment": "neutral"
     },
     {
-      "title": "The Netherlands’ Residential Property Market Analysis 2026",
-      "description": "The Netherlands’ Residential Property Market Analysis 2026&nbsp;&nbsp;Global Property Guide",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9IU0lucVg2WWt5NE9EUGdidUcyZ09neU56d3JpWmc0NmFDVkppckJmemEzSWJsWnlYeDlTOTU4ZUp0MXNSc2x2bjQ3NG93X3ZZZ0dWNW5jMXdqcUNZclJRM1ZnS0xxWGFTdE5iMEhFckJEMXRibDdR?oc=5",
-      "source": "Global Property Guide",
-      "publishedAt": "Tue, 01 Sep 2026 07:00:00 GMT",
-      "geoScope": "global",
-      "sentiment": "neutral"
-    },
-    {
       "title": "Ranked: Real Estate Returns Across 57 Countries Since 2008",
       "description": "Ranked: Real Estate Returns Across 57 Countries Since 2008&nbsp;&nbsp;Visual Capitalist",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMy1qbVJkdG5IWFIxRlF3SFktaWQ4aGR2Q3IxZnlrRFVMVldVZVdJcFdobmJSZTlMbmpPT2JybnN4TjBlRjA5WmtXemxuNFJzai1rekUtVHR0Rk5EVjNReFpRWVBMdVdiS2JxWG1BTFBtM0luVVNVNEVtUWxpOVhjbWdrUThPUU5Sbnp1OHI0b0xwRVJtSjQ4TzB3?oc=5",
@@ -199,20 +190,38 @@
       "sentiment": "neutral"
     },
     {
-      "title": "Nelson Mandela Square, Sandton City among prime Johannesburg properties to be sold by South African insurance giant in $823 million deal",
-      "description": "Nelson Mandela Square, Sandton City among prime Johannesburg properties to be sold by South African insurance giant in $823 million deal&nbsp;&nbsp;Business Insider Africa",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT250SHVBUkJENHo3VTNkbFltd0taYkxQUkZpbm5yQlVjTy00dmxUTTVWdmxjY1JwUTE5dzZkbDNQSGRQSXNwY182NXVIVEl1a0hjLWMtX01PZTlScU1DODczTk5mTUNrSF81RWV2WEZVNlZMejBUTS1qUHRhS19FNWdWQjFGRGR3X1BGNjFTa0YwZjg3dXR0NzhpSXJWZTBzM01HaERQZUNvN1RlcmkyRkVtMDh1SXJGamhuUTFucWZRZ0JLZlppWW1YZTV2NTRQNzFHT0xYbk4?oc=5",
+      "title": "Egyptian property tycoon advances plan to build 17.5 million-square-metre economic city in oil-rich Iraq a day after $1 billion hotel deal",
+      "description": "Egyptian property tycoon advances plan to build 17.5 million-square-metre economic city in oil-rich Iraq a day after $1 billion hotel deal&nbsp;&nbsp;Business Insider Africa",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa1hJcURHaF9qWGdCYWIzc2E2OVFwc0J4b1lsVzJIUmxlQW54QzM4dlRKOGVwYVp6c2V6RlI1TktUSmNVSFduSkJQS0Z5VkZhU0FYY1VRM1hlWjBlblM2SUJPdEpUMzBIamFKUy1YWVdUWDB1V01CV0VKeVlxYUdfWWFDZFZVa1hSMkZhUW15bExocGxSWHNQTURLWVRaTnNlUVhUU1VEREVKY0x2dXNfajg3V2RaRDlINVd5T2RmVk1Gbk9PRmYwdTlCUm1rN1JyMnlOZA?oc=5",
       "source": "Business Insider Africa",
-      "publishedAt": "Thu, 03 Dec 2026 17:25:02 GMT",
+      "publishedAt": "Mon, 07 Dec 2026 12:48:15 GMT",
       "geoScope": "africa",
       "sentiment": "neutral"
     },
     {
-      "title": "Al Salem Holding, Bokra to launch Sharia-compliant real estate investment fund",
-      "description": "Al Salem Holding, Bokra to launch Sharia-compliant real estate investment fund&nbsp;&nbsp;Dailynewsegypt",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUzNZeTlhYzhLZ1JneXRLYjhrelk4bmRzbWt3Tmk2ay12Q3hQUlE1RVJ0R3JPcHFmZ3lLNWtad3BNNHVQODY0anNJdjdCQ0RCTXpVQjBOMnppUXdWcGNCdE83b09kVmZUel9KdXVqQW80ekhjRjRZY3JnaHQwRVBkY3FuVzRKX1RPdlhWYjVMZW4wTlN1VDMzTGd5OFNzbDdnaW9RdTZpZ0JYZkc2U0phTWxsam1jYVU?oc=5",
-      "source": "Dailynewsegypt",
-      "publishedAt": "Sun, 22 Nov 2026 08:00:00 GMT",
+      "title": "Best Places to Invest in Real Estate: Rental Yields Compared",
+      "description": "Best Places to Invest in Real Estate: Rental Yields Compared&nbsp;&nbsp;Global Property Guide",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40WG83a3BpMk1ldlFyRXhlb3JzbnFWZWZEVmpidF9Hb1FMZW1Ua3hsME82OWx4SjlaM2I2SzB2SjVtVGRRanIyZmw5R3ZKazFxal9tc2c2cG1ERjBxWkE4aHlMSQ?oc=5",
+      "source": "Global Property Guide",
+      "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "geoScope": "africa",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Accelerate Property Fund reports headline loss per share of 2.16 cents for six months",
+      "description": "Accelerate Property Fund reports headline loss per share of 2.16 cents for six months&nbsp;&nbsp;PropNewsTime",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ2Y5cGdROFQ2dk9KcFpUZ0kwR1UyUHVnaEhLa3BMSWt2dWpJTU4zNDBKdktFLVB3akEzQTJ5NnI4dTR3ZU0tS2kyeUwyN1M5TGR0d1ZRdmFPYS1mUDdsOWYzWktNa2ZGZkdmaHNxYnhVaWsxZmxQQUNNU0F2VXVjNUwweVRzYkoySV9Oclg1c182UV8tQ3pNZUlzWnNvR0ZHY09pTi0xbzJPa0MxVUs0WlhiR0l3MkJpUjBqMHJfOFQyaEZjMWJHU2MtOTdUeVNMTGlJ?oc=5",
+      "source": "PropNewsTime",
+      "publishedAt": "Mon, 07 Dec 2026 14:17:51 GMT",
+      "geoScope": "africa",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Real estate investment and ESG: Regional perspectives and cross-border investment",
+      "description": "Real estate investment and ESG: Regional perspectives and cross-border investment&nbsp;&nbsp;Dentons",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ2ZOX1lsNHQzUUFsWEx0djIwSkhKTnVhNUo2a0c3UmRVVl8xWG5wWjFKZmNTc1NWSkI4S2pyR1VQODRTYjluSnBZaUZGOWtkbFBCTk9GRGdFTkUyS0VleDY5eVg3dWxIeFJzem82aXNxMnY1UWlhNXFyRTBjY3ZYbmppc2llNWEtZVlxcDN4N05QUQ?oc=5",
+      "source": "Dentons",
+      "publishedAt": "Thu, 11 Jun 2026 07:00:00 GMT",
       "geoScope": "africa",
       "sentiment": "neutral"
     },
@@ -226,29 +235,11 @@
       "sentiment": "neutral"
     },
     {
-      "title": "Standard Bank’s Liberty sells Sandton City, other properties for $823 million",
-      "description": "Standard Bank’s Liberty sells Sandton City, other properties for $823 million&nbsp;&nbsp;Businessfront",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ0oyRXYyb2dfeDliek9WMXdvaVpNNElhNm5faUx3ZlNYTEttelBnRTNOSnl3X1ZBMTd2V2hyQWQxLVpmOGM0aTJ5bnlnaUZuRVZIeHNIQ0hrU1daRE03MkJLRDhKQmpzSGZjLVRaamczU1FPQ1gyeVNmSWlMMUppa0I5enRKeUxIZUdKWEtRdWhWQnc?oc=5",
-      "source": "Businessfront",
-      "publishedAt": "Thu, 03 Dec 2026 12:24:32 GMT",
-      "geoScope": "africa",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Africa Real Estate Market Value grows to USD 17.6 trillion | Nigeria, Kenya and Ghana top the bill",
-      "description": "Africa Real Estate Market Value grows to USD 17.6 trillion | Nigeria, Kenya and Ghana top the bill&nbsp;&nbsp;The Tanzania Times",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNlVHd2Y2NS1qRXRITFZwVGpLOUNCbTNnVHVETmVqZVNnZzJyYWtBazJQcUNSZS1rdzNfR2VNVDBvb2NkTjVGcEN3NndRMlh6WmxWQklQZXdfYjJZdWI0RS1zbE9MV01VN1JVa3BJSjZYblJsMVdNZGtoYzRkLUF6RHhfZEVLSlFtdWdJR0dHNmtnd3k0NTZRUVJaY2FfTUtLWWdSb3hwSlg0ZnllYWVzM3JSYXhvQ2RseGxyLVNrYw?oc=5",
-      "source": "The Tanzania Times",
-      "publishedAt": "Thu, 20 Aug 2026 07:00:00 GMT",
-      "geoScope": "africa",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Standard Bank and Java Capital partner to build real estate advisory and co-investment platform",
-      "description": "Standard Bank and Java Capital partner to build real estate advisory and co-investment platform&nbsp;&nbsp;Africa Private Equity News",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQzZScjR6UHBOa0lsUER2UGJnMFBjdWpxbTA4QWJsV01qSWZlb1JhWmNzR3Zja1QwQkRoNTVRSTF4NDJQMk1jbU52Q3pNYm5JWWYtVUJPY3ZnUGRoNG90MWI2MGRjeV9EbUtEMGZVOUkydTA4SnhrM3J0cFdIaVNFZFZtZ0R4cjQ?oc=5",
-      "source": "Africa Private Equity News",
-      "publishedAt": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "title": "The Construction and Real Estate Digest with Daniel KONTIE: The UGEL–Rent Control dispute",
+      "description": "The Construction and Real Estate Digest with Daniel KONTIE: The UGEL–Rent Control dispute&nbsp;&nbsp;Business & Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcEh4UHlBZWdUakpBN0N3N0w0a3dQd0pCRFUwU28xVkxOQ3F5RXQweTJGVGRLVWxjaVBJdWtiZnlYbnczcVV6Q2wtalUzUUFfMDlsSnpub2lWUzV2b19XMVJtN05oelpiSE96MDhIYVYwM1diRHVmak1JS1V3d01tU2ZmZ09mNWFmR3RaS1RRLVpPbFBvX21xVC1heDFERllvb0ZlRDFORDVzQ2ZYeXlWbzlDbVlrMUtQdUlvaXlB?oc=5",
+      "source": "Business & Financial Times",
+      "publishedAt": "Mon, 07 Dec 2026 09:03:54 GMT",
       "geoScope": "africa",
       "sentiment": "neutral"
     },
@@ -262,6 +253,15 @@
       "sentiment": "neutral"
     },
     {
+      "title": "Africa Real Estate Market Value grows to USD 17.6 trillion | Nigeria, Kenya and Ghana top the bill",
+      "description": "Africa Real Estate Market Value grows to USD 17.6 trillion | Nigeria, Kenya and Ghana top the bill&nbsp;&nbsp;The Tanzania Times",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNlVHd2Y2NS1qRXRITFZwVGpLOUNCbTNnVHVETmVqZVNnZzJyYWtBazJQcUNSZS1rdzNfR2VNVDBvb2NkTjVGcEN3NndRMlh6WmxWQklQZXdfYjJZdWI0RS1zbE9MV01VN1JVa3BJSjZYblJsMVdNZGtoYzRkLUF6RHhfZEVLSlFtdWdJR0dHNmtnd3k0NTZRUVJaY2FfTUtLWWdSb3hwSlg0ZnllYWVzM3JSYXhvQ2RseGxyLVNrYw?oc=5",
+      "source": "The Tanzania Times",
+      "publishedAt": "Thu, 20 Aug 2026 07:00:00 GMT",
+      "geoScope": "africa",
+      "sentiment": "neutral"
+    },
+    {
       "title": "Africa’s property opportunity: Growth prospects, but certainty is scarce",
       "description": "Africa’s property opportunity: Growth prospects, but certainty is scarce&nbsp;&nbsp;Moneyweb",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUEg3VTh0Yy01RnZmNk5FV3hIX3FFUnRtcVVFVXRaUHdNTUFmbnVtN2NSZmdSaXN2V1VIbVFWdGJ4NmpCbzNLTlJQQnFwVGRhdEJGX2V0aGdvSEdRSWxJZGs5S3FmZnlIS3RoaXBTc1RHbnpQcXIyUk5yRTVrMVVVcFhnZGV1UkxkZ2xVRjlyeGs0eEZKdjlNQkVIN1NHWE85WERIYTh1WmhtdzJPV3NMQWF1SW1OUzA?oc=5",
@@ -271,11 +271,11 @@
       "sentiment": "neutral"
     },
     {
-      "title": "East Africa's property market splitting into three distinct stories",
-      "description": "East Africa's property market splitting into three distinct stories&nbsp;&nbsp;Daily Monitor",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ0JCaEVaVzVyTDROeDhtOGRIRzFRejlSRGJpVENXV3VHT1pJQkx1ajNrV3hpekwzYmFXMjZBU2k3MUU3R3luMXA4eHpnaGIzMWRTMFJZY2YweG5WUFE4RTRBNkhXNVo3Qkt6MVpJS1kySVhGbEFXVUdNaWh4Zzc2WkpqWi1UWUVMYm4wMFozWWpTUENUN2RudDlIdlNKU2tPbGRMaXZPWGVqZ0U3bWpPZnU1NzhwVFZ0OWdlajB5andlWXd6?oc=5",
-      "source": "Daily Monitor",
-      "publishedAt": "Tue, 04 Aug 2026 07:00:00 GMT",
+      "title": "Zanzibar’s luxury property boom attracts global investors, but…",
+      "description": "Zanzibar’s luxury property boom attracts global investors, but…&nbsp;&nbsp;Daily News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaGhCTHhaR2VBNTZlRkc2X2FqXy1PdGNUSnEySWYyWWlDSW5ud1JISS12ZG1kV1c4QTZDbmNGeGFPUmJ1YXFINHRWb0l4TTJqb0g4dzV5WlMtMFNrM1huZmFnaVZGaEVQQWEybmc0YUstbjBGbEprb013ZUxqMkFkc21VZDhEemxhSEZ1eUlnYkZ2VVE?oc=5",
+      "source": "Daily News",
+      "publishedAt": "Mon, 23 Nov 2026 07:36:52 GMT",
       "geoScope": "africa",
       "sentiment": "neutral"
     },
@@ -289,11 +289,11 @@
       "sentiment": "neutral"
     },
     {
-      "title": "Poor governance creates $12 billion property value gap between South Africa’s two biggest cities",
-      "description": "Poor governance creates $12 billion property value gap between South Africa’s two biggest cities&nbsp;&nbsp;Business Insider Africa",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdXRoU1dEV0NycllaTXRRWXhnUS1NbEg3TU9aM2lVUzZmN3otbEZYano4bjB3SmpaWDY4azFIM0hCbTVWQ2hGMHFPc3UwVEFRR21hOXJDVlpCcldPQ3JlN2VQWDUyR0c4MEZFZExSRWR1alB4VEc5VW9FdmQwbDZVMVdPUUxzVnM0SExDdVVWOUhWU0J6ZFlVc1poLW4zblBNTG5ZZkduNG9LdHliTlVEc24xd2tYLXlkY3VjMG93QVRTUFRQMUd5MjBLbE4weno0ODByU2FwM1hJQQ?oc=5",
-      "source": "Business Insider Africa",
-      "publishedAt": "Tue, 28 Jul 2026 07:00:00 GMT",
+      "title": "East Africa's property market splitting into three distinct stories",
+      "description": "East Africa's property market splitting into three distinct stories&nbsp;&nbsp;Daily Monitor",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ0JCaEVaVzVyTDROeDhtOGRIRzFRejlSRGJpVENXV3VHT1pJQkx1ajNrV3hpekwzYmFXMjZBU2k3MUU3R3luMXA4eHpnaGIzMWRTMFJZY2YweG5WUFE4RTRBNkhXNVo3Qkt6MVpJS1kySVhGbEFXVUdNaWh4Zzc2WkpqWi1UWUVMYm4wMFozWWpTUENUN2RudDlIdlNKU2tPbGRMaXZPWGVqZ0U3bWpPZnU1NzhwVFZ0OWdlajB5andlWXd6?oc=5",
+      "source": "Daily Monitor",
+      "publishedAt": "Tue, 04 Aug 2026 07:00:00 GMT",
       "geoScope": "africa",
       "sentiment": "neutral"
     },
@@ -316,20 +316,20 @@
       "sentiment": "neutral"
     },
     {
+      "title": "DCI Arrests Two Suspects in Ksh295 Million Nairobi Land Fraud Cases",
+      "description": "DCI Arrests Two Suspects in Ksh295 Million Nairobi Land Fraud Cases&nbsp;&nbsp;Kenyans.co.ke",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWlza1NmQ0xFVE13N2VnbkpIMHVLRV9temsydDB1N2x4SFFreWdHQXRsMF9kckhvTnF5aXV0N1dQc2NxRTNlOGYtZHRWR3RDYkVjcDdxZE9zMU1LRkE0aWRyX1ItUkxteEFzR0lXWHI5SVNiUDhQZ2hScXF5b3A4a19RYlU5bGd3MGVWaVRwd2NRa0FYQXE5VU9hMVROZw?oc=5",
+      "source": "Kenyans.co.ke",
+      "publishedAt": "Sun, 06 Dec 2026 06:04:14 GMT",
+      "geoScope": "africa",
+      "sentiment": "neutral"
+    },
+    {
       "title": "Investing back home: Why Kenyan real estate remains a smart long-term investment among Kenyans abroad",
       "description": "Investing back home: Why Kenyan real estate remains a smart long-term investment among Kenyans abroad&nbsp;&nbsp;The Kenyan Diaspora Media",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUmxPdWtlSDZVVC1uV1g2SXRzV1hfVFd6RUZ1TzhEbnFoUUkwUVVuVTJJREdpZXg2YUNneE5OMGhSOS1RQWk2ZnZNc0kwVG1ocjBCMmRGZzM3dE05NU90d2htM2ktVW9GZmJESU9leVB5d1lqbWd6bnBqR29FR2s4Vy04Ump0ZmpOYmRRMnBLNDFqM0ZFM0g4R1VRLXNJM0hxRWczVF9keHpXUTNCa0tnM3hXQ3JtcFpSZDEzTVlCN09HVGx5ekhLa21CTUUxbjlDa3lTV0xSNFJCdm8?oc=5",
       "source": "The Kenyan Diaspora Media",
       "publishedAt": "Tue, 10 Nov 2026 12:33:00 GMT",
-      "geoScope": "africa",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Value of building approvals in Nairobi rises Sh57bn to Sh187bn",
-      "description": "Value of building approvals in Nairobi rises Sh57bn to Sh187bn&nbsp;&nbsp;Capital FM Africa",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRzNIbnhRZGhpdU9RS2JRanJQV3pYV1F4Z25hd0tYV184MFdiNDE0UDBGMzFsQ2hvV1d3TGZtS2NyUG5LMEhGTGhHRy0tOFZZbnRLa2R4OWtWRkR2dll0ZXI4ZkNwUW8zekhtQkRtckluS3dmdkdoU2R6aU9QMnVkT0JjdlJ2M2VnRmg4TVRabDJaQQ?oc=5",
-      "source": "Capital FM Africa",
-      "publishedAt": "Mon, 30 Nov 2026 06:43:09 GMT",
       "geoScope": "africa",
       "sentiment": "neutral"
     },
@@ -343,29 +343,29 @@
       "sentiment": "neutral"
     },
     {
-      "title": "US Embassy Estate, Buffalo Mall for Sale in Debt Crunch",
-      "description": "US Embassy Estate, Buffalo Mall for Sale in Debt Crunch&nbsp;&nbsp;Construction Kenya",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83MWhMRnhvbW1fM1ZEaDd2UzNJRFJPT3c2SW1HeEtRaG9BekFZdHBSdWtKcW9MR2FRVG0xVzVFZG5lZzc1OENQM0lKdmlyUFVWYkhxS1JGX2FrRHVEamhOTzBSSTcwTTd3b2hORzJuOGhzTld0R0lqQw?oc=5",
-      "source": "Construction Kenya",
-      "publishedAt": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "title": "Value of building approvals in Nairobi rises Sh57bn to Sh187bn",
+      "description": "Value of building approvals in Nairobi rises Sh57bn to Sh187bn&nbsp;&nbsp;Capital FM Africa",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRzNIbnhRZGhpdU9RS2JRanJQV3pYV1F4Z25hd0tYV184MFdiNDE0UDBGMzFsQ2hvV1d3TGZtS2NyUG5LMEhGTGhHRy0tOFZZbnRLa2R4OWtWRkR2dll0ZXI4ZkNwUW8zekhtQkRtckluS3dmdkdoU2R6aU9QMnVkT0JjdlJ2M2VnRmg4TVRabDJaQQ?oc=5",
+      "source": "Capital FM Africa",
+      "publishedAt": "Mon, 30 Nov 2026 06:43:09 GMT",
       "geoScope": "africa",
       "sentiment": "neutral"
     },
     {
-      "title": "Priced out of paradise: Cape Town’s housing crisis",
-      "description": "Priced out of paradise: Cape Town’s housing crisis&nbsp;&nbsp;Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMFBwWGhvSkpiS0tOV0cyZGFrRHRMLVFDcWtodUdsWVhpMXVfZGQ3RXdrQ0JSU1VDcTB6dTVnSjJYcmk2WkQ2NzNvMWZDQm96Mzd5X0ZnV2RtcXB3Zk0tTzQtVnRnWGFBV1VqWTQzSXRGcm83aUNmV3dFZUFCMlhVQzlGa0pOclhCWHFLeldFaUZLYVHSAZgBQVVfeXFMT01CM3hVelBJcVlNeUU0RXliQ2dDeld0TWZjcjdLLTVQMVR5YzgwS2tPY1lqcHdaN1ZuMlBQWTRfaW5hcnI0dUdJRGZOaUlpdXFzWUxtTUgtWVlGaWRTaEdkZ0t4NXVBQ3BFSnRxMEJhY1V6QWU2T0t3RUdTNThTUnR4Z05mZmlSdzB3Xzh6eHl5V09uWUVQQTg?oc=5",
-      "source": "Al Jazeera",
-      "publishedAt": "Thu, 03 Dec 2026 00:09:58 GMT",
+      "title": "The one town where South Africans are selling their homes to escape collapse",
+      "description": "The one town where South Africans are selling their homes to escape collapse&nbsp;&nbsp;BusinessTech",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjl1dlRKSXFmdTJpWXVJMUJENEJGYjZvMW5pcXRMLWpBNDIxbTl4SDd6WEZtek15LUZLeVlyOF9YZUN0Vnl6YnNHd1FLY2NlWVRfUlphVzE2ZEZ1cUs3ZlVmbnNlNklQYlZMY3VnM1BFY0hVc19JcFZiYUpFemQySnFudGxreE41N0RNMVc1ZFNSVHdHdDVRR01wSnpNbUlnRm8tZnVaekJveFBYTXhaX1VmdUhmNGY3ZzgybGc1eW80MlE?oc=5",
+      "source": "BusinessTech",
+      "publishedAt": "Mon, 07 Dec 2026 15:02:06 GMT",
       "geoScope": "africa",
       "sentiment": "neutral"
     },
     {
-      "title": "Western Cape property prices climb 10.4% as SA residential investment falls",
-      "description": "Western Cape property prices climb 10.4% as SA residential investment falls&nbsp;&nbsp;Cape Times",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15N014R2p5cXpHYkxVV0JrcDNJX0hZTUlCWXdNZjdOempqel84OGY3cUNyU3ltamdjYzJOZ01ia2t0X05MWTNyOTgyNXh6am4zc2F6ZnhVRzJEQjY4czlFcWgwUnpmVmc?oc=5",
-      "source": "Cape Times",
-      "publishedAt": "Sun, 06 Dec 2026 02:03:10 GMT",
+      "title": "Cape Town’s Luxury V&A Waterfront Plans Affordable Housing Pilot in 18 Months",
+      "description": "Cape Town’s Luxury V&A Waterfront Plans Affordable Housing Pilot in 18 Months&nbsp;&nbsp;Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd2V2YTlIcUNHOG1vQ2Z3eHA5d0lja0x1Z0tjTE5XaWw3dVhrUXRIc08yajhRaWxnd2ZWUS1MYUZ0SHk2RlZYZHJyQXRIMnBGYm91Wi00aUhiMzlDUEtyUm9YWmh5UnFpRkNsLXBjY2xnT3lwNFRQY1Raa2hoWnV5REs0a2J3VHRaYlVRRUtOLXhhU0o4c05aQ3RUMDJJQXdUSVlBSVdVTWduaDBtYkJxdWF3YU1ERzZQX1J2NDU0dFhfUHVNOHp3?oc=5",
+      "source": "Bloomberg",
+      "publishedAt": "Mon, 30 Nov 2026 16:04:47 GMT",
       "geoScope": "africa",
       "sentiment": "neutral"
     },
@@ -375,6 +375,24 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZ1M1QnZXLTNLVUd1TGxDclZwRWtfcGJnMDZyd2I0X3J1ZmFrczNvc3c5RE9tN3VENnV2dVB2RFl6WERoTU9pZ0pmcHRqVExRUEw4REt0SHhJSEZNY0FJOVk2a200djU2MW8tS2hhSk13VWZGZ09ra3hNZXFLZlBBSnZGalA5YlppTnNSbWhJc0pKRWFVSC1MNzA1aUNiaFp5dW4wMnpJVVhET29MTEhyV1RCdDJESmluaF9XRDhwTXFlZlFSYVdDSXdGVEtRU2h5R0E?oc=5",
       "source": "thepost.co.za",
       "publishedAt": "Sat, 05 Dec 2026 09:23:52 GMT",
+      "geoScope": "africa",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Poor governance creates $12 billion property value gap between South Africa’s two biggest cities",
+      "description": "Poor governance creates $12 billion property value gap between South Africa’s two biggest cities&nbsp;&nbsp;Business Insider Africa",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdXRoU1dEV0NycllaTXRRWXhnUS1NbEg3TU9aM2lVUzZmN3otbEZYano4bjB3SmpaWDY4azFIM0hCbTVWQ2hGMHFPc3UwVEFRR21hOXJDVlpCcldPQ3JlN2VQWDUyR0c4MEZFZExSRWR1alB4VEc5VW9FdmQwbDZVMVdPUUxzVnM0SExDdVVWOUhWU0J6ZFlVc1poLW4zblBNTG5ZZkduNG9LdHliTlVEc24xd2tYLXlkY3VjMG93QVRTUFRQMUd5MjBLbE4weno0ODByU2FwM1hJQQ?oc=5",
+      "source": "Business Insider Africa",
+      "publishedAt": "Tue, 28 Jul 2026 07:00:00 GMT",
+      "geoScope": "africa",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Western Cape property prices climb 10.4% as SA residential investment falls",
+      "description": "Western Cape property prices climb 10.4% as SA residential investment falls&nbsp;&nbsp;Cape Times",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15N014R2p5cXpHYkxVV0JrcDNJX0hZTUlCWXdNZjdOempqel84OGY3cUNyU3ltamdjYzJOZ01ia2t0X05MWTNyOTgyNXh6am4zc2F6ZnhVRzJEQjY4czlFcWgwUnpmVmc?oc=5",
+      "source": "Cape Times",
+      "publishedAt": "Sun, 06 Dec 2026 02:03:10 GMT",
       "geoScope": "africa",
       "sentiment": "neutral"
     },
@@ -397,29 +415,11 @@
       "sentiment": "neutral"
     },
     {
-      "title": "Ernest Hanson on Beaufort Properties, Real Estate Investment Opportunities and Prime Residential Developments in Accra",
-      "description": "Ernest Hanson on Beaufort Properties, Real Estate Investment Opportunities and Prime Residential Developments in Accra&nbsp;&nbsp;MarcoPolis",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVVlraTlPNHRKeTZmNE9rd0Uxbng0RW9ya3dXcUd4RWJSZDliQlhlRkxqMEowZGY2ZV9DekpVTkI4eWJ4LWt3VGQ1R3NpdVVXb1ViNWZDLWEyTV8ybDBrQncxLWFQQm9icld0U1NSdmpxREFVQm9CMUFYUFhQcVk2QjRyazhZclYzOFlaNExuWHJmci1rLXp6VEFkT1U4b3NuZ2NPdklhWVRNbjgtWHAxQmw1SUpPVldFUzlLTHFSX20wR19iTC1vTFJ0ODV3Qm80ejhJQncxVC04bXNP?oc=5",
-      "source": "MarcoPolis",
-      "publishedAt": "Fri, 19 Jun 2026 07:00:00 GMT",
-      "geoScope": "africa",
-      "sentiment": "neutral"
-    },
-    {
       "title": "Why Accra is emerging as West Africa’s preferred real estate & tourism destination",
       "description": "Why Accra is emerging as West Africa’s preferred real estate & tourism destination&nbsp;&nbsp;Business News Nigeria",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR2RQZTI2YXNXSVFjOTVCTDQ2NUJ2LXAyeTkzT2xoeUM3SjRRVGFYaHp0dDFtWThDLXVzMzVtYXktZkRHUUwxMUZXb1FFeFBjWmNGUzBYREZlSGVpYlF2dDRxQnJETzA5enBWS1o0aDRtOE1UREJ6R2V6RFBkbTJSblBuSFQ4Z1ZzLXhtTXJtcE96WTdQVDJ1QkV5VTd2Y0dqclJGZjZaNXRCTnVidTZzd2g1UVlvaE5QU1RCRDV6R3QtQQ?oc=5",
       "source": "Business News Nigeria",
       "publishedAt": "Sat, 29 Aug 2026 07:00:00 GMT",
-      "geoScope": "africa",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "From Accra to Abuja: Devtraco Group taps into Nigerians’ growing interest in Ghana’s prime property market",
-      "description": "From Accra to Abuja: Devtraco Group taps into Nigerians’ growing interest in Ghana’s prime property market&nbsp;&nbsp;The Guardian Nigeria News",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZXkwaEtxSFYxZ0VpZkdGUzRrSU5QNU9NM1BsdnF6YlNKajlzMk1hU0UtM0QyQ2REemZFNU9FUXlJdEpWdWYzZjdVSXFJYW9RQTJRcVVtVW4tcS1YbF81NEM2Z2xsekhzUmNPZHZ0LVRJSFdyLXVKXzVlQjY0TTRNd0JXUXZUeDN4WkdGN0Q5eHRDMk1iZDV2eHdrbkRRaVBwcmJFZi1weUtncXRMTjVkS0tWcjNLREZiVUx4ejltRUJmakI0aUdmN2M4NF9jNWw2bHlfYWduZlJFSEwyeEN3?oc=5",
-      "source": "The Guardian Nigeria News",
-      "publishedAt": "Fri, 17 Apr 2026 07:00:00 GMT",
       "geoScope": "africa",
       "sentiment": "neutral"
     },
@@ -433,6 +433,15 @@
       "sentiment": "neutral"
     },
     {
+      "title": "Ernest Hanson on Beaufort Properties, Real Estate Investment Opportunities and Prime Residential Developments in Accra",
+      "description": "Ernest Hanson on Beaufort Properties, Real Estate Investment Opportunities and Prime Residential Developments in Accra&nbsp;&nbsp;MarcoPolis",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOVVlraTlPNHRKeTZmNE9rd0Uxbng0RW9ya3dXcUd4RWJSZDliQlhlRkxqMEowZGY2ZV9DekpVTkI4eWJ4LWt3VGQ1R3NpdVVXb1ViNWZDLWEyTV8ybDBrQncxLWFQQm9icld0U1NSdmpxREFVQm9CMUFYUFhQcVk2QjRyazhZclYzOFlaNExuWHJmci1rLXp6VEFkT1U4b3NuZ2NPdklhWVRNbjgtWHAxQmw1SUpPVldFUzlLTHFSX20wR19iTC1vTFJ0ODV3Qm80ejhJQncxVC04bXNP?oc=5",
+      "source": "MarcoPolis",
+      "publishedAt": "Fri, 19 Jun 2026 07:00:00 GMT",
+      "geoScope": "africa",
+      "sentiment": "neutral"
+    },
+    {
       "title": "Myla Homes launches The Chestnut: Boutique living, privacy, and security for strong returns",
       "description": "Myla Homes launches The Chestnut: Boutique living, privacy, and security for strong returns&nbsp;&nbsp;3News",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcXZhR0F4QXZSc1pKLWlyZDhsYmVUVHB4UWFOVXVRR0ExZmlkZEVZdW9nUEtpdUU0SXFzLUY2UTdRSnZ6blZIR185eDE5U0w2RFN0a3ZoNUxNa2VSQ0FIMzdjRTI5M3lOZDhzSHJmMEd4SFRqdlI3MWgtRTRMZWpTZFBEaUpHOEFtUWZhekl6THNmbnF1TURDVG9ibmNNVkJ6QkJVcGk4cDJQM2ZCY2VVbl9IMEtOaXhFTEVFZE1qUWVpR09wVVE?oc=5",
@@ -442,11 +451,20 @@
       "sentiment": "neutral"
     },
     {
-      "title": "Ajman Bank, National Bank of Egypt sign $280 million real estate financing deal",
-      "description": "Ajman Bank, National Bank of Egypt sign $280 million real estate financing deal&nbsp;&nbsp;Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORmRRUmk1LURDbmI4aEU5X090N05xRUhvTFBNWDVoS3A5UFNTTDlrVjh6Uy1oeHNiSzJDbktGUEhsS1J2VmhxQnJTYW9hV3JfRjJFUlUtRThwQUVfdV8zSXhMZHV2bkpJaWlENEZsdlRXYVJUamlzREpyQ092OGlJX21DTHZHU2IwZ0N1U1dOeldER1lUQjAyMlQxWXloaEJaQmRwWW8yWk9QbjdJSG90bU5pVEI4M0dNWVdYd1NQdG5tMVZ2N3fSAdgBQVVfeXFMTmJXZkFndWRnUUU5VWxPbDktdHBmai1ZamYweHMzSVdEUDg2VnpoZ3ZHMTZVRlBKSVQ5d25KZ3RZZU5Xc1JianBidTRjaDVpSk5jZXp3ZVY5ZnN0SGxzZ1VfN3BOS3BpSlZ1ejd0aFhrOVZ4V3Izc19hd2ZqOGV5T0hqQXZ5Y2FMZmlkeW1BcVVTQURBSVo2TWJBcEx0Sk9ZTDI2Y1h5c05fZV81cUJBRXlpUFp0aWlRV1VJX01DRFVLU0wtaFVqZFZ1MWV6NmpWcFF0R280N3JJ?oc=5",
-      "source": "Gulf News",
-      "publishedAt": "Mon, 30 Nov 2026 07:59:27 GMT",
+      "title": "Ghost towers: Money laundering fuels Ghana’s housing crisis",
+      "description": "Ghost towers: Money laundering fuels Ghana’s housing crisis&nbsp;&nbsp;The Africa Report",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM3BCVTZiX2xUYkpBelRHS2ZyUzkyU1JJTnNKeTBRWEVJS3hjaURQYlZyMDFSZW5Id19WaGd6MHI5cXVmRkd5bVpCUVlic3luaHFZRjRqaE1pRzdxTGQ0X2hYM09ZVGdaSnBwcS1DTVBiV0xFNHQwbW0tUHRrSVQ4b3o5OF9zRDdCNUtpM0xUeXNfOC1QYU5KSTlBZElhQQ?oc=5",
+      "source": "The Africa Report",
+      "publishedAt": "Tue, 09 Sep 2025 07:00:00 GMT",
+      "geoScope": "africa",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Egyptian Kuwaiti Real Estate Development, Hassan Allam Holding partner on EGP 270bn mixed-use project in West Cairo",
+      "description": "Egyptian Kuwaiti Real Estate Development, Hassan Allam Holding partner on EGP 270bn mixed-use project in West Cairo&nbsp;&nbsp;Dailynewsegypt",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTnRaTGpZSFhmSzVEd0I4djRLYlhHcWtZVTFjT01iS1NuRmdqWGJ1dFkwZ3JSNTFEaDBWX3pETklCamUwZGRlbEZxRW1ZRWRPSGlyNDdFank0R0lYNzVMbHV0b0lZZHZBeEtQcVBBNkJfV09MblJDZEVaaUdxR1AtTWZsOUNkT3FpTVVIOUJ4RzZPZHFocVV5Q0h0TkU1QzNXb0gxU2FPSVAtdXhXeXRTcTJEZ2xfV2h5cXZiaGJ2WXJNdzBvRDN0UGNZQkczVVlIUkR1a2JDRWVzZWZQM0tvODJzRDZlUWY0?oc=5",
+      "source": "Dailynewsegypt",
+      "publishedAt": "Sun, 14 Jun 2026 07:00:00 GMT",
       "geoScope": "africa",
       "sentiment": "neutral"
     },
@@ -456,6 +474,24 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUDNITWNaQ09oR3p3QmFvLS1zR3ZUVTNtbkxiX2xmamV4Q3ctYnRRdzhSY0lEVW9UQ29mMGU5NmUyZzk4NVVaWnlwbGZuVy0xSWpGS3gzck9UbWRweXZZRGxYdzctU0hMemZBOWxDczZGTExOSTVIN2dqMXpXd1FsM2ItRk03dEVaNjVBN1ZRVW1vTnFhb0NhV0NnbVk?oc=5",
       "source": "Middle East Online",
       "publishedAt": "Tue, 20 Oct 2026 07:00:00 GMT",
+      "geoScope": "africa",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Luxury housing boom fuels fears for poorer Egyptians",
+      "description": "Luxury housing boom fuels fears for poorer Egyptians&nbsp;&nbsp;The New Arab",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZkZiYlVvQTBOdklNaDB1cnVJNndiRWFDOGlRUTk4WVRNWFhxMTk4cEpZYzROWEoxMHlXUENZejZSQ0IzaHg5WTVMOXpLaDJ3Zy13ZXpLcnJzT1JDRlh3OW0zTUxqV1M3SUVxYUlod25walVtd0pyek9QdEtQSjBLd1M0Z9IBiAFBVV95cUxPcWFTN2JCXzNKQWhLVXdtNHpuRVNJdTI4aGNPQlgxODVITlJnRUZIdTlCak9PQ0lxUFgzeTNlemRKQW5iT3JyTS1JcWFVbXd4TjQ1YzFzSmszSC1xSVFvRDRCYlJrYUgwOGwyYmlyVU5tSjEwQXNEWDhTRnVDOFBKVndXNFBzLV9B?oc=5",
+      "source": "The New Arab",
+      "publishedAt": "Fri, 08 May 2026 07:00:00 GMT",
+      "geoScope": "africa",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Robert De Niro Unveils First Nobu Residences in Egypt as part of Nobu Hospitality’s Landmark Expansion in the Country in Partnership with SODIC",
+      "description": "Robert De Niro Unveils First Nobu Residences in Egypt as part of Nobu Hospitality’s Landmark Expansion in the Country in Partnership with SODIC&nbsp;&nbsp;Hospitality Net",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQYVg1eTNWdXB2dklUOWRmWlN1UHpvRE8waV9zZ05Fel9vT2NrTFphNHpXT3ZHc3FaWDhvSkNHelVMUmlvMW5XcVFJOWVxUDl6a3JfTENMSldSRl9QY2VBOE9fdjYxRFBiWVVRTkEwSnRkNFpjU3JycmNNU3RheE9KSTZsck5MSFBFSE9JZGJHT0pMdU1IMEVWY1l3N1hGOVFxWnlqTWpsd0JpRFhjY01sa3h5WlVZZ3BqM05vNXZiejFJQ2ZCSFVFTng4ODRGdGdXS3p3NFdYbHVtVVNhUkhiMkpGZnM1RmUzUk1VNjVfZHVmVzRDdWFGYS16TUZLdDVnTVIzOXJHQ1N1MTR5UzlpYnhQeTU?oc=5",
+      "source": "Hospitality Net",
+      "publishedAt": "Mon, 22 Jun 2026 07:00:00 GMT",
       "geoScope": "africa",
       "sentiment": "neutral"
     },
@@ -474,24 +510,6 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYjlEclY0X00wS3Rnai1WRjNKaGpnSGtEQVFXVDNYQldMTjZXSWwySmZBclA0MUlXOVh1TmprdFRiSy1GTFdXNVBlY3lvT3p5aHFEbEVERHhoYzFZUjN4b2dQOG9TZkI4QWY3Wm5XOW5Gc2ZEM1dOUlA5Nk1JcWcyUU54Y2IxTHZ2MllJa3dUMlJCTTFhOXZGOW80R3hvbGk2NzRnUw?oc=5",
       "source": "waya.media",
       "publishedAt": "Sun, 30 Aug 2026 07:00:00 GMT",
-      "geoScope": "africa",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Egyptian Kuwaiti Real Estate Development, Hassan Allam Holding partner on EGP 270bn mixed-use project in West Cairo",
-      "description": "Egyptian Kuwaiti Real Estate Development, Hassan Allam Holding partner on EGP 270bn mixed-use project in West Cairo&nbsp;&nbsp;Dailynewsegypt",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTnRaTGpZSFhmSzVEd0I4djRLYlhHcWtZVTFjT01iS1NuRmdqWGJ1dFkwZ3JSNTFEaDBWX3pETklCamUwZGRlbEZxRW1ZRWRPSGlyNDdFank0R0lYNzVMbHV0b0lZZHZBeEtQcVBBNkJfV09MblJDZEVaaUdxR1AtTWZsOUNkT3FpTVVIOUJ4RzZPZHFocVV5Q0h0TkU1QzNXb0gxU2FPSVAtdXhXeXRTcTJEZ2xfV2h5cXZiaGJ2WXJNdzBvRDN0UGNZQkczVVlIUkR1a2JDRWVzZWZQM0tvODJzRDZlUWY0?oc=5",
-      "source": "Dailynewsegypt",
-      "publishedAt": "Sun, 14 Jun 2026 07:00:00 GMT",
-      "geoScope": "africa",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Robert De Niro Unveils First Nobu Residences in Egypt as part of Nobu Hospitality’s Landmark Expansion in the Country in Partnership with SODIC",
-      "description": "Robert De Niro Unveils First Nobu Residences in Egypt as part of Nobu Hospitality’s Landmark Expansion in the Country in Partnership with SODIC&nbsp;&nbsp;Hospitality Net",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQYVg1eTNWdXB2dklUOWRmWlN1UHpvRE8waV9zZ05Fel9vT2NrTFphNHpXT3ZHc3FaWDhvSkNHelVMUmlvMW5XcVFJOWVxUDl6a3JfTENMSldSRl9QY2VBOE9fdjYxRFBiWVVRTkEwSnRkNFpjU3JycmNNU3RheE9KSTZsck5MSFBFSE9JZGJHT0pMdU1IMEVWY1l3N1hGOVFxWnlqTWpsd0JpRFhjY01sa3h5WlVZZ3BqM05vNXZiejFJQ2ZCSFVFTng4ODRGdGdXS3p3NFdYbHVtVVNhUkhiMkpGZnM1RmUzUk1VNjVfZHVmVzRDdWFGYS16TUZLdDVnTVIzOXJHQ1N1MTR5UzlpYnhQeTU?oc=5",
-      "source": "Hospitality Net",
-      "publishedAt": "Mon, 22 Jun 2026 07:00:00 GMT",
       "geoScope": "africa",
       "sentiment": "neutral"
     },
@@ -586,15 +604,6 @@
       "sentiment": "neutral"
     },
     {
-      "title": "Rwanda’s next housing revolution must go vertical to maximise land use| The New Times",
-      "description": "Rwanda’s next housing revolution must go vertical to maximise land use| The New Times&nbsp;&nbsp;The New Times",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTG1GYTNxZmREZ3BZQ2hORGNlZTNxbG9kUnlpUGpPTHNHUGNmNFMtcS1YUUdmcllGOGM1WUxacVRlQjFtdmlHUVBJMF9MX2pGMVRxdHN2OEo5bFlDQW1uWW5sWGFvSVpjOTVsMkJ1cmJiUHVoTVoxQUZsaW5TeGgtam93S2JDWkhscXRfc0VBZHdCTnlaRkJac2JzT3k5cHpDMHJjUHFudTM1d2RwVTM5dDNkajNZbDY2QVVj0gHAAUFVX3lxTE1aczMwdHRmdy1hblJUdWFWY3EwcjRxS3J4LXVtNF9zZ21tQnNIUXNtZjVTRnh6VFZmS0lYcDV6SVZwOW9UQkJHQ0ZIeFNZSzZkX2hwcnNpakY2eW4zM2RiSzRtUGp2bDd4Ri02S1ZDbGVWdFA3ci05a0FzNXBJbktXOWI3VERBZ0xUa3J2SzMwblVqejMzWm5tZ0UxUlUyYkpHVVVCWXhoSHRHOXJBRkVFakRDTkdGNVMyMDFkLTJXZg?oc=5",
-      "source": "The New Times",
-      "publishedAt": "Fri, 12 Jun 2026 07:00:00 GMT",
-      "geoScope": "africa",
-      "sentiment": "neutral"
-    },
-    {
       "title": "A Housing Crisis Brews in Rwanda’s Capital City",
       "description": "A Housing Crisis Brews in Rwanda’s Capital City&nbsp;&nbsp;Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFRaTVBtVkNmVWZiMlVIdlRTRWZBVE9LMlpOSkJCa2MxbG9TS19lSkpKN1dDM3Vlb24zM0hpMTJYTW5VTWJ2eWEtaE40bm9DN0N2Z3J3aUR3WjRzZ2NfQ2JZSHlfUUJuSzZPeFVVQlNOX0Z3Vnl6T2l4Qzk0MXJMMk9Xc20zcmNKY1oxdjhJWjBRaFNBRUtvZzlDTTdTT2tEOEF2U0QwYWlUX0hjLTJwQ3pn?oc=5",
@@ -604,47 +613,20 @@
       "sentiment": "neutral"
     },
     {
-      "title": "Assure Homes connects Nigerian real estate professionals to global opportunities",
-      "description": "Assure Homes connects Nigerian real estate professionals to global opportunities&nbsp;&nbsp;Business News Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbXlOODlPWURYQ0thMTVNQlkzUy1PSm52V3AtY2p5RVJoYzlBTTRFelB3UW9WdXVpb21vS0MxejNIRHZrTUZGMkY2T3VxY01YZWprc0JFNUxlb0NRdUVIT09uT2Q1UVlxeTRkTndtZVFrRGkycGluLXF4MHVBcGlvY1NLYVRpMlZwWWVzbUUyYmx0Ym5PbWZLdTRnUGhxX19vcjJhZTdZd3ltUkxuNXNHYVdaa2tRb3pa?oc=5",
-      "source": "Business News Nigeria",
-      "publishedAt": "Sun, 06 Dec 2026 05:05:57 GMT",
-      "geoScope": "nigeria",
+      "title": "Rwanda’s next housing revolution must go vertical to maximise land use| The New Times",
+      "description": "Rwanda’s next housing revolution must go vertical to maximise land use| The New Times&nbsp;&nbsp;The New Times",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTG1GYTNxZmREZ3BZQ2hORGNlZTNxbG9kUnlpUGpPTHNHUGNmNFMtcS1YUUdmcllGOGM1WUxacVRlQjFtdmlHUVBJMF9MX2pGMVRxdHN2OEo5bFlDQW1uWW5sWGFvSVpjOTVsMkJ1cmJiUHVoTVoxQUZsaW5TeGgtam93S2JDWkhscXRfc0VBZHdCTnlaRkJac2JzT3k5cHpDMHJjUHFudTM1d2RwVTM5dDNkajNZbDY2QVVj0gHAAUFVX3lxTE1aczMwdHRmdy1hblJUdWFWY3EwcjRxS3J4LXVtNF9zZ21tQnNIUXNtZjVTRnh6VFZmS0lYcDV6SVZwOW9UQkJHQ0ZIeFNZSzZkX2hwcnNpakY2eW4zM2RiSzRtUGp2bDd4Ri02S1ZDbGVWdFA3ci05a0FzNXBJbktXOWI3VERBZ0xUa3J2SzMwblVqejMzWm5tZ0UxUlUyYkpHVVVCWXhoSHRHOXJBRkVFakRDTkdGNVMyMDFkLTJXZg?oc=5",
+      "source": "The New Times",
+      "publishedAt": "Fri, 12 Jun 2026 07:00:00 GMT",
+      "geoScope": "africa",
       "sentiment": "neutral"
     },
     {
-      "title": "REGULATING NIGERIA’S REAL ESTATE INDUSTRY",
-      "description": "REGULATING NIGERIA’S REAL ESTATE INDUSTRY&nbsp;&nbsp;THISDAYLIVE",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2RwbE41YlQzZDZlSUhpWG1TVnk5bTVOTEduRU1BVjZpQ3NHU0ctR3VUVnZtTWNEeWxCOTdDVy1hOUZuaWozLUhibzllcFZCUTZfZ1BjMWN4aG8xMEYyQkVWTjNoMlg0U1QyMEJQWjJsSUtqdGtSVTM5OFhMRG5VVkwyMjFOM1E?oc=5",
+      "title": "HAFBAM Properties Celebrates Five Years, Strengthens Vision for Excellence in Nigeria Real Estate",
+      "description": "HAFBAM Properties Celebrates Five Years, Strengthens Vision for Excellence in Nigeria Real Estate&nbsp;&nbsp;THISDAYLIVE",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdDdJdlFoV1JCQ0JKU25sNUJ4UDU2Tmw2dU5DUWRBTGpMRjJQT2NkVlJWZ3YycGMtVjFXdFdrRlZmRVEzVzlyZVlGZVJxYndXbVBSX1hjUU5qRlAzekI1YkprUHgzQU9yeUZtNlAweTVKeXpHVzBkQ1lkc3JRaHdaX2tIdVVuWnl2MC1TV1RSZm5GZVRnWEptX2pCc3VabnU5ei1pWWsyUlRLWFJIZ1FGQlVfUTVhSlJTSGRkSVdTdEl4aVNtM2cyOTBtZDhaa0ZFVlE?oc=5",
       "source": "THISDAYLIVE",
-      "publishedAt": "Tue, 01 Dec 2026 23:52:22 GMT",
-      "geoScope": "nigeria",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "FHA to Develop New Housing Estates Across Nigeria in 2027",
-      "description": "FHA to Develop New Housing Estates Across Nigeria in 2027&nbsp;&nbsp;www.nigeriahousingmarket.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTzNxZzZKZjEzRndXUUJmQTJLQllnZ3RjaGFZOVhVMEpKTFpkQjE4N3pwOHRCOVhuMWs0b3k4WkRLelV6NkNmeUVvNVltV1JZVU5aNU5FVjZOSXRCS1oxNkJ4SzJaZXFucnU3cThjcExhOU9sSDMwQzFURVJxbm1lamZYSUs?oc=5",
-      "source": "www.nigeriahousingmarket.com",
-      "publishedAt": "Sun, 06 Dec 2026 11:11:01 GMT",
-      "geoScope": "nigeria",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Nigeria’s $15bn Real Estate Market Grapples With Low Mortgage Access",
-      "description": "Nigeria’s $15bn Real Estate Market Grapples With Low Mortgage Access&nbsp;&nbsp;LEADERSHIP Newspapers",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSGR6aGJCWms1eWt4Mm43VnE4T2VSQTNuTHpieWNzLXowM3VieUNJMzNmakloVXRvRkRwZWhScnBQRFV6dHM1WlJTSkFBY1hFLWt2LU5aOWY0X2I1dERPVUREOEJYUTdnMXJlT3lMQ0NDNkYzZHFOa2ZReV92dF8yaFRtLUNnWmFGallKV2tiQ3p6U3M?oc=5",
-      "source": "LEADERSHIP Newspapers",
-      "publishedAt": "Tue, 01 Dec 2026 09:14:16 GMT",
-      "geoScope": "nigeria",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Developer advocates well-planned residential communities, delivers 60 homes in Lagos",
-      "description": "Developer advocates well-planned residential communities, delivers 60 homes in Lagos&nbsp;&nbsp;The Guardian Nigeria News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcFFDMzc0d1E1RDNtX3laSklaYTNSTVl5WjdWRERQclJjb29KY05HdFR5dGhFNXdnYXJoaUJDWGpuUFg0dWd0MW41OENZQ3R5Qjk5RGJIcXZGTnAtZjFMV2ZuR2RpbWpoYlY3QzZUQWNRRnVaUkxqbU9VV0NTZVlfeEdXVmNqZmltNVUxako5alF2bXFUQVdISjF2dFl4STZTY1ZiZnF3c0M5Wm5MbzBMVms2TDVsZzVPYXhldHdNaXoyMHM?oc=5",
-      "source": "The Guardian Nigeria News",
-      "publishedAt": "Sun, 06 Dec 2026 14:01:37 GMT",
+      "publishedAt": "Mon, 07 Dec 2026 14:25:06 GMT",
       "geoScope": "nigeria",
       "sentiment": "neutral"
     },
@@ -658,29 +640,38 @@
       "sentiment": "neutral"
     },
     {
-      "title": "Nigeria Needs Stronger Mortgage Market To Attract Property Investors – Austin Albert",
-      "description": "Nigeria Needs Stronger Mortgage Market To Attract Property Investors – Austin Albert&nbsp;&nbsp;LEADERSHIP Newspapers",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONURxbFlndUpSQ3o2X1hCT3ExRVJ0c2VYWjk5WWhZdFZ6c0pJS1FCeHdCei04VW1zSVRyQmoyN094TS1ndEV4ejZneTlhRUtLYzR4VnB1RnJiTzZPVEJKRkdtOTlrUEJfUnlSaHB3MnFZZk40NjdyVXU3WEFPNTk1cUxKejZpRllUVFVvbF9Tc08yX3BxMEtZWUxFTXBDNTNUcGFEclh3T2w?oc=5",
+      "title": "Before Nigeria’s real estate industry is regulated",
+      "description": "Before Nigeria’s real estate industry is regulated&nbsp;&nbsp;Daily Trust",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wY2t2em1NSnB5VnRSM2JOYVpzeUlwT01TZXFIRXJRNm5LY3YxTzl6dHoyaXNnY0ZDYlp5ZE0zbHJQVllNeVZnSEZ4a1V1RkJBWjVhaG90VVB4bUo2RGNPX0ptazV6VmRVVWJ1UmZMeGt0eTJ2Rzh1QXJlWmxPQQ?oc=5",
+      "source": "Daily Trust",
+      "publishedAt": "Fri, 04 Dec 2026 05:50:19 GMT",
+      "geoScope": "nigeria",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Tokenised Real Estate In Nigeria: Do You Own The Land?",
+      "description": "Tokenised Real Estate In Nigeria: Do You Own The Land?&nbsp;&nbsp;Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdXlpejR0STlMNkJNVFRvWWtSOGRHek16a01VMWYwREFYeDZIOU5wQ3IxVERGTmNydmtUWVFXQ1V3VUUzQmVaa2xfMUpxYWpQNkRjNHVMMjE4NGpNQ0xFcFdHUFVEQTh4Q2lrd1ZiSk94RlVMN21CNFZRNHh1UXdiRi1jb05wNFItVGw5VFlGbDhaNFdxakp0YXExQTJFR1pSQWN5bTA2bmwwTlFNdEs2QXZXekxWS2JRTDEwNWFIY1dyaGs4R1E?oc=5",
+      "source": "Legal 500",
+      "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "geoScope": "nigeria",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Real Estate - Nigeria",
+      "description": "Real Estate - Nigeria&nbsp;&nbsp;Statista",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zQkVGdnQzV2szVzA3ZnBwR2dkS2lyMEkxNkRYMzVtM05wWnNBYTdsUEtjRjU1ejlmM0g4cHFJQnNCMHdsNWxmdEtOM3dBUEZVdTBYRzlFdk0xRVpNTVdkaVhmMVE1T094?oc=5",
+      "source": "Statista",
+      "publishedAt": "Wed, 10 Jun 2026 04:06:38 GMT",
+      "geoScope": "nigeria",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Nigeria’s $15bn Real Estate Market Grapples With Low Mortgage Access",
+      "description": "Nigeria’s $15bn Real Estate Market Grapples With Low Mortgage Access&nbsp;&nbsp;LEADERSHIP Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSGR6aGJCWms1eWt4Mm43VnE4T2VSQTNuTHpieWNzLXowM3VieUNJMzNmakloVXRvRkRwZWhScnBQRFV6dHM1WlJTSkFBY1hFLWt2LU5aOWY0X2I1dERPVUREOEJYUTdnMXJlT3lMQ0NDNkYzZHFOa2ZReV92dF8yaFRtLUNnWmFGallKV2tiQ3p6U3M?oc=5",
       "source": "LEADERSHIP Newspapers",
-      "publishedAt": "Tue, 17 Nov 2026 20:17:06 GMT",
-      "geoScope": "nigeria",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Government blamed as high city rents drive Nigerians to rural communities",
-      "description": "Government blamed as high city rents drive Nigerians to rural communities&nbsp;&nbsp;The Sun Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMHhsTWhtTUpRQlZMMTZBYXdhdU5fZWpEdG5SMFZFNDY0QTl5MjZuOW1Na0pxMUVxcWotYnoxT3RRcnZJSG45UzlETXdyMEU2cEhEVDRySDc5UEpJZGZZV3hhcXExMG12OFQ0amFRdzRrVHdjUHBDTDRnSnpUeXpQcWVnMVV5eXdBOUhVN2EzZHlIazh3ZmJN?oc=5",
-      "source": "The Sun Nigeria",
-      "publishedAt": "Fri, 20 Nov 2026 04:59:46 GMT",
-      "geoScope": "nigeria",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Professionals outline blueprint for unified real estate regulation",
-      "description": "Professionals outline blueprint for unified real estate regulation&nbsp;&nbsp;The Guardian Nigeria News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ3JQU0tLbmlhcGszZW4yV1JuVVRyM2VjblJtY0N4S2UyRTZsZkdWQXAwREdNLWNvZHp4SlJpdnpQc0g4MDdqTUY2UFlhRG1BOGo4NERRYTNmdWlJS0t4TGJzVDBzRVZELWVHTDdxQ1NjdHFiekpfX1lYQVlpZHNkRG5nTnhjUzZnQmxucEduTHR0ZkI4eFZlQ3BjOEc?oc=5",
-      "source": "The Guardian Nigeria News",
-      "publishedAt": "Mon, 09 Nov 2026 08:00:00 GMT",
+      "publishedAt": "Tue, 01 Dec 2026 09:14:16 GMT",
       "geoScope": "nigeria",
       "sentiment": "neutral"
     },
@@ -703,11 +694,29 @@
       "sentiment": "neutral"
     },
     {
-      "title": "Infinity Real Estate unveils brand in Abuja",
-      "description": "Infinity Real Estate unveils brand in Abuja&nbsp;&nbsp;Vanguard News",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVkFNTThvNGNEeFNpR0hUb01sS2YxT1A4Y2txa2I4Ny1GT1hQUWdtckpnOFpwSHNQUFBoWnd3Z2dWUHd4bTZCZW1QNDRXM2l2S212Q0NNdkJFZERySTVSYVNNLWxLTnYtdmlja0VnUWladV9Tc2JZYV92VjZRbGtyTE1DSElDOHPSAYwBQVVfeXFMUENQTUY1Z3lUQlprb1lCbERTVHFZV29oanF4Y0JNblpyUHNya0ZWUnl6M0oyeWpsdkpaTVVQRFRjVW82V3BYaVljc2ZScTYyaDNDQksxQnJrVS12LTRNWTRHYzkwc0wxWXNuR3pPTmZ5UEZuOFVmdVc5SHY5NTVrYU96Y3lwVnRaOWZRWGE?oc=5",
-      "source": "Vanguard News",
-      "publishedAt": "Tue, 01 Dec 2026 23:16:25 GMT",
+      "title": "Land title delays crippling Nigeria’s property market –Ubosi",
+      "description": "Land title delays crippling Nigeria’s property market –Ubosi&nbsp;&nbsp;The Sun Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPenNuZHViaU5BWmpwNlFNUkdIdk56eHJQbno1T0VrRFpiUFk1UVlNUnZwWmZiYVZNdjFTbVNhdDlEWFdzaU9HSkxRdTlVaXc1XzN1elo2Sjk1d2dJUDJpOUFET3g0bGR6TTM0VGppSE0wM1JTYzRPNzZiY21BX2FzMkdzQQ?oc=5",
+      "source": "The Sun Nigeria",
+      "publishedAt": "Fri, 21 Aug 2026 07:00:00 GMT",
+      "geoScope": "nigeria",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Top 10 Real Estate Companies in Nigeria in 2026",
+      "description": "Top 10 Real Estate Companies in Nigeria in 2026&nbsp;&nbsp;Business Post Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZVpaWUVQanpENU0teVotM0J0Ni01dU52a2pZVHlINWlrcnlkcnYwTTgxX2ltcjVZNGItejhWbVVmY1NNYUFYN3ZHME1ydmV6Ujk3eGhYWmgteTllTldDSGtfaDdHR19KdGlIMklBQ3JDb0pudFNJX3hnbF9JOERlQzdXZ0VzUVk?oc=5",
+      "source": "Business Post Nigeria",
+      "publishedAt": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "geoScope": "nigeria",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "When restoring order in a fragmented real estate market creates new chaos",
+      "description": "When restoring order in a fragmented real estate market creates new chaos&nbsp;&nbsp;The Guardian Nigeria News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVTB3YnpveXpBNW1GQVNFNXJjMDlkQVJBM3paX0dZa0psTDJwQXpnNDZLUm13bHFlLURNQ0dRWEg0MllxQjI4eEJESkFvdW13T2E1OW1YWjlqblR0cmdaNUZOSnpMUkFDQVcwbFoycjBoUG16LTRmMFAycXU3MXNHendJSnN3SWdWNHVFQ2dGb1dfZVhTSVNMZUZ0eFgwNS1nVFNHSkZ3?oc=5",
+      "source": "The Guardian Nigeria News",
+      "publishedAt": "Mon, 07 Sep 2026 07:00:00 GMT",
       "geoScope": "nigeria",
       "sentiment": "neutral"
     },
@@ -730,29 +739,38 @@
       "sentiment": "neutral"
     },
     {
-      "title": "Alleged fraud: Abuja land allocation dispute resolved, says firm",
-      "description": "Alleged fraud: Abuja land allocation dispute resolved, says firm&nbsp;&nbsp;The Nation Newspaper",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNalphWlptcWx6RmhNODRjckUzZklUVTZKMDNhZ2pxRzItcDcyUXFJRExSZG9tTkpLMkVWM2lTQ01pdzY5ZW9RT2F2N3dveDB0bWhQSXM1Z3o5dm9seU16aU9lNnRMTzVjRDBFbEJkRlowNlBlVF9YcC1hX0EyRGZQYUdScjhPTGI1ckNwU3FxOFNjWWNyS2FyT9IBngFBVV95cUxNOVByRF9oZGRMQ3pJd2pBUHA0V3dZN3p3V3doTXQzUWF1UDM2TDctSWc0dmZUbC1JTG56X3VsdzBEaW5YTUFLbjFDMzlDRnpOSzlZenNhai1wMFpIUUNPTVNhZTE2ZTdPUnNUa3ZZRkF6eHZCZjRhamtWOWJPNTk2c2tfdVRwWkFJRmhQNWh5R1FQWEZRWFZwQmxqZjlfQQ?oc=5",
-      "source": "The Nation Newspaper",
-      "publishedAt": "Sun, 06 Dec 2026 07:08:13 GMT",
+      "title": "Abuja Fest to Spotlight Nigeria’s Real Estate Opportunities",
+      "description": "Abuja Fest to Spotlight Nigeria’s Real Estate Opportunities&nbsp;&nbsp;THISDAYLIVE",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ0o0VWFiYW1uN240VFB6cmJCYjZrMzZoYmx2MjRZa0k3SWgzdzBJTnBfLVdpZi1tR1lWOHBWU3AyWE9wcGMxWS1BcWI2SzBmQS1LdkgtczgtbUZwX0ZJQWdUOFI2TmNGMi1EeWY1WTBWRTRlNk5tMG5aQTdCTXFQZTFNeTE2d3Y4M1dPaUoyWkMtdHVjWThIV3Jiajk0Sms?oc=5",
+      "source": "THISDAYLIVE",
+      "publishedAt": "Sat, 19 Sep 2026 07:00:00 GMT",
       "geoScope": "nigeria",
       "sentiment": "neutral"
     },
     {
-      "title": "Four Property Companies Seek EFCC Probe Into Hutu Abuja Land Transactions",
-      "description": "Four Property Companies Seek EFCC Probe Into Hutu Abuja Land Transactions&nbsp;&nbsp;https://www.nigeriahousingmarket.com/",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR2tLeXFMRFNSYUdtQTh3aER2bjNMQkxNc3FBV0EyVF9ZT1JTQXZfWHRGdTlVa0I0eHMwSlROb1BCREJQNFRNMndob21CQjd6SnZoc1QtMWtGSDJlRmV4TVd4Nlk4UGtSa1pNc3F4NldIOGctZDJFMkREU2piR01ZS092a21iR0dDSnpOX2w0U3A5T1FLVmNxeXJjWDFsM2ZhNmhEbmZ5NUtwTXNEbTU0RjhXUXcwQQ?oc=5",
-      "source": "https://www.nigeriahousingmarket.com/",
-      "publishedAt": "Tue, 01 Dec 2026 12:13:51 GMT",
+      "title": "Private Developers Launch 50-Hectare Abuja Estate To Help Bridge Nigeria’s 20m Housing Gap",
+      "description": "Private Developers Launch 50-Hectare Abuja Estate To Help Bridge Nigeria’s 20m Housing Gap&nbsp;&nbsp;Arise News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1pOVzFtTTZKWkFKUjBWWDVQVHFqQ3RnS051MDB0ZElPUXNzLW9PUzBLTEptZHNzYmtMc0ZVS29BZ19jNWdkU25QenAyUEFsMDEtSEU1aTZQdXlZRE1zYmg3aHJyZWs0NGt4OTl5ckZiSHN1RFJJUnBlNm5wVTRQUWZpM21vOEZSQnNyWDVUMW1KZzd3Z2FfME5jYTFEMzFIajVRNFpHOXd6YU1fZ0lmcg?oc=5",
+      "source": "Arise News",
+      "publishedAt": "Wed, 26 Aug 2026 07:00:00 GMT",
       "geoScope": "nigeria",
       "sentiment": "neutral"
     },
     {
-      "title": "Abuja Group Of Developers Petitions EFCC, Police, FCCPC Over Alleged N227.5million Fraud By Mshel Homes",
-      "description": "Abuja Group Of Developers Petitions EFCC, Police, FCCPC Over Alleged N227.5million Fraud By Mshel Homes&nbsp;&nbsp;Sahara Reporters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS3M1RDNpTW02US1QeGMySjZkbEhwT2FtRGlyeEd5Y0xzVkhBQ0xlaDJzYnRnWXFTMENjMHRwc0NUZVNidmt2UzBBWTQ0eU1NWkdYVll0dnk3a2pnMU1JSElYb1JPVC1WWkNxSmktS1BydGlNbHZGUXJLNy16eDUwZGJVaWdLdVZsSDJ0U2tEbGk1ZjhrNHQ2bUdSdk5UalplUkRXRTlPVTM5aXcwZExxNEV0eTVNdjZtUDh4aXVRTGpOQ0w3U3c?oc=5",
+      "title": "Abuja Group Of Developers Petitions EFCC, Police, FCCPC Over Alleged N2.2billion Fraud By Mshel Homes",
+      "description": "Abuja Group Of Developers Petitions EFCC, Police, FCCPC Over Alleged N2.2billion Fraud By Mshel Homes&nbsp;&nbsp;Sahara Reporters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU2dsYmZqeTB5YVZKV0NXSnRFaG1TRG9JNHlOZUpiTlg2bWdQMkkxRHBVUmNqanRMcmNCU3dRSFNFMnFDNEowWHktT1RKZlhDNDlyRFFaUnBXMGU5ejNwV19UNVZKYnczNDUyUTNaRWFnMFJSaDEzWVVyYkE4NjVUdVNqbk5PYnBSLXJYbVp4SjZMeE1leVk4N2hEM2tWRUs1NnlJMkg4U1g1TXp4UG54UDA1SUlOUW5hWnlVQVIzbWp1N1E?oc=5",
       "source": "Sahara Reporters",
-      "publishedAt": "Fri, 04 Dec 2026 06:56:15 GMT",
+      "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "geoScope": "nigeria",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "‘I’m Broke’: Ex-Super Eagles Star Taribo West Laments Struggles, Says Five Properties Hijacked, Including One Occupied By Attorney-General",
+      "description": "‘I’m Broke’: Ex-Super Eagles Star Taribo West Laments Struggles, Says Five Properties Hijacked, Including One Occupied By Attorney-General&nbsp;&nbsp;Sahara Reporters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYXo2NXVTZ2w5NldKWWlwV3U2M0tHZW9MR0xVRk5Kb2FDUk1heWhxdU5TZkV3dTI2MHRmVGF5bXJIN1EyWWFER2xuYmVmT1R6TTlwSTlzc1JEQmxQY3QxcEpPaG13N19rRDBKandPdV9rTWY2bkV6dVhFM2ZQdnZ5bnJ4cEY0MjA4MXNqMkhRVXJPVFNMLWJfakNtRDhSWFlubmlZcUMwQl9qYzRMbnhoMUltOEROVTBDYnV3?oc=5",
+      "source": "Sahara Reporters",
+      "publishedAt": "Mon, 07 Dec 2026 16:05:06 GMT",
       "geoScope": "nigeria",
       "sentiment": "neutral"
     },
@@ -762,6 +780,24 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaWY0c3N5THJMYzAtakUybUVQOVZvbEthVDZ0Tm1nNlhqYmR3bDBYWVUxVnBNM3gwYzFfOTY3ZWVCMkNkdC12RmNaVGdaNkVoUTlENTlIdDJmOF9Ya1hxR1paTGxmS1FJR2c2eTNSZ2J6akNZQURMVno3NGw5N3dleFBzQUZnRXk4OEFnSjRDa1JQR0MtenpTTUxVV1AxVFItSThlX294dEs5MnFodWhlUmtyWHVWTTJnTk16WFBLSkRJR2ZvVFRwS0FncXhYOWpSSXZJ?oc=5",
       "source": "The Guardian Nigeria News",
       "publishedAt": "Tue, 10 Nov 2026 08:00:00 GMT",
+      "geoScope": "nigeria",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Real estate firm seek stronger protection of property rights, investor confidence in Rivers",
+      "description": "Real estate firm seek stronger protection of property rights, investor confidence in Rivers&nbsp;&nbsp;Vanguard News",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY250Q2pXRTAxNWo0SUxtQmlVSzdGZnV4Ry1zOU50MVNVTDlwcEc2SkNqb0FXMjdBdk1fRFRGRnVxVnBVbzRJazBDSWhTVksxb1Z3aTdERHYwZV9vRk9pMmc4OUdyUzdWTVl0clFiVW40VC1ZU0dlUlEzOUFxV3FMN1BNdWZtTXJTZUNqNk1CZC1jQ1JMTm1IdUFicmFxVi1lSUpsSy1rc3lqZVVpQXk0RDFreUZSSWZWRDFPU2d2UVppS3pxNGfSAcsBQVVfeXFMUGptak56eGxsdnpaZmt2ejRFRWdsck5lcEZFV0NpaGhwaHd0SnFqZDA4R1NSWmNZTUFFQ3QzbmZ5TEZMelJpZXctR0s4UEZjSEZhZnBrNFVNRVY0Z0l6RnFRT1dmdlBFSi1NRGhiUXYwLXNXMEZHeURNOURlTGpwLVlDQ3c5UFlMNjRZck5hWTRnbGhjZnc0YkR5eVlGd2J1ZkZ0RjctWnZYcDJfS0NEcU1jT1c0ay1WVEFjcVQweENBQzBZRXdHdWpEX3M?oc=5",
+      "source": "Vanguard News",
+      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "geoScope": "nigeria",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Property Investors Urged to Prioritise Location and Infrastructure in Rivers",
+      "description": "Property Investors Urged to Prioritise Location and Infrastructure in Rivers&nbsp;&nbsp;https://www.nigeriahousingmarket.com/",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdjJ1THJjM2ctdi0xUGlZdGE2bWotaTZRUkNSWTNINTBqTTh5N1FXekgzWVFCTldueDJ6NU9HTHY4ckgxaElDY2V0S3RVZF9wU0ZxekkxYThVa241ZkRSM2d3cGVBbG1RbTlOMENWYkVCczhRS0U3VFpLSTlEQzFxWHhXVjhEUVBpZkh1Zl9ZTGVPV2ZhTlQweHVlTl95eVU?oc=5",
+      "source": "https://www.nigeriahousingmarket.com/",
+      "publishedAt": "Tue, 01 Dec 2026 14:27:50 GMT",
       "geoScope": "nigeria",
       "sentiment": "neutral"
     },
@@ -784,38 +820,20 @@
       "sentiment": "neutral"
     },
     {
-      "title": "EFCC arraigns siblings for alleged land fraud",
-      "description": "EFCC arraigns siblings for alleged land fraud&nbsp;&nbsp;Punch Newspapers",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EZDgzYzZMTjR2LWJhZzBsaVFKS0NDZjRhdnc0ZWpNUHhpV0owZHJ4Sy1hSjJReDlpb1paaC1RX0tsb2FKcUhad3ZRWndMSUdqWmNNX0dxVEtROTZEODNlYXpscHNJZWJrS1NMSFpTU1FZclZr?oc=5",
-      "source": "Punch Newspapers",
-      "publishedAt": "Sat, 04 Jul 2026 07:00:00 GMT",
-      "geoScope": "nigeria",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Parents Bought Property, Died Trying to Recover It From Naval Occupation. Children Win in Court, Yet Navy Appeals",
-      "description": "Parents Bought Property, Died Trying to Recover It From Naval Occupation. Children Win in Court, Yet Navy Appeals&nbsp;&nbsp;FIJ NG",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSXRhNUNLcjhodE94OFhuQzhMdlNGZk5QOXZwcExrN29Ub0VzN3BRYkhwUmY5XzNsazRBMDR0eXQ2eUNtVGxUVnc0cThTZEFqd0NfVDR5SFJPOXBOUjJjU1YyUTFnYVNCSC1HZjFyM3NqRW5EUmVoVkxKUndhSm02bGhkMERoakxIQklseDVnYnplT0F6bFk1dE9COGdINTJSYW02UTVTbmdaLVIyLW9rYm12Rl9aSVpiTzVZQUN3d01oYU1GdVY2Wk9aVEl1R0E?oc=5",
-      "source": "FIJ NG",
-      "publishedAt": "Mon, 06 Jul 2026 07:00:00 GMT",
-      "geoScope": "nigeria",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Floods Damage Bridge, Destroy Property in Osun Communities",
-      "description": "Floods Damage Bridge, Destroy Property in Osun Communities&nbsp;&nbsp;Nigeria Info FM",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNllQLW5TcWpOOEFyMnVqUlExQ213WnVaMUpvZHZTZU9ibVZiS2RFei1fU3RLQXJkSTdTTnFKbjMyeWVHdGp6VnJEOG5vTjNkZ3oxU0VILW53ajV0UjA4VkVuVjQ5TnlFLVIyS1VFRGgtTWFLX3ItZG9xUThINFlBRTlNbGVvV2I0aGFLR1Vrd3pkSmhrTGJuQ1ZmY1FRYzJnTUNtRHBfcG1sdkVyZERubV9aOA?oc=5",
-      "source": "Nigeria Info FM",
-      "publishedAt": "Tue, 29 Sep 2026 15:21:11 GMT",
-      "geoScope": "nigeria",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Inside Ankora Nexus playbook for restoring trust in Lagos real estate",
-      "description": "Inside Ankora Nexus playbook for restoring trust in Lagos real estate&nbsp;&nbsp;Business News Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMDdHZEQ4d2EtaTdsUS00aWZpd0lFclBTcURkdlJ5WW9Ba1ZnVTNLQTdSbG82SUIzOVZNbGk3NTlSUkdNd1ZVYXVlQ29waUs4NUtrZDZPVnI2WUJHRmJJVGNiY3dsemZIdGkxcXlFTHpjaVdDaEJ3VWptdGZZTXRMdXA4VW5jamxtYTF4RjZOcHlJa0V6c2NOa3E5QV9xcWV2eExoOUdnZm5hN3dXZmVBaQ?oc=5",
+      "title": "Real estate firm promotes pupils’ protection with safety signs at Lagos school",
+      "description": "Real estate firm promotes pupils’ protection with safety signs at Lagos school&nbsp;&nbsp;Business News Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUW9MQTN2Y2IzYjQySVp6ZmJmcThYMGpKSWdfNDBCMDc2bURuSFJoOFNnNkFDMUpBMVhtUXRkOUVUOEZZelRpaVFRZi1LOUh5eTBZdWJsbFVwSHhzZHFHd01MMG1KOE1aRWtMMXFxTldkWlB4TGs3NlNCeE1qV3k5clpxSTRFbGtqQjZFWkZyN3BXa0VrM0JEcXlxV1U5UVZHSDVWR2w4ai1KdGRaUTJZSVkxb3dIOWk2dl9LNFRn?oc=5",
       "source": "Business News Nigeria",
-      "publishedAt": "Fri, 04 Dec 2026 11:21:42 GMT",
+      "publishedAt": "Mon, 07 Dec 2026 16:51:49 GMT",
+      "geoScope": "lagos",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Real estate firm delivers over 60 Lagos homes",
+      "description": "Real estate firm delivers over 60 Lagos homes&nbsp;&nbsp;Punch Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93WEp5NERfZmxWMGRvb29lSF8xdnRfSkxNdVFNbXN6Rm9tSERaNHRwai14VGtEZ3FWQTFSQWhhY1ZHa0UyMExhb2xOZTVoaTNzOGdHM0Y3ZGUxb3Vqa09FLVdORkR6bmJnZ2RKa3FjUmFFaF9L?oc=5",
+      "source": "Punch Newspapers",
+      "publishedAt": "Mon, 07 Dec 2026 00:11:48 GMT",
       "geoScope": "lagos",
       "sentiment": "neutral"
     },
@@ -829,83 +847,74 @@
       "sentiment": "neutral"
     },
     {
-      "title": "UAE Consul General Attends Inauguration of Reportage Group Office in Lagos, Marking the Entry of a Leading UAE Real Estate Company into Nigeria",
-      "description": "UAE Consul General Attends Inauguration of Reportage Group Office in Lagos, Marking the Entry of a Leading UAE Real Estate Company into Nigeria&nbsp;&nbsp;وزارة الخارجية الإماراتية",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORk8xMGdTOGpQVVhELTd4XzhJLWtwMzVKYUk4V2xMeWotUkk0Z1AxOXlfa2VrMkNiX1BVUTBuUkZUZHhGdDRqYlJqWnd1T1BrTjZlSC0xbXBpaW1uUjVaWk5kZXdGUDhTUkNqblRndVZac3lKOGdneDBNcjhKZjg5N3dsSERpdVdGQW5fQWNMci1oVHZrUHN0VjdxWQ?oc=5",
-      "source": "وزارة الخارجية الإماراتية",
-      "publishedAt": "Tue, 01 Dec 2026 17:40:22 GMT",
+      "title": "Developer advocates well-planned residential communities, delivers 60 homes in Lagos",
+      "description": "Developer advocates well-planned residential communities, delivers 60 homes in Lagos&nbsp;&nbsp;The Guardian Nigeria News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcFFDMzc0d1E1RDNtX3laSklaYTNSTVl5WjdWRERQclJjb29KY05HdFR5dGhFNXdnYXJoaUJDWGpuUFg0dWd0MW41OENZQ3R5Qjk5RGJIcXZGTnAtZjFMV2ZuR2RpbWpoYlY3QzZUQWNRRnVaUkxqbU9VV0NTZVlfeEdXVmNqZmltNVUxako5alF2bXFUQVdISjF2dFl4STZTY1ZiZnF3c0M5Wm5MbzBMVms2TDVsZzVPYXhldHdNaXoyMHM?oc=5",
+      "source": "The Guardian Nigeria News",
+      "publishedAt": "Sun, 06 Dec 2026 14:01:37 GMT",
       "geoScope": "lagos",
       "sentiment": "neutral"
     },
     {
-      "title": "Landvest Taps Lagos Coastal Highway Growth Potential with Project ‘Riviera’",
-      "description": "Landvest Taps Lagos Coastal Highway Growth Potential with Project ‘Riviera’&nbsp;&nbsp;THISDAYLIVE",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdDQySTZneUViZU5UamhXSl9BNWxoQkZCc3F2Z3lvUEJBTmcxMUlGaUpxMDNVd2dIVkVRNDVfNHNrMGVGVzlEMVg1d3p4dXpWVkk2a2FVRmI4SUVYMmgyYVhmYmhNYjhnZ0NGejl3dUQ2NjA3UnNfV01qaXJBd3RtQ1FqLWhDd01TNG1HVFBtM2JhaEJSQUtnZ1FJOFhCbDFuWkRoR2hvMURTT2xjd09zbllBQQ?oc=5",
+      "title": "Inside Ankora Nexus playbook for restoring trust in Lagos real estate",
+      "description": "Inside Ankora Nexus playbook for restoring trust in Lagos real estate&nbsp;&nbsp;Business News Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMDdHZEQ4d2EtaTdsUS00aWZpd0lFclBTcURkdlJ5WW9Ba1ZnVTNLQTdSbG82SUIzOVZNbGk3NTlSUkdNd1ZVYXVlQ29waUs4NUtrZDZPVnI2WUJHRmJJVGNiY3dsemZIdGkxcXlFTHpjaVdDaEJ3VWptdGZZTXRMdXA4VW5jamxtYTF4RjZOcHlJa0V6c2NOa3E5QV9xcWV2eExoOUdnZm5hN3dXZmVBaQ?oc=5",
+      "source": "Business News Nigeria",
+      "publishedAt": "Fri, 04 Dec 2026 11:21:42 GMT",
+      "geoScope": "lagos",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Minister: FG’s Ibeju-Lekki Housing Project 90% Complete",
+      "description": "Minister: FG’s Ibeju-Lekki Housing Project 90% Complete&nbsp;&nbsp;THISDAYLIVE",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbnZhTEtsNUF1ZnBHRDFFNkxRZm5kcmxobXVQV09BbHR5MnBCRmk2ZF84aW8yZGFUUHp2TzlZQVUyT1gyYnM5ZE92STZqOUhfYW5nbHRpZmFtYWlhWUNvQXA4S3pEbzMteER2Q2xuYU1BTnA3bE84ei16S2t3Q3dCTF91SUlLQkJVQllfbjlWSWtSaEhqMEpN?oc=5",
       "source": "THISDAYLIVE",
-      "publishedAt": "Thu, 03 Dec 2026 08:47:38 GMT",
-      "geoScope": "lagos",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Afriland properties, LSDPC begin construction of Heirs Falomo Towers",
-      "description": "Afriland properties, LSDPC begin construction of Heirs Falomo Towers&nbsp;&nbsp;Daily Trust",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZmc0NUNXbkNqV1RENFF3ZElTUGNWbnh3V1dzeUR5bkhXc09NbkJSdHU4ODBMcWtKSl9oWkhTQVNYU2IzbnZ5ZXZ0ZENhemZENjFWeFp6WlhkcUtKRFZvbFJhbldOaWxKWXNka1VTcFlKQlRBbWhzSkgwMFN6WDl2UGhYYzF2enQtaFZWOERKbDN0SGVScGc?oc=5",
-      "source": "Daily Trust",
-      "publishedAt": "Fri, 04 Dec 2026 05:40:12 GMT",
+      "publishedAt": "Tue, 16 Jun 2026 07:00:00 GMT",
       "geoScope": "lagos",
       "sentiment": "neutral"
     },
     {
       "title": "Landgate Investments Hands Over Ajah Homes, Plans 300-Unit Ibeju-Lekki Estate",
-      "description": "Landgate Investments Hands Over Ajah Homes, Plans 300-Unit Ibeju-Lekki Estate&nbsp;&nbsp;Reno Gazette Journal",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYWF1cGdidmc3eThQREhNLTNQNlMzMWZEM0gzSDZ1aUVla3VHOWJHQ3MwejlDWTJXUlY0TGJpTmpnN1lNeVVTWFgxTnRkeVpRdi1zYjlrbGp6MkxrbEp4X1c4N0FXOEEwRXRsU05ld3NrZDVpOE1rN3hneVpIbC14dHRJQUQ5a3BYNjhuMG1YWEE1ZlUyb1J0Vy10STZUZjhfOXV6RU9WaDhIdWliaWdxUEZadlNVc0lxYVh3M2xpVmdlUQ?oc=5",
-      "source": "Reno Gazette Journal",
+      "description": "Landgate Investments Hands Over Ajah Homes, Plans 300-Unit Ibeju-Lekki Estate&nbsp;&nbsp;Detroit Free Press",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUldUMVBOY0xxaU9Ybk5pd0dPWXFvZFFVdnRBTEhveVVMOVgzS2NtaDdrZ0NYS3VVRGpCZkxlUzVod0xOSnFfTmdXdnpmT1Y4dHZwQVZ2bG9vVHc2NElmNk5NU1RhTUJCdU50MnluUElpdHVoaFBPOGxPd1lmaHMzekVkS0JrOXZzb2Z3eFdJSDZFOG9vNVNjb0g5eXFqRFdaV0owSUI5UEx0OG5keV9NSXNGVUZIaG5ROWVidWZNQlV6a2tw?oc=5",
+      "source": "Detroit Free Press",
       "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
       "geoScope": "lagos",
       "sentiment": "neutral"
     },
     {
-      "title": "Why People Are Buying Properties In IBEJU-LEKKI",
-      "description": "Why People Are Buying Properties In IBEJU-LEKKI&nbsp;&nbsp;City People Magazine",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWHdGSXdiamYzWEE0eFVJUzVxc3BrNjk4NGFLX2YxUGhuUjJiM3dFWG1rOVVlZ0JxNVVyNThuMVpjMGZzWEpCYUpuNDhBczN1aUpuYVF3V1JVZzV6ajdZNmxqQllMVmcxeTFkbGlEU2U3dXhfZEpmSmdMYnMteGJyTHgwbw?oc=5",
-      "source": "City People Magazine",
-      "publishedAt": "Sun, 04 Oct 2026 07:00:00 GMT",
+      "title": "Harmony expands estate developments across Ibeju-Lekki",
+      "description": "Harmony expands estate developments across Ibeju-Lekki&nbsp;&nbsp;The Sun Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93b2lCSFNtOVlUcjQ5SFNZdTBEN1dZUS1WZ3BQSEoySGtNZFlXT0dWMW55R1ZVWmN3UnEyRUplY3BXVVVYUW9zbUJwTXY2NnZoUnNIOEFCNXlybHBkdlNwdGtnYXVFSzR5dG1EVTBuaG1CM1U2TDl1ZmpYaTA1dw?oc=5",
+      "source": "The Sun Nigeria",
+      "publishedAt": "Tue, 24 Feb 2026 08:00:00 GMT",
       "geoScope": "lagos",
       "sentiment": "neutral"
     },
     {
-      "title": "EKEDP Reports Power Outage Across Lekki, Ajah and Ibeju-Lekki",
-      "description": "EKEDP Reports Power Outage Across Lekki, Ajah and Ibeju-Lekki&nbsp;&nbsp;nigeriahousingmarket.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLUVKazFYeUZSdHNUbjkzSklKWExmNkZEZ2tKZW9VQ0ktVXAyS2ZBZzVDcGppbnQ4ZGw5ZmxUdjRzTGRQakZvM2M5LWxScUVWZjdsd2pFMDh2UFBsbGNReTYyUVpKNS14LWVtbW1xZndCOEEybVVfRllhZ1pGcmUwNnNsWGZSNWctMnBRS2V6WkpMRU12aW5mbVF3?oc=5",
-      "source": "nigeriahousingmarket.com",
-      "publishedAt": "Wed, 02 Sep 2026 07:00:00 GMT",
-      "geoScope": "lagos",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "FG partners Harmony Gardens, Metroscape to build 2,000 homes in Ibeju-Lekki",
-      "description": "FG partners Harmony Gardens, Metroscape to build 2,000 homes in Ibeju-Lekki&nbsp;&nbsp;Nairametrics",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOREd4b1pQMTV3V3FCYzJMVHR3RkwzZW1Jci1MRmphREJ0QXlob2hJZExPYVBpSjlLYkotUGNVRVRGMEhCcE9QOEhDVDA3M012UmdEWGstNnpSOE1MMTY2N25JWkZKN0xmaEFIZkVRVmJPbXRWeVFjREhZaVNqLXB3YnR3dWJaM2xOS1Njbk1IS01TeVdOZ3N4ZlRKU2t2RDF5SGZVNW1NSmVZeTN1cDdz?oc=5",
-      "source": "Nairametrics",
-      "publishedAt": "Sat, 31 Oct 2026 07:00:00 GMT",
-      "geoScope": "lagos",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "LASG allocates land to 98 Lekki communities, assures of planned development",
-      "description": "LASG allocates land to 98 Lekki communities, assures of planned development&nbsp;&nbsp;The Nation Newspaper",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM0tKODJEcjk4UlVXVU5Uc1l5YVNpWFNDcFpfVkgyTjBoc1M5NXZhTUhSNW50TzlCWHRzbmpfNC1rNzM0V2JiNGphVEJFOXhCM3RZN1Mxc3Z4dy1NRzFFRG1JMXdDbzNJLVV5bGNUeU5qOE1lVV9PZXF6dVlKang3LUg1YzJyWUlRX3ZKdjNDZDhNRkh3SjA0MHJKTGVKeXpkUjVJd1FsYWvSAa4BQVVfeXFMTkhQUGNQMnpydGVtT0J6a0lURlNHbUpvZXVCNmRUZ09sR1VudUJyWHJPamJZOEFZaHVvNWxUczlYM05DZ1hIQ3pFSVZtWnZ0RkxsVWNFa0RJSExvNkJOb2RjM2N3SGRiaVRTbnk2ZGJic0pGZFFta3cwcl94UG5IMmp6Q1pMS2NsRmdYMlc3dEVTM3RtaVE3bFJlNUY4Rlc5WFlscVFQVFA4U0RXdGh3?oc=5",
-      "source": "The Nation Newspaper",
+      "title": "Sanwo-Olu presents land allocation letters to 98 villages in Ibeju-Lekki",
+      "description": "Sanwo-Olu presents land allocation letters to 98 villages in Ibeju-Lekki&nbsp;&nbsp;Nigerian NewsDirect",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVlgtNW4xbjlpNk1wdHRIeUpVUnBfYTRQcndKWmZtOUhoV0tmS0wxVUlMaVhzaGE2TGZkeGF2U0xRS29FUVY1WGNJaVhncllmb0wwcGZWeVpIWjRrQ2Fvbmp1Zkt4MUZVMGhqOGoxdDN5aVc5TjBDY2hLWTM0N0tVZmU2ZUpVTTZVakMxWUVrTU1uQkNBYkcxajN2YVRKY3RyR01KQkszUQ?oc=5",
+      "source": "Nigerian NewsDirect",
       "publishedAt": "Wed, 29 Jul 2026 07:00:00 GMT",
       "geoScope": "lagos",
       "sentiment": "neutral"
     },
     {
-      "title": "Dynasquare Homes completes estate, hands over keys to owners",
-      "description": "Dynasquare Homes completes estate, hands over keys to owners&nbsp;&nbsp;Vanguard News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdG9xWm9xb1gteUZBUTVOTU01RVlBX0dmWG1IVm9ydHJEcEw5TGpaWUlHdUh1eWhMQWNMendaV040UjRMNlY0Mko3ckwwN3o2VTVYOGQyWnFROERkaDhtZUFicVhiU0ZzSDNJLVdrckcwQThYR0NTckJyU2JsVE5LZEFEdFZXX2lteE0zWmRjbW0xdHNBUlJqbThIU2rSAaIBQVVfeXFMTnMwUXdjYnVERHctUXFGUWVRNFRFZWM4TlNOSzJJTDI0ZG9PLXNQS28xSGh6NHFDeHZKOG5IQnpMTnVfRFVqbG5UVzBGZWxHd2l5N3ZBdHR6dXhNMEozWl8yZ1FnMllhSmRydnBBNEhSdktTY2ZRMUx3NDVTenBaMjl6MDdtZlJ2SEFIc3RvQVdtWnhIV1ZFUnZUZ3Zlclp2Ujhn?oc=5",
-      "source": "Vanguard News",
-      "publishedAt": "Mon, 05 Oct 2026 07:00:00 GMT",
+      "title": "Sanwo-Olu Presents Land Allocation Letters to 98 Communities in Lekki",
+      "description": "Sanwo-Olu Presents Land Allocation Letters to 98 Communities in Lekki&nbsp;&nbsp;THISDAYLIVE",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1E1M211dVRaajhXV1pGbVhwTWVHbDUzWkE0Nm5CeFVlVGQ5Y3VLUlA1VEYxRXFSc2FNQ3BsbGNZMmUtdzJVck05U2JyaGhJSVlWTGN0WGpDcVJTNk11bllkZmFMMjBweUx3YW5qVWNnSFBZaHhHVjNPZW4xRTRvZWxHcVMwTWtOdzl0UFdCWEo0TXprMEdEc2xMVjZKOWJ5aHVBWnFRZ0IzNE8xeWc?oc=5",
+      "source": "THISDAYLIVE",
+      "publishedAt": "Thu, 30 Jul 2026 07:00:00 GMT",
+      "geoScope": "lagos",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Lagos govt lists 176 illegal estates, issues developers ultimatum to obtain approvals (FULL LIST)",
+      "description": "Lagos govt lists 176 illegal estates, issues developers ultimatum to obtain approvals (FULL LIST)&nbsp;&nbsp;Premium Times Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUzk3VTA2Z0dMdkNuR1RESmJGVk1HS0NaZzRoLWZfSXc4TUJVMDE0aWF6YlBVRmZ0WmVfNVl0ZnUxZWV5RlZYM1lWb3g3ODJhRjJaNFpIODJLWWRZRkZyNXJUUzd4NTl1d0Z2WmVHRnZRNzQwS3B6QWZQc3NiMVNsYWEwMkNhTWhzQ1g0MkJRWTJRcVJHZzFhTlNVa1lFdVkzZ2pDZzdMUloyUTl1ZHhrUW1uUzZ0eUFqNFVPT2xvTF80b2dKM0FxUld3NjM3LTVNU0dUeC1ROEhPdTZPUVVCSnp3N0p3cXdnbHhoMUlYTQ?oc=5",
+      "source": "Premium Times Nigeria",
+      "publishedAt": "Mon, 04 Aug 2025 07:00:00 GMT",
       "geoScope": "lagos",
       "sentiment": "neutral"
     },
@@ -946,20 +955,20 @@
       "sentiment": "neutral"
     },
     {
+      "title": "Lagos luxury properties triple in value on strong demand, devaluation",
+      "description": "Lagos luxury properties triple in value on strong demand, devaluation&nbsp;&nbsp;Business News Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWlVZaVhaY2pzYlhQLVBEN1llVFRseDdfbEdKMnVCVkRraHVrV3FvNTgxLVFGOElwcndmSERHZHl5Y0p1VHJkWlo1eGVqTUI2WkhMRHZnMEJoLVNoQ0JrUGpnQXl0em9CNFQtQm95Qk9yUnN1T2lLcFZqQ2EtZkw1SGJQMFhnc2tqSGxFcDNUSVJCSHBGTkJPT1pIdFRQQnRKdEdXdUwzY2RHSWJPQTV2ajB3?oc=5",
+      "source": "Business News Nigeria",
+      "publishedAt": "Tue, 17 Feb 2026 08:00:00 GMT",
+      "geoScope": "lagos",
+      "sentiment": "neutral"
+    },
+    {
       "title": "Investing In Lagos Real Estate: Key Government Reforms And Opportunities For Investors And Developers",
       "description": "Investing In Lagos Real Estate: Key Government Reforms And Opportunities For Investors And Developers&nbsp;&nbsp;Legal 500",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdHN2Z1B4RzRqMEQtWG5qUy1Femh1bDJGMjFiOVFhODY5aVRfSWtBZWhMNU5hbWZsWVZOLVVab0pEeS16eWFLcHl1NldkT2xoaGlldnUxTXNYZzVXYkVHTVpaNnRlSkhvNk9UYmlFbVBiWDlyYWlXcTc4SnJLU1pBM21ERjR4VlhWRHdKZ1VzbHlXcEJzSXIxcUhjaHpNclZTZTJ0bFl6d0xacTdmNUF5ZHBVdzU4c0c0WVVoRXJuZkxGNUxjcFJsTHVGRE9ueENDd2lCZUtrV3hHd01zOGFvRWthamNSYnM1bEhiOVQzWERiZDFYaWlKa1VVeHRvSHFmdzlkWDd3?oc=5",
       "source": "Legal 500",
       "publishedAt": "Wed, 15 Jul 2026 07:00:00 GMT",
-      "geoScope": "lagos",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "How demand for high-end property fuels investment in first-tier cities",
-      "description": "How demand for high-end property fuels investment in first-tier cities&nbsp;&nbsp;The Guardian Nigeria News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTGY2ckVtOVdidWd3SHJCdWxueGctd2RTdWtGdEVyeDE2S2MwVzJlTXlwam0xa0VibXd5T2l2MTRCOVNHYzVkUFJXWGxCa05BdTlhbE1rTXdleDVnS0gwQ1JZU3BwUHdZNk93aDRURmlFY3dUcEs5YlRBT3NOTFpiZWJzQTdyb2JiZEo3R2EwanNsSEhvb1Y2alRySXh0Tk1WbVE?oc=5",
-      "source": "The Guardian Nigeria News",
-      "publishedAt": "Mon, 16 Mar 2026 07:00:00 GMT",
       "geoScope": "lagos",
       "sentiment": "neutral"
     }

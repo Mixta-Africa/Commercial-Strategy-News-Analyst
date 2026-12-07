@@ -5012,6 +5012,38 @@
           "count": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "articleCount": 11,
+      "sentimentBreakdown": {
+        "bullish": 1,
+        "neutral": 8,
+        "bearish": 2
+      },
+      "averageSentiment": "neutral",
+      "topTopics": [
+        {
+          "topic": "affordable housing",
+          "count": 2
+        },
+        {
+          "topic": "digitalization",
+          "count": 2
+        },
+        {
+          "topic": "land administration",
+          "count": 2
+        },
+        {
+          "topic": "smart city",
+          "count": 2
+        },
+        {
+          "topic": "Enugu",
+          "count": 2
+        }
+      ]
     }
   ]
 }

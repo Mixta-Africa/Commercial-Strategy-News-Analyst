@@ -1,90 +1,93 @@
 {
   "7day": {
-    "articleCount": 4,
+    "articleCount": 11,
     "sentimentBreakdown": {
       "bullish": 1,
-      "neutral": 3
+      "neutral": 8,
+      "bearish": 2
     },
     "topTopics": [
       {
-        "topic": "trust",
+        "topic": "affordable housing",
         "count": 2
       },
       {
-        "topic": "homeownership",
-        "count": 1
+        "topic": "digitalization",
+        "count": 2
       },
       {
-        "topic": "community planning",
-        "count": 1
+        "topic": "land administration",
+        "count": 2
       },
       {
-        "topic": "delivery",
-        "count": 1
+        "topic": "smart city",
+        "count": 2
       },
       {
-        "topic": "residential development",
-        "count": 1
+        "topic": "Enugu",
+        "count": 2
       }
     ],
     "averageSentiment": "neutral"
   },
   "30day": {
-    "articleCount": 4,
+    "articleCount": 11,
     "sentimentBreakdown": {
       "bullish": 1,
-      "neutral": 3
+      "neutral": 8,
+      "bearish": 2
     },
     "topTopics": [
       {
-        "topic": "trust",
+        "topic": "affordable housing",
         "count": 2
       },
       {
-        "topic": "homeownership",
-        "count": 1
+        "topic": "digitalization",
+        "count": 2
       },
       {
-        "topic": "community planning",
-        "count": 1
+        "topic": "land administration",
+        "count": 2
       },
       {
-        "topic": "delivery",
-        "count": 1
+        "topic": "smart city",
+        "count": 2
       },
       {
-        "topic": "residential development",
-        "count": 1
+        "topic": "Enugu",
+        "count": 2
       }
     ],
     "averageSentiment": "neutral"
   },
   "90day": {
-    "articleCount": 4,
+    "articleCount": 11,
     "sentimentBreakdown": {
       "bullish": 1,
-      "neutral": 3
+      "neutral": 8,
+      "bearish": 2
     },
     "topTopics": [
       {
-        "topic": "trust",
+        "topic": "affordable housing",
         "count": 2
       },
       {
-        "topic": "homeownership",
-        "count": 1
+        "topic": "digitalization",
+        "count": 2
       },
       {
-        "topic": "community planning",
-        "count": 1
+        "topic": "land administration",
+        "count": 2
       },
       {
-        "topic": "delivery",
-        "count": 1
+        "topic": "smart city",
+        "count": 2
       },
       {
-        "topic": "residential development",
-        "count": 1
+        "topic": "Enugu",
+        "count": 2
       }
     ],
     "averageSentiment": "neutral"

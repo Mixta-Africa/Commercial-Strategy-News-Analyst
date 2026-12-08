@@ -5044,6 +5044,38 @@
           "count": 2
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "articleCount": 14,
+      "sentimentBreakdown": {
+        "neutral": 9,
+        "bullish": 3,
+        "bearish": 2
+      },
+      "averageSentiment": "neutral",
+      "topTopics": [
+        {
+          "topic": "Ikoyi",
+          "count": 2
+        },
+        {
+          "topic": "political violence",
+          "count": 1
+        },
+        {
+          "topic": "property security",
+          "count": 1
+        },
+        {
+          "topic": "police investigation",
+          "count": 1
+        },
+        {
+          "topic": "Oyo State",
+          "count": 1
+        }
+      ]
     }
   ]
 }

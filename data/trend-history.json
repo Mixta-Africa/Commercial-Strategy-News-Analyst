@@ -5076,6 +5076,38 @@
           "count": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "articleCount": 15,
+      "sentimentBreakdown": {
+        "neutral": 9,
+        "bullish": 4,
+        "bearish": 2
+      },
+      "averageSentiment": "neutral",
+      "topTopics": [
+        {
+          "topic": "Lagos real estate",
+          "count": 3
+        },
+        {
+          "topic": "Fed",
+          "count": 1
+        },
+        {
+          "topic": "interest rates",
+          "count": 1
+        },
+        {
+          "topic": "home sales",
+          "count": 1
+        },
+        {
+          "topic": "housing market",
+          "count": 1
+        }
+      ]
     }
   ]
 }

@@ -5108,6 +5108,37 @@
           "count": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "articleCount": 11,
+      "sentimentBreakdown": {
+        "neutral": 9,
+        "bearish": 2
+      },
+      "averageSentiment": "neutral",
+      "topTopics": [
+        {
+          "topic": "investment",
+          "count": 2
+        },
+        {
+          "topic": "fraud",
+          "count": 1
+        },
+        {
+          "topic": "EFCC",
+          "count": 1
+        },
+        {
+          "topic": "property",
+          "count": 1
+        },
+        {
+          "topic": "regulation",
+          "count": 1
+        }
+      ]
     }
   ]
 }

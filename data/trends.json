@@ -1,92 +1,89 @@
 {
   "7day": {
-    "articleCount": 15,
+    "articleCount": 11,
     "sentimentBreakdown": {
       "neutral": 9,
-      "bullish": 4,
       "bearish": 2
     },
     "topTopics": [
       {
-        "topic": "Lagos real estate",
-        "count": 3
+        "topic": "investment",
+        "count": 2
       },
       {
-        "topic": "Fed",
+        "topic": "fraud",
         "count": 1
       },
       {
-        "topic": "interest rates",
+        "topic": "EFCC",
         "count": 1
       },
       {
-        "topic": "home sales",
+        "topic": "property",
         "count": 1
       },
       {
-        "topic": "housing market",
+        "topic": "regulation",
         "count": 1
       }
     ],
     "averageSentiment": "neutral"
   },
   "30day": {
-    "articleCount": 15,
+    "articleCount": 11,
     "sentimentBreakdown": {
       "neutral": 9,
-      "bullish": 4,
       "bearish": 2
     },
     "topTopics": [
       {
-        "topic": "Lagos real estate",
-        "count": 3
+        "topic": "investment",
+        "count": 2
       },
       {
-        "topic": "Fed",
+        "topic": "fraud",
         "count": 1
       },
       {
-        "topic": "interest rates",
+        "topic": "EFCC",
         "count": 1
       },
       {
-        "topic": "home sales",
+        "topic": "property",
         "count": 1
       },
       {
-        "topic": "housing market",
+        "topic": "regulation",
         "count": 1
       }
     ],
     "averageSentiment": "neutral"
   },
   "90day": {
-    "articleCount": 15,
+    "articleCount": 11,
     "sentimentBreakdown": {
       "neutral": 9,
-      "bullish": 4,
       "bearish": 2
     },
     "topTopics": [
       {
-        "topic": "Lagos real estate",
-        "count": 3
+        "topic": "investment",
+        "count": 2
       },
       {
-        "topic": "Fed",
+        "topic": "fraud",
         "count": 1
       },
       {
-        "topic": "interest rates",
+        "topic": "EFCC",
         "count": 1
       },
       {
-        "topic": "home sales",
+        "topic": "property",
         "count": 1
       },
       {
-        "topic": "housing market",
+        "topic": "regulation",
         "count": 1
       }
     ],

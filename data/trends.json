@@ -1,92 +1,95 @@
 {
   "7day": {
-    "articleCount": 7,
+    "articleCount": 6,
     "sentimentBreakdown": {
-      "neutral": 5,
-      "bearish": 2
+      "bearish": 3,
+      "neutral": 1,
+      "bullish": 2
     },
     "topTopics": [
       {
-        "topic": "security",
-        "count": 2
-      },
-      {
-        "topic": "reconstruction",
-        "count": 2
-      },
-      {
-        "topic": "influencer",
+        "topic": "property ownership",
         "count": 1
       },
       {
-        "topic": "property-agent",
+        "topic": "land title",
         "count": 1
       },
       {
-        "topic": "trust",
+        "topic": "Certificate of Occupancy",
+        "count": 1
+      },
+      {
+        "topic": "government acquisition",
+        "count": 1
+      },
+      {
+        "topic": "defective records",
         "count": 1
       }
     ],
-    "averageSentiment": "neutral"
+    "averageSentiment": "bearish"
   },
   "30day": {
-    "articleCount": 7,
+    "articleCount": 6,
     "sentimentBreakdown": {
-      "neutral": 5,
-      "bearish": 2
+      "bearish": 3,
+      "neutral": 1,
+      "bullish": 2
     },
     "topTopics": [
       {
-        "topic": "security",
-        "count": 2
-      },
-      {
-        "topic": "reconstruction",
-        "count": 2
-      },
-      {
-        "topic": "influencer",
+        "topic": "property ownership",
         "count": 1
       },
       {
-        "topic": "property-agent",
+        "topic": "land title",
         "count": 1
       },
       {
-        "topic": "trust",
+        "topic": "Certificate of Occupancy",
+        "count": 1
+      },
+      {
+        "topic": "government acquisition",
+        "count": 1
+      },
+      {
+        "topic": "defective records",
         "count": 1
       }
     ],
-    "averageSentiment": "neutral"
+    "averageSentiment": "bearish"
   },
   "90day": {
-    "articleCount": 7,
+    "articleCount": 6,
     "sentimentBreakdown": {
-      "neutral": 5,
-      "bearish": 2
+      "bearish": 3,
+      "neutral": 1,
+      "bullish": 2
     },
     "topTopics": [
       {
-        "topic": "security",
-        "count": 2
-      },
-      {
-        "topic": "reconstruction",
-        "count": 2
-      },
-      {
-        "topic": "influencer",
+        "topic": "property ownership",
         "count": 1
       },
       {
-        "topic": "property-agent",
+        "topic": "land title",
         "count": 1
       },
       {
-        "topic": "trust",
+        "topic": "Certificate of Occupancy",
+        "count": 1
+      },
+      {
+        "topic": "government acquisition",
+        "count": 1
+      },
+      {
+        "topic": "defective records",
         "count": 1
       }
     ],
-    "averageSentiment": "neutral"
+    "averageSentiment": "bearish"
   }
 }

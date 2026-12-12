@@ -5170,6 +5170,38 @@
           "count": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "articleCount": 6,
+      "sentimentBreakdown": {
+        "bearish": 3,
+        "neutral": 1,
+        "bullish": 2
+      },
+      "averageSentiment": "bearish",
+      "topTopics": [
+        {
+          "topic": "property ownership",
+          "count": 1
+        },
+        {
+          "topic": "land title",
+          "count": 1
+        },
+        {
+          "topic": "Certificate of Occupancy",
+          "count": 1
+        },
+        {
+          "topic": "government acquisition",
+          "count": 1
+        },
+        {
+          "topic": "defective records",
+          "count": 1
+        }
+      ]
     }
   ]
 }

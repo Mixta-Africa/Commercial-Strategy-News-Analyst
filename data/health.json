@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T23:39:04.650Z",
+  "timestamp": "2026-12-11T23:59:42.907Z",
   "status": "healthy",
   "sources": {
     "gnews": {
@@ -9,12 +9,12 @@
     },
     "newsapi": {
       "ok": true,
-      "count": 72,
+      "count": 66,
       "error": null
     },
     "googlenews": {
       "ok": true,
-      "count": 126,
+      "count": 123,
       "error": null
     },
     "rss": {
@@ -22,27 +22,27 @@
       "feeds": {
         "ThisDay": {
           "ok": true,
-          "count": 1,
+          "count": 5,
           "error": null
         },
         "Premium Times": {
           "ok": true,
-          "count": 2,
+          "count": 3,
           "error": null
         },
         "BusinessDay": {
           "ok": true,
-          "count": 0,
+          "count": 1,
           "error": null
         },
         "Nairametrics": {
           "ok": true,
-          "count": 7,
+          "count": 3,
           "error": null
         },
         "Daily Trust": {
           "ok": true,
-          "count": 5,
+          "count": 3,
           "error": null
         },
         "The Punch (Business)": {
@@ -79,14 +79,14 @@
     }
   },
   "counts": {
-    "raw": 233,
-    "filtered": 15,
-    "analyzed": 11,
-    "aiFallbacks": 1
+    "raw": 224,
+    "filtered": 7,
+    "analyzed": 7,
+    "aiFallbacks": 0
   },
   "synthesis": {
     "ok": true,
-    "themes": 4
+    "themes": 2
   },
   "email": {
     "sent": true

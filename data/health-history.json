@@ -1,13 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-10-13T14:40:22.392Z",
-      "status": "degraded",
-      "filtered": 15,
-      "themes": 0,
-      "warnings": 3
-    },
-    {
       "timestamp": "2026-10-14T12:32:52.617Z",
       "status": "healthy",
       "filtered": 15,
@@ -418,6 +411,13 @@
       "status": "healthy",
       "filtered": 13,
       "themes": 3,
+      "warnings": 2
+    },
+    {
+      "timestamp": "2026-12-13T22:24:32.736Z",
+      "status": "healthy",
+      "filtered": 8,
+      "themes": 2,
       "warnings": 2
     }
   ]

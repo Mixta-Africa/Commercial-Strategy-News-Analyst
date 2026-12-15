@@ -1,27 +1,75 @@
 {
   "themes": [
     {
-      "label": "Market-Wide Housing Collapses, Fraud, and Rising Costs Alarm Stakeholders",
+      "label": "Title Fraud Exposure Demands Strict Verification Across Sales Channels",
       "count": 1,
-      "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-13",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
       "history": [
-        "2026-12-13"
+        "2026-12-15"
       ],
       "detail": {
-        "what_happened": "Stakeholders have raised alarms over building collapses, fraud, and rising costs in the Nigerian housing sector [4].",
-        "why_it_matters_to_mixta": "Buyer anxiety regarding construction integrity and title fraud is at an all-time high in the Lagos corridor. As a 20+ year institutional developer with verified land documentation sequences and rigorous QA/QC engineering, Mixta can exploit this market friction to position Lakowe Annexe and Lagos New Town plots as a flight-to-safety asset class.",
-        "recommendation": "Launch an immediate digital trust campaign highlighting Mixta's 30,000+ homes delivered track record and transparent title sequence (Offer Letter to Deed of Assignment) to capture buyers fleeing fraudulent private developers.",
+        "what_happened": "Lagos property lawyer Kemi Naiyeju warned in a new digital publication that forged C of Os, fake Deeds of Assignment, falsified survey plans, and multiple sales of the same property remain major sources of buyer fraud due to skipped title verification [4].",
+        "why_it_matters_to_mixta": "While Mixta's institutional title integrity is a core competitive moat, rising consumer awareness of documentation fraud increases buyer anxiety during acquisition, making our four-step transaction documentation sequence (Offer Letter to Deed of Assignment/Sublease) a critical trust-building tool for retail and diaspora buyers.",
+        "recommendation": "Instruct the sales and legal teams to prominently feature our transparent documentation sequence in all diaspora campaigns ('Own It 4 Sure') to convert hesitant buyers wary of open-market land scams.",
+        "confidence": "medium",
+        "novelty": "new",
+        "sources": [
+          {
+            "title": "‘Title verification, documentation will curb property fraud in Nigeria’",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNkRvdEhJS3VyOWl3NXFweHQ0REltdTNhYS02RHdzdXdLLVNXUkh0MFR4Umt5c3Zkb05uYW9sMWljQTRFS0I0ci0tTVdRalZpN1YyVUFKUElhOGE2UGZ3LU4ycC1Td3h5S0hxQ3p0V3RMZmRfRUJKRVVNSzFPRU9mTGt3M3BkbDc4Szlud0dVX21MMzFqTjcyc0dtSnVheTA?oc=5",
+            "source": "The Guardian Nigeria News"
+          }
+        ],
+        "asOf": "2026-12-15"
+      }
+    },
+    {
+      "label": "Rising Construction and Maintenance Inflation Threatens Asset Lifecycle Returns",
+      "count": 1,
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "history": [
+        "2026-12-15"
+      ],
+      "detail": {
+        "what_happened": "The Guardian reports that high prices for building materials, labour, diesel, and facility management are driving up routine repair costs, warning that neglected properties lose rental appeal, occupancy, and market value [3].",
+        "why_it_matters_to_mixta": "Unchecked cost inflation directly threatens construction margins across active packages at Lakowe Annexe and Garden City Golf Annexe Phase 1, while elevating facility management liabilities across completed communities like Lakowe Lakes and Beechwood Park if service charge collections lag.",
+        "recommendation": "Direct the finance and engineering teams to audit contractor milestone pricing and enforce stringent QA/QC schedules to prevent costly post-construction rehabilitation before capital is disbursed.",
         "confidence": "medium",
         "novelty": "building",
         "sources": [
           {
-            "title": "Housing Crisis: Stakeholders Raise Alarm Over Collapses, Fraud, Rising Costs",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeXcwR0dNUDFNeGFYR3JpVW9yeGxwa3BjcmRqS3FBcXpmdVIwM2VkSks0T3lhVUN6VURvbjJLRTU4ZFhIWk9qNTl4TGdNU3ZRQXlqUHZrdHZHQm8yNlp5WjczUldTelpBM25ZUUJMeXk0dlJta0dLSWEybGMyVERRTDN2QmdPSXVjZ0JQN0l6aTFULWpDaGVCTEZ1ZDI?oc=5",
-            "source": "LEADERSHIP Newspapers"
+            "title": "Neglect, rising repair costs turn real estate assets into liabilities",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc3pwRDRJODhqXzRock94emtubTQ2b1RZTUZqOXRKZ1FkZ00zaWpCUENkSGM2UFloOXdyVTgxY3l0NVFaMF9ldlF0dmU1aW1UdGVoUk9IQXVPTjE1cVJJZmd5MjFJOE0zalZQWHhHRTdJZ1Z3WDhNSTM2aUxuMUtLcy1LTEg0SEFzS3dacnhrbGh6cVdud2w2cEhKZnltejg?oc=5",
+            "source": "The Guardian Nigeria News"
           }
         ],
-        "asOf": "2026-12-13"
+        "asOf": "2026-12-15"
+      }
+    },
+    {
+      "label": "Mainland Yields Outpace Island Premium: Brick & Click Report Validates Corridor Shift",
+      "count": 1,
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "history": [
+        "2026-12-15"
+      ],
+      "detail": {
+        "what_happened": "The Nigeria Real Estate Outlook 2027 report by Brick & Click Realty puts asking gross rental yields at 6.4% to 7.5% in Maryland, Ikeja and Abuja houses, compared to 3% to 6% for prime Lagos Island stock, driven by a 4,250-unit pipeline supply test in Victoria Island and Eko Atlantic [0].",
+        "why_it_matters_to_mixta": "This confirms investor preference for yield-generating secondary nodes over speculative prime luxury. It directly supports the long-term investment thesis for Lagos New Town (LNT) and Garden City Golf Annexe, while underlining that our mid-market rental and serviced plot offerings in fast-growing corridors are positioned precisely where demand is expanding.",
+        "recommendation": "Accelerate marketing messaging across the diaspora and domestic channels highlighting the rental-yield superiority of Lagos New Town and Garden City Golf Annexe over slowing Island stock before the Q1 review.",
+        "confidence": "medium",
+        "novelty": "new",
+        "sources": [
+          {
+            "title": "Report: Mainland Lagos, Abuja beat Ikoyi on rental yields as investors turn selective",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVnh2eWppM3BkMzlBUEdYU3FXUnpUUWtLUVVrN0xKRndhQ1E5LWxXWVozcmpOQWttTzNlZldab1c1RjJFUGJIbF9VdmlIZjAzTl9RXzhWM1hkNEJBZ09SbEpXVlJDY0RlN0xrRUVDLVIwMU1oeS1pbnFCRFFjWC12ZVplSTNlYWg1SEZFS2FIa3dfbXZNbDFmSHVqelJpTGdRbFRCYkJUMWF6b1U5cDMzZmpQalTSAboBQVVfeXFMTTFsS245WTJ5X1M0emh5T2ZHbHdxeWJIX0I5M3dTdWpZVEpxUl8zMVFKMTBBSWJKX1g1NlZNQS1XX1NvUEdiSEMtSFQxY2R5TTVoaDRKV1N6UE9Ta19haXk0MjVPSXBKUG96Ty15dzRrdmdNXzRqNXlQVGk5VzhjV1lXeTlXb0RIRVJ3aXN1QTZ4d1I1eUk4WEd4amQ3M2pybzlJSEgwT19LWGxKNmk2ZkxOaHBHT0VzM1Fn?oc=5",
+            "source": "The Nation Newspaper"
+          }
+        ],
+        "asOf": "2026-12-15"
       }
     },
     {
@@ -49,7 +97,31 @@
       }
     },
     {
-      "label": "Dangote Refinery Land Hurdles Highlight Ibeju-Lekki Infrastructure Friction",
+      "label": "Market-Wide Housing Collapses, Fraud, and Rising Costs Alarm Stakeholders",
+      "count": 1,
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
+      "history": [
+        "2026-12-13"
+      ],
+      "detail": {
+        "what_happened": "Stakeholders have raised alarms over building collapses, fraud, and rising costs in the Nigerian housing sector [4].",
+        "why_it_matters_to_mixta": "Buyer anxiety regarding construction integrity and title fraud is at an all-time high in the Lagos corridor. As a 20+ year institutional developer with verified land documentation sequences and rigorous QA/QC engineering, Mixta can exploit this market friction to position Lakowe Annexe and Lagos New Town plots as a flight-to-safety asset class.",
+        "recommendation": "Launch an immediate digital trust campaign highlighting Mixta's 30,000+ homes delivered track record and transparent title sequence (Offer Letter to Deed of Assignment) to capture buyers fleeing fraudulent private developers.",
+        "confidence": "medium",
+        "novelty": "building",
+        "sources": [
+          {
+            "title": "Housing Crisis: Stakeholders Raise Alarm Over Collapses, Fraud, Rising Costs",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeXcwR0dNUDFNeGFYR3JpVW9yeGxwa3BjcmRqS3FBcXpmdVIwM2VkSks0T3lhVUN6VURvbjJLRTU4ZFhIWk9qNTl4TGdNU3ZRQXlqUHZrdHZHQm8yNlp5WjczUldTelpBM25ZUUJMeXk0dlJta0dLSWEybGMyVERRTDN2QmdPSXVjZ0JQN0l6aTFULWpDaGVCTEZ1ZDI?oc=5",
+            "source": "LEADERSHIP Newspapers"
+          }
+        ],
+        "asOf": "2026-12-13"
+      }
+    },
+    {
+      "label": "AIBEN Financing Push Tightens Capital Competition",
       "count": 1,
       "firstSeen": "2026-12-12",
       "lastSeen": "2026-12-12",
@@ -57,16 +129,69 @@
         "2026-12-12"
       ],
       "detail": {
-        "what_happened": "Recent industry commentary recalling Dangote's refinery struggles has re-exposed the heavy toll that land acquisition hurdles and regulatory approval delays take on industrial and large-scale development along the Ibeju-Lekki corridor [5].",
-        "why_it_matters_to_mixta": "Because Lagos New Town (LNT), Lakowe Crossings, and Lakowe Annexe sit directly on the Ibeju-Lekki corridor, localized infrastructure delays and bureaucratic drag on state approvals directly threaten projected absorption rates and capital appreciation timelines.",
-        "recommendation": "Instruct the government relations and legal teams to audit all pending provisional layout approvals for Lakowe Annexe this week to isolate potential bureaucratic bottlenecks before they impact project delivery.",
+        "what_happened": "Real estate developers under the aegis of AIBEN are actively seeking long-term financing to ease funding constraints in the Lagos market [3].",
+        "why_it_matters_to_mixta": "As mid-tier competitors scramble for scarce long-term credit lines, our existing DFI relationships (EBRD, IFC) and the MOFI MREIF mortgage partnership provide a structural cost-of-capital advantage that protects our margin profile across Garden City Golf Annexe and Lagos New Town developments.",
+        "recommendation": "Escalate the MREIF mortgage onboarding pipeline with Access Bank to ensure our buyers have uninterrupted funding access while competing developers face higher borrowing costs.",
         "confidence": "medium",
+        "novelty": "new",
+        "sources": [
+          {
+            "title": "AIBEN seeks long-term financing for real estate developers",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc0JvZGNUVjVHeUY4Y0I3VE85cEdETG9OZHJkbnVRTzFndXcwZ3QwcExNZl9DeDlDb1d4LTRJU096U3pxdER2M0dLVjh6bG05SFpUT0lSX0FJMWtVWXU0R29CUG1Kamw4RzJtOHZDY0pNNnhFcUVXMzNMcTByQmFFbm5ITU52eXhtRnNNUUllRUlsU0RMVENGX29mNNIBoAFBVV95cUxPbVctRUdiRGFDVkpyWVl6d08wUDJJV0EyX1lvRm5IY1FNa09mOGdSTmtPYVpaNGFXYnczYklvNmd5eWpCWFN4eUhYM0pkclZWSDBhY2NQaFhNNjZ3cFBnaEhYQkdmdENrWmt2M2ZrRU5ScUFLZGVIdTNIcHNpcXJmeFNCU2k2dTdtYTE2ZlkybjRPS3VuQVhkajNNd1ZOendK?oc=5",
+            "source": "Vanguard News"
+          }
+        ],
+        "asOf": "2026-12-12"
+      }
+    },
+    {
+      "label": "Industry Fraud Scrutiny Amplifies Institutional Flight",
+      "count": 1,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "history": [
+        "2026-12-12"
+      ],
+      "detail": {
+        "what_happened": "Stakeholders at the Africa Housing Awards cautioned that building collapses, abandoned projects, and real estate fraud continue to undermine public trust, even as broader housing gains persist in Lagos [4, 5].",
+        "why_it_matters_to_mixta": "Retail buyers nursing losses from abandoned third-party developments are concentrating capital into established master-developers with proven delivery records. This consumer flight to safety directly benefits Mixta's 20+ year track record and 47 completed flagship projects, while putting pressure on unverified competitors.",
+        "recommendation": "Direct the marketing team to launch a targeted 'Delivered Record' digital campaign highlighting our 30,000+ homes and plots sold and 20,000+ completed units across Lagos New Town to capture fleeing retail capital before quarter-end.",
+        "confidence": "high",
         "novelty": "building",
         "sources": [
           {
-            "title": "Land acquisition hurdles expose cost of industrial development as Dangote recalls refinery struggles",
-            "url": "https://businessday.ng/farsight/article/land-acquisition-hurdles-expose-cost-of-industrial-development-as-dangote-recalls-refinery-struggles/",
-            "source": "BusinessDay"
+            "title": "Building collapses, fraud shouldn’t overshadow housing gains – Adebayo",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX0thQS15eU5SVEpQMF9wa241LVplTW96OV9BQ3N4aWZKNDdqNWROdjJ6MTB0ZDlpeG9yQllXRVpEMWNhUVZMbmRTOXVUaFdyNmM3aHFLQW4zVTJwSElHSm8xOGQ2RFUyWE9OMjZGUlJGUlA5RXR0N2tKVWNoS2tXR0RyeENmeUlFZUVUd25pTEJIVnBObzVHSm0xYnRYcVVlOTA1Q2RR0gGrAUFVX3lxTFBsWWU4Z2l1V3pwbHNMSzNfMnBKeHdHLWFCUmRGOVRTWnJoS2l1NGFYX1h6ZUZQSjk2S0lTOGZDWDBjTmVuMjN2cXdMa1RSNElqYS1HTE5VcWxIYjBrRjRpV2JFU2NtNV9Dc25Ca2ZJdGt5QXQ4VXB1TUl2ZUlYbnMySm1ZU3h4VmY0WFM0T3lLc3JyN19kWjBFclV2aG5uaUNyVVhSeW9Uck1KNA?oc=5",
+            "source": "Vanguard News"
+          },
+          {
+            "title": "Building Collapse, Fraud, High Costs: Housing Industry Under Pressure To Restore Public Trust",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVklxdmVMenlLRmVqQVFEc2dDQTVGQ1Z5SjJzNEd4TDFvSWZOUm5ab09kZ3dYamp3YndnQnpudVZvWURUWlFxN0tVSWJWUVpFUmh6WmlORG5ZRnlDSTJ1b1hZSVQwNjM0N2Y4NHB2ZUl1b1pPOVozbTFMalNaZmpQZjJCRm8td1lmakhOdHNaYWRMTEJWcERkMUZnOThLVThfZGpUWndsMDFYRUxudzl2YTZScw?oc=5",
+            "source": "LEADERSHIP Newspapers"
+          }
+        ],
+        "asOf": "2026-12-12"
+      }
+    },
+    {
+      "label": "Defective Title Warnings Threaten Lagos Landholders",
+      "count": 1,
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "history": [
+        "2026-12-12"
+      ],
+      "detail": {
+        "what_happened": "Property experts warn that landowners in Nigeria risk losing their properties despite holding Certificates of Occupancy due to defective records, competing claims, and government acquisitions [0].",
+        "why_it_matters_to_mixta": "Title anxiety directly compromises retail plot absorption at Lakowe Annexe and Lagos New Town if buyers fear legal exposure. However, Mixta's strict four-stage transaction documentation sequence—moving from Offer Letter to Deed of Assignment and Homeowners Agreement—serves as a primary trust differentiator against unverified title syndicates.",
+        "recommendation": "Instruct the Lagos commercial team to pull the title security and C of O provenance documentation into the front of all Lakowe Annexe and Lagos New Town sales pitches this week—defending our legal rigor protects conversion rates.",
+        "confidence": "medium",
+        "novelty": "new",
+        "sources": [
+          {
+            "title": "Landowners risk losing property despite C of O, experts warn",
+            "url": "https://punchng.com/landowners-risk-losing-property-despite-c-of-o-experts-warn/",
+            "source": "The Punch"
           }
         ],
         "asOf": "2026-12-12"
@@ -107,7 +232,7 @@
       }
     },
     {
-      "label": "Defective Title Warnings Threaten Lagos Landholders",
+      "label": "Dangote Refinery Land Hurdles Highlight Ibeju-Lekki Infrastructure Friction",
       "count": 1,
       "firstSeen": "2026-12-12",
       "lastSeen": "2026-12-12",
@@ -115,76 +240,23 @@
         "2026-12-12"
       ],
       "detail": {
-        "what_happened": "Property experts warn that landowners in Nigeria risk losing their properties despite holding Certificates of Occupancy due to defective records, competing claims, and government acquisitions [0].",
-        "why_it_matters_to_mixta": "Title anxiety directly compromises retail plot absorption at Lakowe Annexe and Lagos New Town if buyers fear legal exposure. However, Mixta's strict four-stage transaction documentation sequence—moving from Offer Letter to Deed of Assignment and Homeowners Agreement—serves as a primary trust differentiator against unverified title syndicates.",
-        "recommendation": "Instruct the Lagos commercial team to pull the title security and C of O provenance documentation into the front of all Lakowe Annexe and Lagos New Town sales pitches this week—defending our legal rigor protects conversion rates.",
+        "what_happened": "Recent industry commentary recalling Dangote's refinery struggles has re-exposed the heavy toll that land acquisition hurdles and regulatory approval delays take on industrial and large-scale development along the Ibeju-Lekki corridor [5].",
+        "why_it_matters_to_mixta": "Because Lagos New Town (LNT), Lakowe Crossings, and Lakowe Annexe sit directly on the Ibeju-Lekki corridor, localized infrastructure delays and bureaucratic drag on state approvals directly threaten projected absorption rates and capital appreciation timelines.",
+        "recommendation": "Instruct the government relations and legal teams to audit all pending provisional layout approvals for Lakowe Annexe this week to isolate potential bureaucratic bottlenecks before they impact project delivery.",
         "confidence": "medium",
-        "novelty": "new",
-        "sources": [
-          {
-            "title": "Landowners risk losing property despite C of O, experts warn",
-            "url": "https://punchng.com/landowners-risk-losing-property-despite-c-of-o-experts-warn/",
-            "source": "The Punch"
-          }
-        ],
-        "asOf": "2026-12-12"
-      }
-    },
-    {
-      "label": "Industry Fraud Scrutiny Amplifies Institutional Flight",
-      "count": 1,
-      "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-12",
-      "history": [
-        "2026-12-12"
-      ],
-      "detail": {
-        "what_happened": "Stakeholders at the Africa Housing Awards cautioned that building collapses, abandoned projects, and real estate fraud continue to undermine public trust, even as broader housing gains persist in Lagos [4, 5].",
-        "why_it_matters_to_mixta": "Retail buyers nursing losses from abandoned third-party developments are concentrating capital into established master-developers with proven delivery records. This consumer flight to safety directly benefits Mixta's 20+ year track record and 47 completed flagship projects, while putting pressure on unverified competitors.",
-        "recommendation": "Direct the marketing team to launch a targeted 'Delivered Record' digital campaign highlighting our 30,000+ homes and plots sold and 20,000+ completed units across Lagos New Town to capture fleeing retail capital before quarter-end.",
-        "confidence": "high",
         "novelty": "building",
         "sources": [
           {
-            "title": "Building collapses, fraud shouldn’t overshadow housing gains – Adebayo",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX0thQS15eU5SVEpQMF9wa241LVplTW96OV9BQ3N4aWZKNDdqNWROdjJ6MTB0ZDlpeG9yQllXRVpEMWNhUVZMbmRTOXVUaFdyNmM3aHFLQW4zVTJwSElHSm8xOGQ2RFUyWE9OMjZGUlJGUlA5RXR0N2tKVWNoS2tXR0RyeENmeUlFZUVUd25pTEJIVnBObzVHSm0xYnRYcVVlOTA1Q2RR0gGrAUFVX3lxTFBsWWU4Z2l1V3pwbHNMSzNfMnBKeHdHLWFCUmRGOVRTWnJoS2l1NGFYX1h6ZUZQSjk2S0lTOGZDWDBjTmVuMjN2cXdMa1RSNElqYS1HTE5VcWxIYjBrRjRpV2JFU2NtNV9Dc25Ca2ZJdGt5QXQ4VXB1TUl2ZUlYbnMySm1ZU3h4VmY0WFM0T3lLc3JyN19kWjBFclV2aG5uaUNyVVhSeW9Uck1KNA?oc=5",
-            "source": "Vanguard News"
-          },
-          {
-            "title": "Building Collapse, Fraud, High Costs: Housing Industry Under Pressure To Restore Public Trust",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVklxdmVMenlLRmVqQVFEc2dDQTVGQ1Z5SjJzNEd4TDFvSWZOUm5ab09kZ3dYamp3YndnQnpudVZvWURUWlFxN0tVSWJWUVpFUmh6WmlORG5ZRnlDSTJ1b1hZSVQwNjM0N2Y4NHB2ZUl1b1pPOVozbTFMalNaZmpQZjJCRm8td1lmakhOdHNaYWRMTEJWcERkMUZnOThLVThfZGpUWndsMDFYRUxudzl2YTZScw?oc=5",
-            "source": "LEADERSHIP Newspapers"
+            "title": "Land acquisition hurdles expose cost of industrial development as Dangote recalls refinery struggles",
+            "url": "https://businessday.ng/farsight/article/land-acquisition-hurdles-expose-cost-of-industrial-development-as-dangote-recalls-refinery-struggles/",
+            "source": "BusinessDay"
           }
         ],
         "asOf": "2026-12-12"
       }
     },
     {
-      "label": "AIBEN Financing Push Tightens Capital Competition",
-      "count": 1,
-      "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-12",
-      "history": [
-        "2026-12-12"
-      ],
-      "detail": {
-        "what_happened": "Real estate developers under the aegis of AIBEN are actively seeking long-term financing to ease funding constraints in the Lagos market [3].",
-        "why_it_matters_to_mixta": "As mid-tier competitors scramble for scarce long-term credit lines, our existing DFI relationships (EBRD, IFC) and the MOFI MREIF mortgage partnership provide a structural cost-of-capital advantage that protects our margin profile across Garden City Golf Annexe and Lagos New Town developments.",
-        "recommendation": "Escalate the MREIF mortgage onboarding pipeline with Access Bank to ensure our buyers have uninterrupted funding access while competing developers face higher borrowing costs.",
-        "confidence": "medium",
-        "novelty": "new",
-        "sources": [
-          {
-            "title": "AIBEN seeks long-term financing for real estate developers",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc0JvZGNUVjVHeUY4Y0I3VE85cEdETG9OZHJkbnVRTzFndXcwZ3QwcExNZl9DeDlDb1d4LTRJU096U3pxdER2M0dLVjh6bG05SFpUT0lSX0FJMWtVWXU0R29CUG1Kamw4RzJtOHZDY0pNNnhFcUVXMzNMcTByQmFFbm5ITU52eXhtRnNNUUllRUlsU0RMVENGX29mNNIBoAFBVV95cUxPbVctRUdiRGFDVkpyWVl6d08wUDJJV0EyX1lvRm5IY1FNa09mOGdSTmtPYVpaNGFXYnczYklvNmd5eWpCWFN4eUhYM0pkclZWSDBhY2NQaFhNNjZ3cFBnaEhYQkdmdENrWmt2M2ZrRU5ScUFLZGVIdTNIcHNpcXJmeFNCU2k2dTdtYTE2ZlkybjRPS3VuQVhkajNNd1ZOendK?oc=5",
-            "source": "Vanguard News"
-          }
-        ],
-        "asOf": "2026-12-12"
-      }
-    },
-    {
-      "label": "Treasury Bill Yield Surge Compresses Real Estate Capital Flow",
+      "label": "Lagos State Land Title Disputes Underscore Verification Rigour",
       "count": 1,
       "firstSeen": "2026-12-10",
       "lastSeen": "2026-12-10",
@@ -192,40 +264,16 @@
         "2026-12-10"
       ],
       "detail": {
-        "what_happened": "The Central Bank of Nigeria raised the stop rate on the 364-day Treasury bill by 76 basis points to 17.75% at the December 9 auction, marking the third consecutive increase [4].",
-        "why_it_matters_to_mixta": "Risk-free yields at 17.75% compete directly with real estate capital raising and divert investor funds away from off-plan asset purchases. This macroeconomic tightening increases holding costs on unsold inventory across Lagos New Town and puts upward pressure on our own financing terms for active construction.",
-        "recommendation": "Direct FINCON to stress-test our pricing models against a 20% risk-free benchmark before approving any further phase releases at Garden City Golf Annexe or Lakowe Annexe.",
+        "what_happened": "Lagos State Attorney-General Lawal Pedro publicly defended state actions in a prominent land ownership dispute involving unperfected titles in the Eti-Osa area [3].",
+        "why_it_matters_to_mixta": "Public disputes over unperfected land titles in prime Lagos corridors heighten buyer sensitivity around documentation integrity. While Mixta’s title processes from Offer Letter to Deed of Assignment are robust, heightened friction reinforces the commercial value of our guaranteed title security.",
+        "recommendation": "Feature our transparent title perfection process prominently in the upcoming diaspora marketing push to contrast Mixta's institutional security against secondary-market title risks.",
         "confidence": "medium",
         "novelty": "building",
         "sources": [
           {
-            "title": "Treasury Bill Yields Rise Again, Putting Pressure on Real Estate Investment",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbmlwcm9SdmdXV2NyVzhpUjgzb2k0Zjk3aDItWlVmN01XUk4tUzJ1YXVHLWhtVFZ1Z3A1eEFUMnZZYlRCR2h6Z2FFY2ZMcTNCNk9mT2ZlS1pvS0UyRW51YjVEVXBPU2ZQRTNkSFVNeXJPdXozZGpVVmdIcDVpbGoyOXVyZkl3QVplRk1NbDZZY0VwOEtaMTdwa04ycXF4Nmc?oc=5",
-            "source": "https://www.nigeriahousingmarket.com/"
-          }
-        ],
-        "asOf": "2026-12-10"
-      }
-    },
-    {
-      "label": "FMBN Mortgage Lending Liberalisation Offers Financing Cover",
-      "count": 1,
-      "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-10",
-      "history": [
-        "2026-12-10"
-      ],
-      "detail": {
-        "what_happened": "The Federal Mortgage Bank of Nigeria announced it is reviewing existing lending conditions for mortgage banks and individual borrowers to make processes more flexible and responsive [2].",
-        "why_it_matters_to_mixta": "Flexible FMBN and PMB lending criteria directly reinforce our MOFI/MREIF mortgage partnership targeting buyers at Lagos New Town and Garden City Golf Annexe. Eased qualification rules help offset the liquidity drain caused by rising treasury yields.",
-        "recommendation": "Engage our primary mortgage banking partners this week to align our hybrid-spec and shell-finish documentation with the revised FMBN disbursement criteria.",
-        "confidence": "medium",
-        "novelty": "established",
-        "sources": [
-          {
-            "title": "FMBN Moves to Strengthen Ties with Mortgage Banks to Expand Affordable Housing Finance",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeHpjeU1fSFFtNjQ3NUNyY2lpWVFGbjB3ZG5HYVdQSEFOYnprdG9nY3p0dDJIT1hDVXA0VElQUmVzODhzSU9MMW5vSVotU2t3UUxuRDU0bmdlT3dqR2xEOUVFTDA3cndzcEV0RWpqcVAySktHb3JRSHFUYkh4MHhxTE92Y3pSbHk0YTZuaUZJNGgwVXcxd1NZSmhXejEzUE9ST1o1bnNYSFVSa3MzZVc1ZUxDREVRbW1Pa1BQMk9vcFNiWUNQcFplWkVB?oc=5",
-            "source": "https://theeconomictimes.com.ng/"
+            "title": "Taribo West land dispute: Lagos AG denies wrongdoing, calls video defamatory",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRzJBaHdiZXV1ejFaaUpNSzF2a21wOEE3V3YweUVPZEZ3OHdBUEpnU0Y1Ym9PWFl0NVRXSVZVSml5UzVlUmZWSGRBQkk3dUJWLVVnbFdDdDI2b1NqaXplejN2SmVKRTVEb081eWp2TFpERWJGLXJLQVBDVUE0bVZhYURSeHhDam8zMG9SQmo3RjRPWG5ib0FNWGUzc3VtNHFzR3lETXp5dw?oc=5",
+            "source": "The Guardian Nigeria News"
           }
         ],
         "asOf": "2026-12-10"
@@ -256,7 +304,7 @@
       }
     },
     {
-      "label": "Lagos State Land Title Disputes Underscore Verification Rigour",
+      "label": "FMBN Mortgage Lending Liberalisation Offers Financing Cover",
       "count": 1,
       "firstSeen": "2026-12-10",
       "lastSeen": "2026-12-10",
@@ -264,23 +312,47 @@
         "2026-12-10"
       ],
       "detail": {
-        "what_happened": "Lagos State Attorney-General Lawal Pedro publicly defended state actions in a prominent land ownership dispute involving unperfected titles in the Eti-Osa area [3].",
-        "why_it_matters_to_mixta": "Public disputes over unperfected land titles in prime Lagos corridors heighten buyer sensitivity around documentation integrity. While Mixta’s title processes from Offer Letter to Deed of Assignment are robust, heightened friction reinforces the commercial value of our guaranteed title security.",
-        "recommendation": "Feature our transparent title perfection process prominently in the upcoming diaspora marketing push to contrast Mixta's institutional security against secondary-market title risks.",
+        "what_happened": "The Federal Mortgage Bank of Nigeria announced it is reviewing existing lending conditions for mortgage banks and individual borrowers to make processes more flexible and responsive [2].",
+        "why_it_matters_to_mixta": "Flexible FMBN and PMB lending criteria directly reinforce our MOFI/MREIF mortgage partnership targeting buyers at Lagos New Town and Garden City Golf Annexe. Eased qualification rules help offset the liquidity drain caused by rising treasury yields.",
+        "recommendation": "Engage our primary mortgage banking partners this week to align our hybrid-spec and shell-finish documentation with the revised FMBN disbursement criteria.",
         "confidence": "medium",
-        "novelty": "building",
+        "novelty": "established",
         "sources": [
           {
-            "title": "Taribo West land dispute: Lagos AG denies wrongdoing, calls video defamatory",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRzJBaHdiZXV1ejFaaUpNSzF2a21wOEE3V3YweUVPZEZ3OHdBUEpnU0Y1Ym9PWFl0NVRXSVZVSml5UzVlUmZWSGRBQkk3dUJWLVVnbFdDdDI2b1NqaXplejN2SmVKRTVEb081eWp2TFpERWJGLXJLQVBDVUE0bVZhYURSeHhDam8zMG9SQmo3RjRPWG5ib0FNWGUzc3VtNHFzR3lETXp5dw?oc=5",
-            "source": "The Guardian Nigeria News"
+            "title": "FMBN Moves to Strengthen Ties with Mortgage Banks to Expand Affordable Housing Finance",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeHpjeU1fSFFtNjQ3NUNyY2lpWVFGbjB3ZG5HYVdQSEFOYnprdG9nY3p0dDJIT1hDVXA0VElQUmVzODhzSU9MMW5vSVotU2t3UUxuRDU0bmdlT3dqR2xEOUVFTDA3cndzcEV0RWpqcVAySktHb3JRSHFUYkh4MHhxTE92Y3pSbHk0YTZuaUZJNGgwVXcxd1NZSmhXejEzUE9ST1o1bnNYSFVSa3MzZVc1ZUxDREVRbW1Pa1BQMk9vcFNiWUNQcFplWkVB?oc=5",
+            "source": "https://theeconomictimes.com.ng/"
           }
         ],
         "asOf": "2026-12-10"
       }
     },
     {
-      "label": "FG Imposes NIN and BVN Mandate on Renewed Hope Housing Applicants",
+      "label": "Treasury Bill Yield Surge Compresses Real Estate Capital Flow",
+      "count": 1,
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "history": [
+        "2026-12-10"
+      ],
+      "detail": {
+        "what_happened": "The Central Bank of Nigeria raised the stop rate on the 364-day Treasury bill by 76 basis points to 17.75% at the December 9 auction, marking the third consecutive increase [4].",
+        "why_it_matters_to_mixta": "Risk-free yields at 17.75% compete directly with real estate capital raising and divert investor funds away from off-plan asset purchases. This macroeconomic tightening increases holding costs on unsold inventory across Lagos New Town and puts upward pressure on our own financing terms for active construction.",
+        "recommendation": "Direct FINCON to stress-test our pricing models against a 20% risk-free benchmark before approving any further phase releases at Garden City Golf Annexe or Lakowe Annexe.",
+        "confidence": "medium",
+        "novelty": "building",
+        "sources": [
+          {
+            "title": "Treasury Bill Yields Rise Again, Putting Pressure on Real Estate Investment",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbmlwcm9SdmdXV2NyVzhpUjgzb2k0Zjk3aDItWlVmN01XUk4tUzJ1YXVHLWhtVFZ1Z3A1eEFUMnZZYlRCR2h6Z2FFY2ZMcTNCNk9mT2ZlS1pvS0UyRW51YjVEVXBPU2ZQRTNkSFVNeXJPdXozZGpVVmdIcDVpbGoyOXVyZkl3QVplRk1NbDZZY0VwOEtaMTdwa04ycXF4Nmc?oc=5",
+            "source": "https://www.nigeriahousingmarket.com/"
+          }
+        ],
+        "asOf": "2026-12-10"
+      }
+    },
+    {
+      "label": "LASBCA Online Certification Eases Lekki-Epe Compliance Workflow",
       "count": 1,
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-09",
@@ -288,16 +360,16 @@
         "2026-12-09"
       ],
       "detail": {
-        "what_happened": "The Federal Ministry of Housing and Urban Development has made the National Identification Number (NIN) and Bank Verification Number (BVN) compulsory for applicants to the Renewed Hope Housing Scheme to prevent multiple applications and ensure equitable access [4].",
-        "why_it_matters_to_mixta": "Stricter federal verification protocols formalize the affordable housing buyer pool and weed out speculative multiple-slot holders. This directly impacts the competitive landscape for our affordable-to-mid-market offerings (such as Marula Park, Ibudo Wura, and our MREIF/MOFI partnership projects), aligning public housing demand with verified, credit-profiled buyers.",
-        "recommendation": "Incorporate automated NIN and BVN pre-validation into our digital sales and mortgage onboarding workflows (specifically for duo rent-to-own and MREIF applications) to match federal compliance standards and filter out unqualified buyers early.",
+        "what_happened": "The Lagos State Building Control Agency (LASBCA) has introduced online document submission for building owners and property developers applying for Certificates of Completion and Fitness for Habitation [5].",
+        "why_it_matters_to_mixta": "Removing physical visits to government offices eliminates a persistent administrative bottleneck in securing handover documentation (such as Deeds of Assignment and Certificates of Occupancy) for completed inventory across Lagos New Town, Beechwood Park, and Adiva Plainfields. Faster regulatory sign-offs accelerate the title perfection sequence for buyers, directly supporting collection of final payments and reducing receivables aging.",
+        "recommendation": "Direct our legal and operations team to immediately transition all active Lagos New Town handovers to the LASBCA online portal — removing physical touchpoints will compress our title issuance cycle by at least two weeks.",
         "confidence": "medium",
         "novelty": "new",
         "sources": [
           {
-            "title": "FG makes NIN, BVN compulsory for Renewed Hope housing applicants",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSHpXbEZSdTlwOWw2Nzdab2gtUWlYRGtmYnladXFXR25MeFg5UUxkZXZfZkprdWdhRjV2Wm4zM2g5QjUzVDNNU29hdU5ycHNLRUdscnRMOGNDQzd1V2R0NkJiRHJUNUtVdG9URFhoY3MtOElLUjdwOHpVenZ1eV9rSXpNeS1SbnNaVEg3ZQ?oc=5",
-            "source": "Punch Newspapers"
+            "title": "Lagos Makes Building Completion Certification Applications Online, Eases Process for Property Owners",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOUJENVNfZW9jSzBFOEhEcHIwaW5JbnU5ODMwMmpiWk9FOGNxa0ZqMnh0dVp1NkNKQ05XV1BmMjJqVzlJQXlvWFhEV1RQRlNIN0VYYzNtd0doRkZ4cDRCOXNoSmJiSmJsME41TWJ6Y09aUzl5Qk45SUxTZFcxQVFtdFF6YzBJczRrRU5PdVRKMDFkWVZ4WmtWMlpSQQ?oc=5",
+            "source": "https://www.nigeriahousingmarket.com/"
           }
         ],
         "asOf": "2026-12-09"
@@ -328,7 +400,7 @@
       }
     },
     {
-      "label": "LASBCA Online Certification Eases Lekki-Epe Compliance Workflow",
+      "label": "FG Imposes NIN and BVN Mandate on Renewed Hope Housing Applicants",
       "count": 1,
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-09",
@@ -336,23 +408,23 @@
         "2026-12-09"
       ],
       "detail": {
-        "what_happened": "The Lagos State Building Control Agency (LASBCA) has introduced online document submission for building owners and property developers applying for Certificates of Completion and Fitness for Habitation [5].",
-        "why_it_matters_to_mixta": "Removing physical visits to government offices eliminates a persistent administrative bottleneck in securing handover documentation (such as Deeds of Assignment and Certificates of Occupancy) for completed inventory across Lagos New Town, Beechwood Park, and Adiva Plainfields. Faster regulatory sign-offs accelerate the title perfection sequence for buyers, directly supporting collection of final payments and reducing receivables aging.",
-        "recommendation": "Direct our legal and operations team to immediately transition all active Lagos New Town handovers to the LASBCA online portal — removing physical touchpoints will compress our title issuance cycle by at least two weeks.",
+        "what_happened": "The Federal Ministry of Housing and Urban Development has made the National Identification Number (NIN) and Bank Verification Number (BVN) compulsory for applicants to the Renewed Hope Housing Scheme to prevent multiple applications and ensure equitable access [4].",
+        "why_it_matters_to_mixta": "Stricter federal verification protocols formalize the affordable housing buyer pool and weed out speculative multiple-slot holders. This directly impacts the competitive landscape for our affordable-to-mid-market offerings (such as Marula Park, Ibudo Wura, and our MREIF/MOFI partnership projects), aligning public housing demand with verified, credit-profiled buyers.",
+        "recommendation": "Incorporate automated NIN and BVN pre-validation into our digital sales and mortgage onboarding workflows (specifically for duo rent-to-own and MREIF applications) to match federal compliance standards and filter out unqualified buyers early.",
         "confidence": "medium",
         "novelty": "new",
         "sources": [
           {
-            "title": "Lagos Makes Building Completion Certification Applications Online, Eases Process for Property Owners",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOUJENVNfZW9jSzBFOEhEcHIwaW5JbnU5ODMwMmpiWk9FOGNxa0ZqMnh0dVp1NkNKQ05XV1BmMjJqVzlJQXlvWFhEV1RQRlNIN0VYYzNtd0doRkZ4cDRCOXNoSmJiSmJsME41TWJ6Y09aUzl5Qk45SUxTZFcxQVFtdFF6YzBJczRrRU5PdVRKMDFkWVZ4WmtWMlpSQQ?oc=5",
-            "source": "https://www.nigeriahousingmarket.com/"
+            "title": "FG makes NIN, BVN compulsory for Renewed Hope housing applicants",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSHpXbEZSdTlwOWw2Nzdab2gtUWlYRGtmYnladXFXR25MeFg5UUxkZXZfZkprdWdhRjV2Wm4zM2g5QjUzVDNNU29hdU5ycHNLRUdscnRMOGNDQzd1V2R0NkJiRHJUNUtVdG9URFhoY3MtOElLUjdwOHpVenZ1eV9rSXpNeS1SbnNaVEg3ZQ?oc=5",
+            "source": "Punch Newspapers"
           }
         ],
         "asOf": "2026-12-09"
       }
     },
     {
-      "label": "LASEPA Ibeju-Lekki Enforcement Blitz Exposes Commercial and Infrastructure Compliance Risks",
+      "label": "Heirs Falomo Towers N150bn Ikoyi Launch Reinforces Prime Corridor Capital Concentration",
       "count": 1,
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
@@ -360,16 +432,21 @@
         "2026-12-08"
       ],
       "detail": {
-        "what_happened": "The Lagos State Environmental Protection Agency (LASEPA) sealed 15 establishments across Ibeju-Lekki and Epe over environmental violations including noise pollution and non-compliance [2].",
-        "why_it_matters_to_mixta": "Ibeju-Lekki is our primary active corridor spanning Lagos New Town, Lakowe Crossings, and Lakowe Annexe. LASEPA's aggressive commercial and hospitality enforcement directly heightens regulatory exposure for our retail, hotel, and mixed-use plots. Any non-compliance by contractors, commercial tenants, or resort operators within Lakowe Lakes and LNT risks immediate state shutdown, disrupting cash flows and damaging asset value.",
-        "recommendation": "Instruct the Head of Legal and Corporate Services (Ugochukwu Ndubuisi) and Country Manager Nigeria (Sade Hughes) to audit environmental permits and noise-control compliance across all active LNT and Lakowe Annexe sites and commercial partners this week.",
+        "what_happened": "Afriland and LSDPC have commenced construction on the N150 billion Heirs Falomo Towers mixed-use development in Ikoyi [1], while Lagos state authorities also clamped down on commercial parking violations in Ikoyi [10].",
+        "why_it_matters_to_mixta": "While prime capital continues to concentrate in Ikoyi and Victoria Island, tightening municipal enforcement in high-end nodes (such as the Pitstop Village sealing [10]) reinforces the relative value proposition of master-planned, fully serviced ecosystems like Lakowe Lakes Golf & Country Estate and Lagos New Town. Institutional capital is prioritizing structured, state-sanctioned developments over ad-hoc urban builds.",
+        "recommendation": "Ensure our diaspora and HNW sales decks for Lakowe Lakes and Park Villas emphasize our integrated municipal governance to contrast against standalone island properties facing mounting municipal enforcement actions.",
         "confidence": "medium",
         "novelty": "new",
         "sources": [
           {
-            "title": "LASEPA Seals 15 establishment in Ibeju-Lekki and Epe Over Environmental Violations",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeUV4aVd0SVBzZFFWY0FqSDk3dW0zcGZGeUduYUtuVjduOFdDSlRGMVlHMkxDbmFoMTZRWFZfcHItQ001SmdFSFI0WE5Tc2I1cTJVU2k0QlJXRF9JYkw3a205X0l2VGtrSDQ0dzRvZjlxYjRqZFFaRFdwWmw2dVdIZ1d6WDBXT3RVdkhkb2xjSWIzd2tDZ2ZuTko0QXRxV3pZY21DVkN4dFh0cUcx?oc=5",
-            "source": "realpulse.africa"
+            "title": "Afriland, LSDPC Begin Construction of N150bn Heirs Falomo Towers in Ikoyi",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZi15VlRTTHBFMjRfOTlaRUNYNEFhUVRFbXZCZmJEd2w2aWs2TzVpMVh4akI3M2VXMlRDQUhPNHpMS3RsVnU5QVl4MDJXV1gtcHdXa0x6dUNnYVBIckpoUWMyLUR2SEROVG54QktaOFlrUElBYUpXUHJmSkpiT25Pc3E3QkdEUlpCa1VYMlR1c0dYX3F1ZXBIVGQ1T2FuRmlYLTg0LUJnNWpJY1RDeExPVHlB?oc=5",
+            "source": "THISDAYLIVE"
+          },
+          {
+            "title": "Lagos seals Pitstop Village in Ikoyi over parking, traffic management violations",
+            "url": "https://nairametrics.com/2026/12/08/lagos-seals-pitstop-village-in-ikoyi-over-parking-traffic-management-violations/",
+            "source": "Nairametrics"
           }
         ],
         "asOf": "2026-12-08"
@@ -410,7 +487,7 @@
       }
     },
     {
-      "label": "Heirs Falomo Towers N150bn Ikoyi Launch Reinforces Prime Corridor Capital Concentration",
+      "label": "LASEPA Ibeju-Lekki Enforcement Blitz Exposes Commercial and Infrastructure Compliance Risks",
       "count": 1,
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-08",
@@ -418,48 +495,19 @@
         "2026-12-08"
       ],
       "detail": {
-        "what_happened": "Afriland and LSDPC have commenced construction on the N150 billion Heirs Falomo Towers mixed-use development in Ikoyi [1], while Lagos state authorities also clamped down on commercial parking violations in Ikoyi [10].",
-        "why_it_matters_to_mixta": "While prime capital continues to concentrate in Ikoyi and Victoria Island, tightening municipal enforcement in high-end nodes (such as the Pitstop Village sealing [10]) reinforces the relative value proposition of master-planned, fully serviced ecosystems like Lakowe Lakes Golf & Country Estate and Lagos New Town. Institutional capital is prioritizing structured, state-sanctioned developments over ad-hoc urban builds.",
-        "recommendation": "Ensure our diaspora and HNW sales decks for Lakowe Lakes and Park Villas emphasize our integrated municipal governance to contrast against standalone island properties facing mounting municipal enforcement actions.",
+        "what_happened": "The Lagos State Environmental Protection Agency (LASEPA) sealed 15 establishments across Ibeju-Lekki and Epe over environmental violations including noise pollution and non-compliance [2].",
+        "why_it_matters_to_mixta": "Ibeju-Lekki is our primary active corridor spanning Lagos New Town, Lakowe Crossings, and Lakowe Annexe. LASEPA's aggressive commercial and hospitality enforcement directly heightens regulatory exposure for our retail, hotel, and mixed-use plots. Any non-compliance by contractors, commercial tenants, or resort operators within Lakowe Lakes and LNT risks immediate state shutdown, disrupting cash flows and damaging asset value.",
+        "recommendation": "Instruct the Head of Legal and Corporate Services (Ugochukwu Ndubuisi) and Country Manager Nigeria (Sade Hughes) to audit environmental permits and noise-control compliance across all active LNT and Lakowe Annexe sites and commercial partners this week.",
         "confidence": "medium",
         "novelty": "new",
         "sources": [
           {
-            "title": "Afriland, LSDPC Begin Construction of N150bn Heirs Falomo Towers in Ikoyi",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZi15VlRTTHBFMjRfOTlaRUNYNEFhUVRFbXZCZmJEd2w2aWs2TzVpMVh4akI3M2VXMlRDQUhPNHpMS3RsVnU5QVl4MDJXV1gtcHdXa0x6dUNnYVBIckpoUWMyLUR2SEROVG54QktaOFlrUElBYUpXUHJmSkpiT25Pc3E3QkdEUlpCa1VYMlR1c0dYX3F1ZXBIVGQ1T2FuRmlYLTg0LUJnNWpJY1RDeExPVHlB?oc=5",
-            "source": "THISDAYLIVE"
-          },
-          {
-            "title": "Lagos seals Pitstop Village in Ikoyi over parking, traffic management violations",
-            "url": "https://nairametrics.com/2026/12/08/lagos-seals-pitstop-village-in-ikoyi-over-parking-traffic-management-violations/",
-            "source": "Nairametrics"
+            "title": "LASEPA Seals 15 establishment in Ibeju-Lekki and Epe Over Environmental Violations",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeUV4aVd0SVBzZFFWY0FqSDk3dW0zcGZGeUduYUtuVjduOFdDSlRGMVlHMkxDbmFoMTZRWFZfcHItQ001SmdFSFI0WE5Tc2I1cTJVU2k0QlJXRF9JYkw3a205X0l2VGtrSDQ0dzRvZjlxYjRqZFFaRFdwWmw2dVdIZ1d6WDBXT3RVdkhkb2xjSWIzd2tDZ2ZuTko0QXRxV3pZY21DVkN4dFh0cUcx?oc=5",
+            "source": "realpulse.africa"
           }
         ],
         "asOf": "2026-12-08"
-      }
-    },
-    {
-      "label": "2027 Macro Forecast: High Rents and Elevated Borrowing Costs Sustain Pressure on Buyer Purchasing Power",
-      "count": 1,
-      "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
-      "history": [
-        "2026-12-07"
-      ],
-      "detail": {
-        "what_happened": "Economist Chinwe Egwim projected at the NIESV Lagos Fellows Lunch that property prices and high rents will persist through 2027, driven by elevated borrowing costs and weak household incomes that undermine purchasing power despite easing inflation [7].",
-        "why_it_matters_to_mixta": "Persistent macro headwinds compress the addressable buyer pool for mid-market and affordable units like Lakowe Annexe and Marula Park, making traditional cash plans harder to service and placing heavier reliance on structured financing products like Duo Rent-to-Own and the MOFI MREIF mortgage partnership.",
-        "recommendation": "Convene a pricing and sales strategy review with Tola Akinsulire and Sade Hughes to audit current Q2 pricing proposals against buyer income constraints, ensuring Duo and MREIF mortgage channels are aggressively marketed as the primary conversion levers.",
-        "confidence": "medium",
-        "novelty": "building",
-        "sources": [
-          {
-            "title": "‘High rents, property costs may persist in 2027’",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92VWtFZndWcElPQjBtZ1gzWG82clFFQldjZ0NrQkNwWEJCUjBwVl9vVWNPNjF5WVNxMk9tVU5tMnFUelpSam9aMnEyR1o1Y3lkQzRrUk5BeXVzUlB1am55N1lSQ19oTEM1aE9hTER1QWNRQk55?oc=5",
-            "source": "Punch Newspapers"
-          }
-        ],
-        "asOf": "2026-12-07"
       }
     },
     {
@@ -487,27 +535,27 @@
       }
     },
     {
-      "label": "Mixta Delivers 60+ Homes at Ibudo Wura and Marula Park, Underscoring Execution",
+      "label": "2027 Macro Forecast: High Rents and Elevated Borrowing Costs Sustain Pressure on Buyer Purchasing Power",
       "count": 1,
-      "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
       "history": [
-        "2026-12-06"
+        "2026-12-07"
       ],
       "detail": {
-        "what_happened": "Mixta Africa officially handed over more than 60 completed residential units to homeowners at Ibudo Wura Estate and Marula Park developments in Lagos, led by Country Manager Sade Hughes and Group CCO Tola Akinsulire [0].",
-        "why_it_matters_to_mixta": "Physical handovers at Ibudo Wura and Marula Park directly validate our delivery track record, accelerate final milestone collections, and de-risk receivables recovery in our affordable segment where buyers are most sensitive to construction delivery risk.",
-        "recommendation": "Use these 60 handovers immediately in upcoming Q1 marketing campaigns for Marula Park and Ibudo Wura to drive off-plan conversions and reduce buyer default anxiety.",
+        "what_happened": "Economist Chinwe Egwim projected at the NIESV Lagos Fellows Lunch that property prices and high rents will persist through 2027, driven by elevated borrowing costs and weak household incomes that undermine purchasing power despite easing inflation [7].",
+        "why_it_matters_to_mixta": "Persistent macro headwinds compress the addressable buyer pool for mid-market and affordable units like Lakowe Annexe and Marula Park, making traditional cash plans harder to service and placing heavier reliance on structured financing products like Duo Rent-to-Own and the MOFI MREIF mortgage partnership.",
+        "recommendation": "Convene a pricing and sales strategy review with Tola Akinsulire and Sade Hughes to audit current Q2 pricing proposals against buyer income constraints, ensuring Duo and MREIF mortgage channels are aggressively marketed as the primary conversion levers.",
         "confidence": "medium",
-        "novelty": "new",
+        "novelty": "building",
         "sources": [
           {
-            "title": "Developer advocates well-planned residential communities, delivers 60 homes in Lagos",
-            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcFFDMzc0d1E1RDNtX3laSklaYTNSTVl5WjdWRERQclJjb29KY05HdFR5dGhFNXdnYXJoaUJDWGpuUFg0dWd0MW41OENZQ3R5Qjk5RGJIcXZGTnAtZjFMV2ZuR2RpbWpoYlY3QzZUQWNRRnVaUkxqbU9VV0NTZVlfeEdXVmNqZmltNVUxako5alF2bXFUQVdISjF2dFl4STZTY1ZiZnF3c0M5Wm5MbzBMVms2TDVsZzVPYXhldHdNaXoyMHM?oc=5",
-            "source": "The Guardian Nigeria News"
+            "title": "‘High rents, property costs may persist in 2027’",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92VWtFZndWcElPQjBtZ1gzWG82clFFQldjZ0NrQkNwWEJCUjBwVl9vVWNPNjF5WVNxMk9tVU5tMnFUelpSam9aMnEyR1o1Y3lkQzRrUk5BeXVzUlB1am55N1lSQ19oTEM1aE9hTER1QWNRQk55?oc=5",
+            "source": "Punch Newspapers"
           }
         ],
-        "asOf": "2026-12-06"
+        "asOf": "2026-12-07"
       }
     },
     {
@@ -535,7 +583,31 @@
       }
     },
     {
-      "label": "Lagos Wastewater Enforcement Highlights Municipal Compliance Risks for Estate Operators",
+      "label": "Mixta Delivers 60+ Homes at Ibudo Wura and Marula Park, Underscoring Execution",
+      "count": 1,
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "history": [
+        "2026-12-06"
+      ],
+      "detail": {
+        "what_happened": "Mixta Africa officially handed over more than 60 completed residential units to homeowners at Ibudo Wura Estate and Marula Park developments in Lagos, led by Country Manager Sade Hughes and Group CCO Tola Akinsulire [0].",
+        "why_it_matters_to_mixta": "Physical handovers at Ibudo Wura and Marula Park directly validate our delivery track record, accelerate final milestone collections, and de-risk receivables recovery in our affordable segment where buyers are most sensitive to construction delivery risk.",
+        "recommendation": "Use these 60 handovers immediately in upcoming Q1 marketing campaigns for Marula Park and Ibudo Wura to drive off-plan conversions and reduce buyer default anxiety.",
+        "confidence": "medium",
+        "novelty": "new",
+        "sources": [
+          {
+            "title": "Developer advocates well-planned residential communities, delivers 60 homes in Lagos",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcFFDMzc0d1E1RDNtX3laSklaYTNSTVl5WjdWRERQclJjb29KY05HdFR5dGhFNXdnYXJoaUJDWGpuUFg0dWd0MW41OENZQ3R5Qjk5RGJIcXZGTnAtZjFMV2ZuR2RpbWpoYlY3QzZUQWNRRnVaUkxqbU9VV0NTZVlfeEdXVmNqZmltNVUxako5alF2bXFUQVdISjF2dFl4STZTY1ZiZnF3c0M5Wm5MbzBMVms2TDVsZzVPYXhldHdNaXoyMHM?oc=5",
+            "source": "The Guardian Nigeria News"
+          }
+        ],
+        "asOf": "2026-12-06"
+      }
+    },
+    {
+      "label": "NREIT N19.02bn Capital Raise Validates Institutional Appetite for Structured Real Estate Yields",
       "count": 1,
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-05",
@@ -543,15 +615,15 @@
         "2026-12-05"
       ],
       "detail": {
-        "what_happened": "The Lagos State Wastewater Management Office (LSWMO) has sealed 14 properties across the state over improper wastewater disposal, including the illegal discharge of untreated sewage into public drains [1].",
-        "why_it_matters_to_mixta": "Aggressive state-level environmental enforcement exposes developers and estate operators to sudden operational shutdowns and reputational damage. While our master-planned communities like Lagos New Town and Lakowe Lakes maintain high infrastructural standards, tightening LSWMO oversight increases regulatory exposure for ongoing construction works at Lakowe Annexe and legacy drainage networks.",
-        "recommendation": "Task the Country Manager for Nigeria and head of risk audit to conduct an immediate compliance audit of wastewater and drainage management across all active sites at Lakowe Annexe and Lagos New Town before state inspectors arrive.",
+        "what_happened": "The Chapel Hill Denham Nigeria Real Estate Investment Trust has completed its Series 6 Offer under its N400bn Issuance Programme, raising N19,016,970,000.00 following allotment approval [0].",
+        "why_it_matters_to_mixta": "This successful multi-billion naira deployment proves that institutional and capital market liquidity remains robust for structured real estate vehicles. This validates our strategic reliance on institutional bulk transactions, the MOFI/MREIF partnership for Garden City Golf Annexe, and DFI-backed capital structures to insulate our development pipeline from retail buyer liquidity constraints.",
+        "recommendation": "Direct the commercial and finance teams to leverage this verified market liquidity to accelerate institutional discussions for bulk sales at Lagos New Town and co-funding structures for Garden City Golf Annexe Phase 1.",
         "confidence": "medium",
         "novelty": "new",
         "sources": [
           {
-            "title": "Lagos seals 14 houses over environmental violations",
-            "url": "https://punchng.com/lagos-seals-14-houses-over-environmental-violations/",
+            "title": "NREIT raises N19.02bn in Series 6 offer",
+            "url": "https://punchng.com/nreit-raises-n19-02bn-in-series-6-offer/",
             "source": "The Punch"
           }
         ],
@@ -583,7 +655,7 @@
       }
     },
     {
-      "label": "NREIT N19.02bn Capital Raise Validates Institutional Appetite for Structured Real Estate Yields",
+      "label": "Lagos Wastewater Enforcement Highlights Municipal Compliance Risks for Estate Operators",
       "count": 1,
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-05",
@@ -591,15 +663,15 @@
         "2026-12-05"
       ],
       "detail": {
-        "what_happened": "The Chapel Hill Denham Nigeria Real Estate Investment Trust has completed its Series 6 Offer under its N400bn Issuance Programme, raising N19,016,970,000.00 following allotment approval [0].",
-        "why_it_matters_to_mixta": "This successful multi-billion naira deployment proves that institutional and capital market liquidity remains robust for structured real estate vehicles. This validates our strategic reliance on institutional bulk transactions, the MOFI/MREIF partnership for Garden City Golf Annexe, and DFI-backed capital structures to insulate our development pipeline from retail buyer liquidity constraints.",
-        "recommendation": "Direct the commercial and finance teams to leverage this verified market liquidity to accelerate institutional discussions for bulk sales at Lagos New Town and co-funding structures for Garden City Golf Annexe Phase 1.",
+        "what_happened": "The Lagos State Wastewater Management Office (LSWMO) has sealed 14 properties across the state over improper wastewater disposal, including the illegal discharge of untreated sewage into public drains [1].",
+        "why_it_matters_to_mixta": "Aggressive state-level environmental enforcement exposes developers and estate operators to sudden operational shutdowns and reputational damage. While our master-planned communities like Lagos New Town and Lakowe Lakes maintain high infrastructural standards, tightening LSWMO oversight increases regulatory exposure for ongoing construction works at Lakowe Annexe and legacy drainage networks.",
+        "recommendation": "Task the Country Manager for Nigeria and head of risk audit to conduct an immediate compliance audit of wastewater and drainage management across all active sites at Lakowe Annexe and Lagos New Town before state inspectors arrive.",
         "confidence": "medium",
         "novelty": "new",
         "sources": [
           {
-            "title": "NREIT raises N19.02bn in Series 6 offer",
-            "url": "https://punchng.com/nreit-raises-n19-02bn-in-series-6-offer/",
+            "title": "Lagos seals 14 houses over environmental violations",
+            "url": "https://punchng.com/lagos-seals-14-houses-over-environmental-violations/",
             "source": "The Punch"
           }
         ],
@@ -607,7 +679,7 @@
       }
     },
     {
-      "label": "FG 15.2 Million Adequate Housing Index Highlights Quality Deficit",
+      "label": "Afriland and LSDPC Launch Heirs Falomo Towers Mixed-Use Project",
       "count": 1,
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04",
@@ -615,21 +687,21 @@
         "2026-12-04"
       ],
       "detail": {
-        "what_happened": "The Federal Ministry of Housing and Urban Development disclosed that Nigeria has 15.2 million structurally inadequate housing units based on the National Housing Data Technical Committee's Adequate Housing Index [4].",
-        "why_it_matters_to_mixta": "The 15.2 million inadequacy figure validates the overarching demand thesis for Lagos New Town (LNT) and Garden City Golf Annexe, proving that the national housing crisis is as much about structural quality as it is about raw unit numbers. This plays directly into Mixta's master-planned, infrastructure-first model against substandard informal developments.",
-        "recommendation": "Direct the marketing team to integrate the newly published national housing data into upcoming diaspora and institutional investor pitch decks to emphasize the structural necessity of master-planned communities like Lagos New Town.",
+        "what_happened": "Afriland Properties and the Lagos State Development and Property Corporation (LSDPC) formally handed over the site to ELALAN Construction Company to begin construction of Heirs Falomo Towers, a twin-tower mixed-use development in Ikoyi [6, 9].",
+        "why_it_matters_to_mixta": "The launch of a major state-backed mixed-use project in prime Ikoyi intensifies competition for high-net-worth capital and corporate tenants, validating the commercial viability of vertical mixed-use density in Lagos prime districts.",
+        "recommendation": "Review pricing headroom and leasing velocity for commercial and premium residential plots at Lakowe Crossings and Lagos New Town to capture spillover demand from prime-island congestion.",
         "confidence": "high",
         "novelty": "new",
         "sources": [
           {
-            "title": "FG Reveals 15.2 Million Inadequate Homes in Nigeria, Pushes Housing Data Centre",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS21GQWZ3Qm5BR3VFLTEyeDE3RlFmM0M1dXdrV19xb1dueUtQN2Z2ZU93R2Y1NHRuMURJRWxFWTlSWDZWMlM4YWtfb2tWUDN2MDMwaFZOam9tamdxM2phZGtaWmdVaEpodjhla1NwS1hscnhlS1Q0NFd3Y0Z1RnlSZ3VSamh3YjV5THpTXzMyOHo0M0tuVmZPeDVXX08xV1dNNGJmQ3VFWQ?oc=5",
-            "source": "realpulse.africa"
+            "title": "Afriland properties, LSDPC begin construction of Heirs Falomo Towers",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZmc0NUNXbkNqV1RENFF3ZElTUGNWbnh3V1dzeUR5bkhXc09NbkJSdHU4ODBMcWtKSl9oWkhTQVNYU2IzbnZ5ZXZ0ZENhemZENjFWeFp6WlhkcUtKRFZvbFJhbldOaWxKWXNka1VTcFlKQlRBbWhzSkgwMFN6WDl2UGhYYzF2enQtaFZWOERKbDN0SGVScGc?oc=5",
+            "source": "Daily Trust"
           },
           {
-            "title": "15.2 Million Nigerian Homes Are Structurally Inadequate, Housing Ministry Says",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkpsWkFBeEdrNmdTSm5CNUM5R1kzVi03ZWhOcDJ0blRWNjFqcktVaVcwNWhrbkEyLXU5RUFCeU54WmstSVhxbHprOVRaVjgwbFVRVlpaQVNZZG9Odk1RTVFrTVhJS0RwOGtIN3JhaTE5aHFmT01QOFVDZ0dGOGZIbzEySGxxazlwQWFkNlV2VUhrR2V3bGR6S1VsdzNzZWlM?oc=5",
-            "source": "https://www.nigeriahousingmarket.com/"
+            "title": "Afriland, LSDPC begin construction of twin towers in Ikoyi",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWVZEaDdTYkd3WkhDUFoxQWRTa1Roa0d6VVBBVUJVWENUbEYtLXB6Q20tUTdoV2RQY0VhUXo3blgzVk10MTdIdUlYU3BLcmtYR2FXMWFUVGc3b3JqSXBiWHRzVm9CVk1FZmVZZmtGLVhZWDdRMTd6aEtVdHQ1TUpnQnF3?oc=5",
+            "source": "The Sun Nigeria"
           }
         ],
         "asOf": "2026-12-04"
@@ -665,7 +737,7 @@
       }
     },
     {
-      "label": "Afriland and LSDPC Launch Heirs Falomo Towers Mixed-Use Project",
+      "label": "FG 15.2 Million Adequate Housing Index Highlights Quality Deficit",
       "count": 1,
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-04",
@@ -673,28 +745,28 @@
         "2026-12-04"
       ],
       "detail": {
-        "what_happened": "Afriland Properties and the Lagos State Development and Property Corporation (LSDPC) formally handed over the site to ELALAN Construction Company to begin construction of Heirs Falomo Towers, a twin-tower mixed-use development in Ikoyi [6, 9].",
-        "why_it_matters_to_mixta": "The launch of a major state-backed mixed-use project in prime Ikoyi intensifies competition for high-net-worth capital and corporate tenants, validating the commercial viability of vertical mixed-use density in Lagos prime districts.",
-        "recommendation": "Review pricing headroom and leasing velocity for commercial and premium residential plots at Lakowe Crossings and Lagos New Town to capture spillover demand from prime-island congestion.",
+        "what_happened": "The Federal Ministry of Housing and Urban Development disclosed that Nigeria has 15.2 million structurally inadequate housing units based on the National Housing Data Technical Committee's Adequate Housing Index [4].",
+        "why_it_matters_to_mixta": "The 15.2 million inadequacy figure validates the overarching demand thesis for Lagos New Town (LNT) and Garden City Golf Annexe, proving that the national housing crisis is as much about structural quality as it is about raw unit numbers. This plays directly into Mixta's master-planned, infrastructure-first model against substandard informal developments.",
+        "recommendation": "Direct the marketing team to integrate the newly published national housing data into upcoming diaspora and institutional investor pitch decks to emphasize the structural necessity of master-planned communities like Lagos New Town.",
         "confidence": "high",
         "novelty": "new",
         "sources": [
           {
-            "title": "Afriland properties, LSDPC begin construction of Heirs Falomo Towers",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZmc0NUNXbkNqV1RENFF3ZElTUGNWbnh3V1dzeUR5bkhXc09NbkJSdHU4ODBMcWtKSl9oWkhTQVNYU2IzbnZ5ZXZ0ZENhemZENjFWeFp6WlhkcUtKRFZvbFJhbldOaWxKWXNka1VTcFlKQlRBbWhzSkgwMFN6WDl2UGhYYzF2enQtaFZWOERKbDN0SGVScGc?oc=5",
-            "source": "Daily Trust"
+            "title": "FG Reveals 15.2 Million Inadequate Homes in Nigeria, Pushes Housing Data Centre",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS21GQWZ3Qm5BR3VFLTEyeDE3RlFmM0M1dXdrV19xb1dueUtQN2Z2ZU93R2Y1NHRuMURJRWxFWTlSWDZWMlM4YWtfb2tWUDN2MDMwaFZOam9tamdxM2phZGtaWmdVaEpodjhla1NwS1hscnhlS1Q0NFd3Y0Z1RnlSZ3VSamh3YjV5THpTXzMyOHo0M0tuVmZPeDVXX08xV1dNNGJmQ3VFWQ?oc=5",
+            "source": "realpulse.africa"
           },
           {
-            "title": "Afriland, LSDPC begin construction of twin towers in Ikoyi",
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWVZEaDdTYkd3WkhDUFoxQWRTa1Roa0d6VVBBVUJVWENUbEYtLXB6Q20tUTdoV2RQY0VhUXo3blgzVk10MTdIdUlYU3BLcmtYR2FXMWFUVGc3b3JqSXBiWHRzVm9CVk1FZmVZZmtGLVhZWDdRMTd6aEtVdHQ1TUpnQnF3?oc=5",
-            "source": "The Sun Nigeria"
+            "title": "15.2 Million Nigerian Homes Are Structurally Inadequate, Housing Ministry Says",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkpsWkFBeEdrNmdTSm5CNUM5R1kzVi03ZWhOcDJ0blRWNjFqcktVaVcwNWhrbkEyLXU5RUFCeU54WmstSVhxbHprOVRaVjgwbFVRVlpaQVNZZG9Odk1RTVFrTVhJS0RwOGtIN3JhaTE5aHFmT01QOFVDZ0dGOGZIbzEySGxxazlwQWFkNlV2VUhrR2V3bGR6S1VsdzNzZWlM?oc=5",
+            "source": "https://www.nigeriahousingmarket.com/"
           }
         ],
         "asOf": "2026-12-04"
       }
     },
     {
-      "label": "Lagos Chief Justice Crackdown on Land Grabbing Threatens Title Processing Speeds",
+      "label": "Heirs Falomo Towers Groundbreaking Raises Vertical Mixed-Use Stakes",
       "count": 1,
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03",
@@ -702,16 +774,45 @@
         "2026-12-03"
       ],
       "detail": {
-        "what_happened": "The Lagos Chief Justice publicly condemned land grabbing and fraudulent property deals, signaling an imminent tightening of regulatory scrutiny and enforcement across the state.",
-        "why_it_matters_to_mixta": "Heightened legal scrutiny and state crackdowns will likely introduce administrative friction and temporary delays in securing provisional layout approvals and title perfection for Lakowe Annexe.",
-        "recommendation": "Conduct an immediate compliance audit of all active land titles across Lakowe Annexe and Lagos New Town to preempt regulatory bottlenecks.",
-        "confidence": "medium",
+        "what_happened": "Afriland Properties and LSDPC formally handed over the site of Heirs Falomo Towers in Ikoyi to ELALAN Construction Company, initiating a 36-month construction programme for twin 10-storey towers featuring residential apartments, offices, and retail.",
+        "why_it_matters_to_mixta": "The project sets a new institutional benchmark for vertical mixed-use developments in Lagos, directly raising buyer expectations for premium finishes and integrated commercial spaces which impacts our own premium offerings at Lakowe Lakes Golf Estate and Lakowe Crossings.",
+        "recommendation": "Accelerate the commercial positioning of Lakowe Crossings serviced plots to capture institutional demand spilling out of overcrowded island locations before Heirs Falomo scales up.",
+        "confidence": "high",
         "novelty": "new",
         "sources": [
           {
-            "title": "Lagos CJ decries land grabbing, fraudulent property deals",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWC1mU0lKOGdISjlPOUdlbkx5NTBEcU4wUzVZcEphVi1JSnJMWFFmQjNuM2pYQ2NGTUFNeW56SFNlWWR5RDFZeU5ER29EeTRydE5GYXRCMzdwTDk0dVNuNllhdXRBRjFtSWpGV3pnenlEQ3dxRjBsOFg3TTRNalRDUGdYdkZEMmFj?oc=5",
-            "source": "Punch Newspapers"
+            "title": "Afriland Properties, LSDPC commence construction of Heirs Falomo Towers",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX3ZUOU1rSlU2aFhKSnE0c0lmYkRXa2tIYVRkQTk5Z0VDMEJVZEN0VTRjY3U1dU1COGxncTlvdG83T095eWdxS2JSVzRHMjBDZHBFbENrT21nQWdvWFljYTBweHVidWxoczZfckdUVjJUVF9yUG40UFpneTJWSVlYdngxRU1DNTQ1RGdWcUhmd2tZRjRLUVVsVW5qaU9PbVRManJ0bw?oc=5",
+            "source": "Nigerian NewsDirect"
+          },
+          {
+            "title": "Afriland, LSDPC begin construction of Heirs 10-storey towers in Ikoyi",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTXQ1YjZEbUk5QU5GZ1lvUXlkTmQ0ZmVES3FCTFJRWVNSdlFaa3VPNXIzeGwwUkw4aHlRRHI0ckxrNDFMYkNYaHV1SjhNYi1oRk50aHBKbXhzMVM1Tk5EdW50Uk9fSGhKckNLTHNHbXQ5M1hMVnp1Q2pjZ2xyTlF6NEU2Z2pUMTJUbncxTWZaSU1fNG4tRkNWSg?oc=5",
+            "source": "TheCable"
+          }
+        ],
+        "asOf": "2026-12-03"
+      }
+    },
+    {
+      "label": "FirstBank Economist Warns of Disconnect Between Property Values and Household Purchasing Power",
+      "count": 1,
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "history": [
+        "2026-12-03"
+      ],
+      "detail": {
+        "what_happened": "Speaking at the NIESV Lagos Fellows Lunch, Firstbank Group Chief Economist Dr. Chinwe Egwim warned stakeholders that rising property values do not reflect real wealth creation and urged the sector to align prices and financing with household purchasing power.",
+        "why_it_matters_to_mixta": "This macro squeeze validates our internal pricing debate for Marula Park and Beechwood Park — pushing prices higher without matching buyer liquidity will stall absorption and swell our receivables gap.",
+        "recommendation": "Freeze Q2 price increases on Marula 1-bed and 2-bed units and prioritize our duo rent-to-own and MREIF mortgage pathways to maintain velocity.",
+        "confidence": "medium",
+        "novelty": "building",
+        "sources": [
+          {
+            "title": "Economist Urges Property Sector To Align Prices With Nigerians’ Purchasing Power",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaXl6M2F5ZVFqODBxamtoQlVwYkFZOU15WE5CemVoazRiQzMtem9yelNqZU9icm1RYzJVb3c5aXgyUm9NTzZjb0FaalVvaHdYdm9XRldUQnhsamk0elBHaFY4Rjg5X1ZKby1QbGRSdlN4dDVBSVR6aUM1dUIxcE9ZaHl6SjR4bFRCWTQxOWdBZHdsT1RSRFNzeWFtQmZlMFQ3?oc=5",
+            "source": "News Agency of Nigeria"
           }
         ],
         "asOf": "2026-12-03"
@@ -747,7 +848,7 @@
       }
     },
     {
-      "label": "FirstBank Economist Warns of Disconnect Between Property Values and Household Purchasing Power",
+      "label": "Lagos Chief Justice Crackdown on Land Grabbing Threatens Title Processing Speeds",
       "count": 1,
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03",
@@ -755,52 +856,23 @@
         "2026-12-03"
       ],
       "detail": {
-        "what_happened": "Speaking at the NIESV Lagos Fellows Lunch, Firstbank Group Chief Economist Dr. Chinwe Egwim warned stakeholders that rising property values do not reflect real wealth creation and urged the sector to align prices and financing with household purchasing power.",
-        "why_it_matters_to_mixta": "This macro squeeze validates our internal pricing debate for Marula Park and Beechwood Park — pushing prices higher without matching buyer liquidity will stall absorption and swell our receivables gap.",
-        "recommendation": "Freeze Q2 price increases on Marula 1-bed and 2-bed units and prioritize our duo rent-to-own and MREIF mortgage pathways to maintain velocity.",
+        "what_happened": "The Lagos Chief Justice publicly condemned land grabbing and fraudulent property deals, signaling an imminent tightening of regulatory scrutiny and enforcement across the state.",
+        "why_it_matters_to_mixta": "Heightened legal scrutiny and state crackdowns will likely introduce administrative friction and temporary delays in securing provisional layout approvals and title perfection for Lakowe Annexe.",
+        "recommendation": "Conduct an immediate compliance audit of all active land titles across Lakowe Annexe and Lagos New Town to preempt regulatory bottlenecks.",
         "confidence": "medium",
-        "novelty": "building",
-        "sources": [
-          {
-            "title": "Economist Urges Property Sector To Align Prices With Nigerians’ Purchasing Power",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaXl6M2F5ZVFqODBxamtoQlVwYkFZOU15WE5CemVoazRiQzMtem9yelNqZU9icm1RYzJVb3c5aXgyUm9NTzZjb0FaalVvaHdYdm9XRldUQnhsamk0elBHaFY4Rjg5X1ZKby1QbGRSdlN4dDVBSVR6aUM1dUIxcE9ZaHl6SjR4bFRCWTQxOWdBZHdsT1RSRFNzeWFtQmZlMFQ3?oc=5",
-            "source": "News Agency of Nigeria"
-          }
-        ],
-        "asOf": "2026-12-03"
-      }
-    },
-    {
-      "label": "Heirs Falomo Towers Groundbreaking Raises Vertical Mixed-Use Stakes",
-      "count": 1,
-      "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
-      "history": [
-        "2026-12-03"
-      ],
-      "detail": {
-        "what_happened": "Afriland Properties and LSDPC formally handed over the site of Heirs Falomo Towers in Ikoyi to ELALAN Construction Company, initiating a 36-month construction programme for twin 10-storey towers featuring residential apartments, offices, and retail.",
-        "why_it_matters_to_mixta": "The project sets a new institutional benchmark for vertical mixed-use developments in Lagos, directly raising buyer expectations for premium finishes and integrated commercial spaces which impacts our own premium offerings at Lakowe Lakes Golf Estate and Lakowe Crossings.",
-        "recommendation": "Accelerate the commercial positioning of Lakowe Crossings serviced plots to capture institutional demand spilling out of overcrowded island locations before Heirs Falomo scales up.",
-        "confidence": "high",
         "novelty": "new",
         "sources": [
           {
-            "title": "Afriland Properties, LSDPC commence construction of Heirs Falomo Towers",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX3ZUOU1rSlU2aFhKSnE0c0lmYkRXa2tIYVRkQTk5Z0VDMEJVZEN0VTRjY3U1dU1COGxncTlvdG83T095eWdxS2JSVzRHMjBDZHBFbENrT21nQWdvWFljYTBweHVidWxoczZfckdUVjJUVF9yUG40UFpneTJWSVlYdngxRU1DNTQ1RGdWcUhmd2tZRjRLUVVsVW5qaU9PbVRManJ0bw?oc=5",
-            "source": "Nigerian NewsDirect"
-          },
-          {
-            "title": "Afriland, LSDPC begin construction of Heirs 10-storey towers in Ikoyi",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTXQ1YjZEbUk5QU5GZ1lvUXlkTmQ0ZmVES3FCTFJRWVNSdlFaa3VPNXIzeGwwUkw4aHlRRHI0ckxrNDFMYkNYaHV1SjhNYi1oRk50aHBKbXhzMVM1Tk5EdW50Uk9fSGhKckNLTHNHbXQ5M1hMVnp1Q2pjZ2xyTlF6NEU2Z2pUMTJUbncxTWZaSU1fNG4tRkNWSg?oc=5",
-            "source": "TheCable"
+            "title": "Lagos CJ decries land grabbing, fraudulent property deals",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWC1mU0lKOGdISjlPOUdlbkx5NTBEcU4wUzVZcEphVi1JSnJMWFFmQjNuM2pYQ2NGTUFNeW56SFNlWWR5RDFZeU5ER29EeTRydE5GYXRCMzdwTDk0dVNuNllhdXRBRjFtSWpGV3pnenlEQ3dxRjBsOFg3TTRNalRDUGdYdkZEMmFj?oc=5",
+            "source": "Punch Newspapers"
           }
         ],
         "asOf": "2026-12-03"
       }
     },
     {
-      "label": "Mortgage Bottleneck Choking $15 Billion Real Estate Market",
+      "label": "PVAC and Lagos Free Zone Expand Healthcare Cluster in Ibeju-Lekki",
       "count": 1,
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
@@ -808,16 +880,16 @@
         "2026-12-02"
       ],
       "detail": {
-        "what_happened": "Legendary Foreshore Construction MD Victor Ameh noted that Nigeria's $15 billion real estate market is severely constrained by extremely low mortgage penetration, forcing developers to rely on equity and short-term capital [6].",
-        "why_it_matters_to_mixta": "Our historical reliance on cash and short-term plans across Lakowe Annexe and Lagos New Town leaves us exposed to absorption slowdowns. Without aggressive conversion through our MOFI MREIF partnership, sales velocity will stall as buyer liquidity dries up.",
-        "recommendation": "Direct the sales team to audit all reserved units in Lagos New Town and push the MOFI MREIF mortgage option as the primary closing mechanism this week.",
+        "what_happened": "The Presidential Initiative for Unlocking the Healthcare Value Chain (PVAC) partnered with Lagos Free Zone to develop a healthcare manufacturing cluster in Ibeju-Lekki [5].",
+        "why_it_matters_to_mixta": "This industrial and infrastructural clustering directly enhances the long-term economic gravity of our Lagos New Town landbank and supports our search for a healthcare operator partner for the proposed Lakowe Wellness and Medical Center.",
+        "recommendation": "Instruct the commercial team to leverage the PVAC-LFZ announcement in ongoing discussions with prospective healthcare operating partners for the Lakowe Wellness facility.",
         "confidence": "medium",
-        "novelty": "building",
+        "novelty": "new",
         "sources": [
           {
-            "title": "Nigeria’s $15bn Real Estate Market Grapples With Low Mortgage Access",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSGR6aGJCWms1eWt4Mm43VnE4T2VSQTNuTHpieWNzLXowM3VieUNJMzNmakloVXRvRkRwZWhScnBQRFV6dHM1WlJTSkFBY1hFLWt2LU5aOWY0X2I1dERPVUREOEJYUTdnMXJlT3lMQ0NDNkYzZHFOa2ZReV92dF8yaFRtLUNnWmFGallKV2tiQ3p6U3M?oc=5",
-            "source": "LEADERSHIP Newspapers"
+            "title": "PVAC and Lagos Free Zone Sign MoU to Advance Local Manufacturing of Health Products in Nigeria",
+            "url": "https://nairametrics.com/2026/12/01/pvac-and-lagos-free-zone-sign-mou-to-advance-local-manufacturing-of-health-products-in-nigeria/",
+            "source": "Nairametrics"
           }
         ],
         "asOf": "2026-12-02"
@@ -853,7 +925,7 @@
       }
     },
     {
-      "label": "PVAC and Lagos Free Zone Expand Healthcare Cluster in Ibeju-Lekki",
+      "label": "Mortgage Bottleneck Choking $15 Billion Real Estate Market",
       "count": 1,
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-02",
@@ -861,43 +933,19 @@
         "2026-12-02"
       ],
       "detail": {
-        "what_happened": "The Presidential Initiative for Unlocking the Healthcare Value Chain (PVAC) partnered with Lagos Free Zone to develop a healthcare manufacturing cluster in Ibeju-Lekki [5].",
-        "why_it_matters_to_mixta": "This industrial and infrastructural clustering directly enhances the long-term economic gravity of our Lagos New Town landbank and supports our search for a healthcare operator partner for the proposed Lakowe Wellness and Medical Center.",
-        "recommendation": "Instruct the commercial team to leverage the PVAC-LFZ announcement in ongoing discussions with prospective healthcare operating partners for the Lakowe Wellness facility.",
+        "what_happened": "Legendary Foreshore Construction MD Victor Ameh noted that Nigeria's $15 billion real estate market is severely constrained by extremely low mortgage penetration, forcing developers to rely on equity and short-term capital [6].",
+        "why_it_matters_to_mixta": "Our historical reliance on cash and short-term plans across Lakowe Annexe and Lagos New Town leaves us exposed to absorption slowdowns. Without aggressive conversion through our MOFI MREIF partnership, sales velocity will stall as buyer liquidity dries up.",
+        "recommendation": "Direct the sales team to audit all reserved units in Lagos New Town and push the MOFI MREIF mortgage option as the primary closing mechanism this week.",
         "confidence": "medium",
-        "novelty": "new",
+        "novelty": "building",
         "sources": [
           {
-            "title": "PVAC and Lagos Free Zone Sign MoU to Advance Local Manufacturing of Health Products in Nigeria",
-            "url": "https://nairametrics.com/2026/12/01/pvac-and-lagos-free-zone-sign-mou-to-advance-local-manufacturing-of-health-products-in-nigeria/",
-            "source": "Nairametrics"
+            "title": "Nigeria’s $15bn Real Estate Market Grapples With Low Mortgage Access",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSGR6aGJCWms1eWt4Mm43VnE4T2VSQTNuTHpieWNzLXowM3VieUNJMzNmakloVXRvRkRwZWhScnBQRFV6dHM1WlJTSkFBY1hFLWt2LU5aOWY0X2I1dERPVUREOEJYUTdnMXJlT3lMQ0NDNkYzZHFOa2ZReV92dF8yaFRtLUNnWmFGallKV2tiQ3p6U3M?oc=5",
+            "source": "LEADERSHIP Newspapers"
           }
         ],
         "asOf": "2026-12-02"
-      }
-    },
-    {
-      "label": "Government Demolition Risk Underscores Property Rights Vulnerability",
-      "count": 1,
-      "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
-      "history": [
-        "2026-11-29"
-      ],
-      "detail": {
-        "what_happened": "A retiree's property in Ogun State was demolished in 2022 to make way for a road construction project, highlighting the risk of government infrastructure development impacting private land ownership [0].",
-        "why_it_matters_to_mixta": "While Mixta's projects are master-planned, this incident underscores the broader regulatory risk of government infrastructure projects. Uncompensated demolitions erode public trust in property rights, which can indirectly affect buyer confidence across the market, including for Mixta's land-based offerings in Lagos New Town. It also emphasizes the importance of robust land titles and approvals, which Mixta prioritizes.",
-        "recommendation": "Circulate the article to the Legal and Corporate Services ED to ensure Mixta's land acquisition and title processes for Lagos New Town and Lakowe Annexe are robust against future government infrastructure expansion plans, and to proactively identify any potential right-of-way conflicts.",
-        "confidence": "medium",
-        "novelty": "new",
-        "sources": [
-          {
-            "title": "I built for old age, Ogun demolition took it all – Retiree",
-            "url": "https://punchng.com/i-built-for-old-age-ogun-demolition-took-it-all-retiree/",
-            "source": "The Punch"
-          }
-        ],
-        "asOf": "2026-11-29"
       }
     },
     {
@@ -925,31 +973,31 @@
       }
     },
     {
-      "label": "Veritasi N15bn Raise at 23%: Competitor War Chest Funded at Punishing Rates",
+      "label": "Government Demolition Risk Underscores Property Rights Vulnerability",
       "count": 1,
-      "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
+      "firstSeen": "2026-11-29",
+      "lastSeen": "2026-11-29",
       "history": [
-        "2026-11-28"
+        "2026-11-29"
       ],
       "detail": {
-        "what_happened": "Veritasi Homes Non-Interest Funding SPV is issuing a commercial paper targeting N15bn at a 23% annual profit rate, matching the current CBN MPR. Veritasi is a named affordable-segment competitor in Mixta's Q2 2026 CMA (2-bed ₦62.5M, 3-bed ₦82.5M).",
-        "why_it_matters_to_mixta": "Veritasi now has fresh capital to accelerate delivery on its 58/58 spec-score product (highest in corridor) while Mixta's affordable products (Marula, Ibudo Wura, BWP) carry hybrid spec and face BAFF/contractor payment delays. At 23% cost of funds, Veritasi's pricing power is constrained — but their ability to finish faster could steal buyers who prioritize delivery certainty over price. Mixta's receivables gap on Annexe and BAFF delays look riskier against a funded competitor.",
-        "recommendation": "Push the Annexe BAFF payment resolution and provisional layout approval to this week's exec meeting — Veritasi's capital raise removes their delivery excuse, and Mixta's cannot afford to be the only developer with stalled infrastructure on the corridor.",
+        "what_happened": "A retiree's property in Ogun State was demolished in 2022 to make way for a road construction project, highlighting the risk of government infrastructure development impacting private land ownership [0].",
+        "why_it_matters_to_mixta": "While Mixta's projects are master-planned, this incident underscores the broader regulatory risk of government infrastructure projects. Uncompensated demolitions erode public trust in property rights, which can indirectly affect buyer confidence across the market, including for Mixta's land-based offerings in Lagos New Town. It also emphasizes the importance of robust land titles and approvals, which Mixta prioritizes.",
+        "recommendation": "Circulate the article to the Legal and Corporate Services ED to ensure Mixta's land acquisition and title processes for Lagos New Town and Lakowe Annexe are robust against future government infrastructure expansion plans, and to proactively identify any potential right-of-way conflicts.",
         "confidence": "medium",
         "novelty": "new",
         "sources": [
           {
-            "title": "Veritasi targets N15bn from investors with 23% profit offer",
-            "url": "https://punchng.com/veritasi-targets-n15bn-from-investors-with-23-profit-offer/",
+            "title": "I built for old age, Ogun demolition took it all – Retiree",
+            "url": "https://punchng.com/i-built-for-old-age-ogun-demolition-took-it-all-retiree/",
             "source": "The Punch"
           }
         ],
-        "asOf": "2026-11-28"
+        "asOf": "2026-11-29"
       }
     },
     {
-      "label": "CBN 23% MPR Confirmed as Structural Mortgage/Construction Blocker — MREIF Only Bridge",
+      "label": "Premium Amenities Arms Race in Ikeja GRA — Irrelevant to Mixta's Core Corridor",
       "count": 1,
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-28",
@@ -957,16 +1005,16 @@
         "2026-11-28"
       ],
       "detail": {
-        "what_happened": "HDAN's Nigeria Housing and Monetary Policy Report 2026 warns the CBN's retention of MPR at 23% makes commercial mortgages unaffordable, increases construction financing costs, and constrains developers' ability to deliver affordable homes.",
-        "why_it_matters_to_mixta": "This is not new noise — it is the quantified confirmation of Mixta's watch-list item on mortgage availability. Mixta's affordable buyer pool (Marula, Ibudo, BWP, Annexe plots) has near-zero commercial mortgage access; only the MOFI MREIF at 9.75% (up to ₦100M, 20-year tenor) works. But MREIF's initial series is ₦150bn against a national deficit — Mixta's allocation is a fraction. Construction finance at 23%+ also hits BAFF contractor costs, Annexe drainage/roadworks, and Garden City's ₦1.5bn Phase 1 loan (already at 26%). Every month MPR stays here, the gap between MREIF-eligible buyers and the total addressable market widens.",
-        "recommendation": "Quantify the exact MREIF pipeline conversion rate for Mixta's Q4 2026 closings and present to Deji Alli by Friday — if MREIF cannot absorb 30%+ of Annexe and Marula qualified leads, the pricing review must factor in all-cash buyer compression.",
+        "what_happened": "Developers in Ikeja GRA (Skyline Towers, 78 units, 15-storey) are adding gyms, pools, children's playgrounds, workspaces, concierge, smart-home and EV charging to attract premium buyers.",
+        "why_it_matters_to_mixta": "This is a Lekki-Ikoyi-VI corridor phenomenon. Mixta's premium products (Lakowe Lakes, Park Villas, Lakowe Heights, Ulé) compete on golf/lake lifestyle and rental-pool yield (Newmark-managed, 60-95% occupancy, $267-320/night for 2BR), not EV charging. The amenities race does not reach Ibeju-Lekki or Port Harcourt buyer calculus. No action needed — included only to confirm it does not move Mixta's needle.",
+        "recommendation": "No action. Maintain focus on rental-pool economics and infrastructure arbitrage (Green Line Metro, Coastal Road) as Mixta's premium differentiators.",
         "confidence": "medium",
-        "novelty": "building",
+        "novelty": "established",
         "sources": [
           {
-            "title": "CBN’s 23% Interest Rate May Worsen Housing Crisis, HDAN Warns",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQV3lZc1VFNm5QY3F4cG03R21BX041WV9sQmJyTWxSM25OOGlmenFLM05ZQ2V3VzM3cFNGaXkyUG9EdndpNkNfTzRiSElWeXdnd1k1Z2pLaXZzaDltancyMmgzUEJqbVpFXzMtMzFZZzVxOXV3Z0NldFJhNmNzNkIwTUxlZ3NNMERvLWc?oc=5",
-            "source": "The Whistler Newspaper"
+            "title": "Lagos developers turn to lifestyle amenities to attract premium homebuyers",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3FhLTVoTUxYTjhvc3B4aE1zbWt1WVo1RmV3WjA1amJTMjhaemU4RkFHZmc5SkFMMlIzQU1sd0lkSWR6cWFlN3pGbDFoSHlOU3dNcmNUVXJ0R2xOR01Hb1NUNnVOa0luSnZzMmZSLVBkQ2FYSm14a29KdWdJbjJYTzJLMHNoSTgwekFCX21meFJMWXd0WGxFalRsZE9OeEVuUUpTUUcwSFVib3JtenJjYw?oc=5",
+            "source": "Business News Nigeria"
           }
         ],
         "asOf": "2026-11-28"
@@ -997,7 +1045,7 @@
       }
     },
     {
-      "label": "Premium Amenities Arms Race in Ikeja GRA — Irrelevant to Mixta's Core Corridor",
+      "label": "CBN 23% MPR Confirmed as Structural Mortgage/Construction Blocker — MREIF Only Bridge",
       "count": 1,
       "firstSeen": "2026-11-28",
       "lastSeen": "2026-11-28",
@@ -1005,91 +1053,43 @@
         "2026-11-28"
       ],
       "detail": {
-        "what_happened": "Developers in Ikeja GRA (Skyline Towers, 78 units, 15-storey) are adding gyms, pools, children's playgrounds, workspaces, concierge, smart-home and EV charging to attract premium buyers.",
-        "why_it_matters_to_mixta": "This is a Lekki-Ikoyi-VI corridor phenomenon. Mixta's premium products (Lakowe Lakes, Park Villas, Lakowe Heights, Ulé) compete on golf/lake lifestyle and rental-pool yield (Newmark-managed, 60-95% occupancy, $267-320/night for 2BR), not EV charging. The amenities race does not reach Ibeju-Lekki or Port Harcourt buyer calculus. No action needed — included only to confirm it does not move Mixta's needle.",
-        "recommendation": "No action. Maintain focus on rental-pool economics and infrastructure arbitrage (Green Line Metro, Coastal Road) as Mixta's premium differentiators.",
+        "what_happened": "HDAN's Nigeria Housing and Monetary Policy Report 2026 warns the CBN's retention of MPR at 23% makes commercial mortgages unaffordable, increases construction financing costs, and constrains developers' ability to deliver affordable homes.",
+        "why_it_matters_to_mixta": "This is not new noise — it is the quantified confirmation of Mixta's watch-list item on mortgage availability. Mixta's affordable buyer pool (Marula, Ibudo, BWP, Annexe plots) has near-zero commercial mortgage access; only the MOFI MREIF at 9.75% (up to ₦100M, 20-year tenor) works. But MREIF's initial series is ₦150bn against a national deficit — Mixta's allocation is a fraction. Construction finance at 23%+ also hits BAFF contractor costs, Annexe drainage/roadworks, and Garden City's ₦1.5bn Phase 1 loan (already at 26%). Every month MPR stays here, the gap between MREIF-eligible buyers and the total addressable market widens.",
+        "recommendation": "Quantify the exact MREIF pipeline conversion rate for Mixta's Q4 2026 closings and present to Deji Alli by Friday — if MREIF cannot absorb 30%+ of Annexe and Marula qualified leads, the pricing review must factor in all-cash buyer compression.",
         "confidence": "medium",
-        "novelty": "established",
+        "novelty": "building",
         "sources": [
           {
-            "title": "Lagos developers turn to lifestyle amenities to attract premium homebuyers",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3FhLTVoTUxYTjhvc3B4aE1zbWt1WVo1RmV3WjA1amJTMjhaemU4RkFHZmc5SkFMMlIzQU1sd0lkSWR6cWFlN3pGbDFoSHlOU3dNcmNUVXJ0R2xOR01Hb1NUNnVOa0luSnZzMmZSLVBkQ2FYSm14a29KdWdJbjJYTzJLMHNoSTgwekFCX21meFJMWXd0WGxFalRsZE9OeEVuUUpTUUcwSFVib3JtenJjYw?oc=5",
-            "source": "Business News Nigeria"
+            "title": "CBN’s 23% Interest Rate May Worsen Housing Crisis, HDAN Warns",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQV3lZc1VFNm5QY3F4cG03R21BX041WV9sQmJyTWxSM25OOGlmenFLM05ZQ2V3VzM3cFNGaXkyUG9EdndpNkNfTzRiSElWeXdnd1k1Z2pLaXZzaDltancyMmgzUEJqbVpFXzMtMzFZZzVxOXV3Z0NldFJhNmNzNkIwTUxlZ3NNMERvLWc?oc=5",
+            "source": "The Whistler Newspaper"
           }
         ],
         "asOf": "2026-11-28"
       }
     },
     {
-      "label": "Lagos Fire Losses ₦13.24bn Jan-Sep — Insurance Cost Pressure on Premium Assets",
+      "label": "Veritasi N15bn Raise at 23%: Competitor War Chest Funded at Punishing Rates",
       "count": 1,
-      "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-11-28",
       "history": [
-        "2026-11-26"
+        "2026-11-28"
       ],
       "detail": {
-        "what_happened": "Lagos State recorded 1,135 fire outbreaks destroying ₦13.24bn in property between January and September 2026 [10].",
-        "why_it_matters_to_mixta": "Lakowe Lakes Golf Estate (327 occupied households, waterfront plots at ₦783k/sqm) and Lakowe Heights (from ₦217M) carry premium replacement values. Rising fire losses will drive insurance premium increases across Lagos — directly hitting service charge budgets for homeowners and Mixta's own asset insurance. The rental pool case study (2-bed villa ₦310M, pool yield ₦1M/month) assumes stable operating costs; a 20-30% insurance spike erodes net yield and the premium pricing narrative. Also a due-diligence item for institutional buyers at Lakowe Crossings.",
-        "recommendation": "Risk to engage insurers for a corridor-specific fire-risk assessment on Lakowe Lakes and Crossings by end of Q4. Build a 15% insurance escalation buffer into 2027 service charge budgets for all premium estates. Disclose proactively to diaspora buyers — they price in risk transparency.",
+        "what_happened": "Veritasi Homes Non-Interest Funding SPV is issuing a commercial paper targeting N15bn at a 23% annual profit rate, matching the current CBN MPR. Veritasi is a named affordable-segment competitor in Mixta's Q2 2026 CMA (2-bed ₦62.5M, 3-bed ₦82.5M).",
+        "why_it_matters_to_mixta": "Veritasi now has fresh capital to accelerate delivery on its 58/58 spec-score product (highest in corridor) while Mixta's affordable products (Marula, Ibudo Wura, BWP) carry hybrid spec and face BAFF/contractor payment delays. At 23% cost of funds, Veritasi's pricing power is constrained — but their ability to finish faster could steal buyers who prioritize delivery certainty over price. Mixta's receivables gap on Annexe and BAFF delays look riskier against a funded competitor.",
+        "recommendation": "Push the Annexe BAFF payment resolution and provisional layout approval to this week's exec meeting — Veritasi's capital raise removes their delivery excuse, and Mixta's cannot afford to be the only developer with stalled infrastructure on the corridor.",
         "confidence": "medium",
         "novelty": "new",
         "sources": [
           {
-            "title": "Lagos records N13.24 billion in property losses from 1,135 fire outbreaks",
-            "url": "https://nairametrics.com/2026/11/26/lagos-records-n13-24-billion-in-property-losses-from-1135-fire-outbreaks/",
-            "source": "Nairametrics"
+            "title": "Veritasi targets N15bn from investors with 23% profit offer",
+            "url": "https://punchng.com/veritasi-targets-n15bn-from-investors-with-23-profit-offer/",
+            "source": "The Punch"
           }
         ],
-        "asOf": "2026-11-26"
-      }
-    },
-    {
-      "label": "Veritasi Raising ₦15bn at 23% — Competitor Cost of Capital Confirms Mixta's Funding Floor",
-      "count": 1,
-      "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
-      "history": [
-        "2026-11-26"
-      ],
-      "detail": {
-        "what_happened": "Veritasi Homes (affordable segment competitor, 2-bed ₦62.5M, 3-bed ₦82.5M per Mixta's 2026 workbook) opened a ₦15bn Series 1 Non-Interest Commercial Paper at 23% yield under a ₦50bn programme [9].",
-        "why_it_matters_to_mixta": "Veritasi's 23% paper is the market benchmark for mid-market developer funding. Mixta's Garden City Golf Annexe Release 1 is funded at 26% (₦1.5bn, 24-month tenor) — only 300bps wider, confirming Mixta is pricing at the sector ceiling. For Lakowe Annexe, where BAFF contractor payments are already delayed, this signals that any bridge financing will cost 20%+. The 23% floor also limits how much competitors can discount prices without destroying margins — Mixta holds pricing power if it can fund cheaper via MREIF offtake or presales.",
-        "recommendation": "Finance to stress-test Annexe and Garden City cashflows at 25% blended cost of funds for any unfunded phases. Use Veritasi's 23% as the external benchmark in the next pricing review — if Mixta's all-in cost is ≤24%, hold Annexe prices; if >25%, accelerate presales to self-fund. No new debt without MREIF offtake or presales cover.",
-        "confidence": "medium",
-        "novelty": "new",
-        "sources": [
-          {
-            "title": "Veritasi offers 23% on N15 billion non-interest commercial paper",
-            "url": "https://nairametrics.com/2026/11/26/veritasi-offers-23-on-n15-billion-non-interest-commercial-paper/",
-            "source": "Nairametrics"
-          }
-        ],
-        "asOf": "2026-11-26"
-      }
-    },
-    {
-      "label": "Lagos Tenancy Bill: 5% Agency Fee Cap Incoming Within 30 Days",
-      "count": 1,
-      "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
-      "history": [
-        "2026-11-26"
-      ],
-      "detail": {
-        "what_happened": "The Lagos State Assembly will pass the Tenancy Bill within 30 days, capping agency fees at 5% and establishing clearer landlord-tenant rules and property recovery processes [0].",
-        "why_it_matters_to_mixta": "Two direct hits. First, Mixta's Duo rent-to-own product (Marula Park, 1-2 bed units) prices in agency/transaction costs — a 5% cap reduces the friction cost for tenants converting to owners, which should accelerate Duo uptake if marketing reflects the new regime. Second, the Lakowe Lakes rental pool (Newmark-managed, 60% avg occupancy, 95% peak) operates in the same tenant market; lower agency fees make renting marginally cheaper relative to buying, potentially slowing the ownership shift that has driven Annexe plot sales. The bill also strengthens property recovery — positive for institutional landlords but a compliance item for Mixta's own leaseholds.",
-        "recommendation": "Legal to draft the Tenancy Bill compliance checklist for all Mixta leasehold and rent-to-own contracts by next week. Commercial to update Duo marketing collateral with 'new 5% agency cap — lower cost to convert' messaging immediately. Model the rental pool yield impact assuming 10-15% tenant retention uplift from reduced switching costs.",
-        "confidence": "medium",
-        "novelty": "new",
-        "sources": [
-          {
-            "title": "Lagos Assembly to Pass Tenancy Bill Within 30 Days, Proposes 5% Agency Fee Cap; See Other Changes",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeVJ5bUR4Y0hEMVRXY3JLbzZMSTlLWlZ5dmlBVmd2TW41SU5nd3pNcXZ1OTlUcVJZN0ZlOUtXRzhrSGg4Mk05TG5OTm1Gb2xwNHdPczg2eV9FQjJNeGg5YVdYdUhkWUdRa3FVdHN3ai1abE9venlrR21rVEVFVXBaWTRvYUxYMFo3QVVISjNOeG4xYWxZYUpMMDl2aTA0M0tzV0YycnRRQ2FOd0VGUUczYW5UaGY3MUk?oc=5",
-            "source": "Arbiterz"
-          }
-        ],
-        "asOf": "2026-11-26"
+        "asOf": "2026-11-28"
       }
     },
     {
@@ -1127,7 +1127,79 @@
       }
     },
     {
-      "label": "Capital Market Reforms & Regulatory Oversight",
+      "label": "Lagos Tenancy Bill: 5% Agency Fee Cap Incoming Within 30 Days",
+      "count": 1,
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26",
+      "history": [
+        "2026-11-26"
+      ],
+      "detail": {
+        "what_happened": "The Lagos State Assembly will pass the Tenancy Bill within 30 days, capping agency fees at 5% and establishing clearer landlord-tenant rules and property recovery processes [0].",
+        "why_it_matters_to_mixta": "Two direct hits. First, Mixta's Duo rent-to-own product (Marula Park, 1-2 bed units) prices in agency/transaction costs — a 5% cap reduces the friction cost for tenants converting to owners, which should accelerate Duo uptake if marketing reflects the new regime. Second, the Lakowe Lakes rental pool (Newmark-managed, 60% avg occupancy, 95% peak) operates in the same tenant market; lower agency fees make renting marginally cheaper relative to buying, potentially slowing the ownership shift that has driven Annexe plot sales. The bill also strengthens property recovery — positive for institutional landlords but a compliance item for Mixta's own leaseholds.",
+        "recommendation": "Legal to draft the Tenancy Bill compliance checklist for all Mixta leasehold and rent-to-own contracts by next week. Commercial to update Duo marketing collateral with 'new 5% agency cap — lower cost to convert' messaging immediately. Model the rental pool yield impact assuming 10-15% tenant retention uplift from reduced switching costs.",
+        "confidence": "medium",
+        "novelty": "new",
+        "sources": [
+          {
+            "title": "Lagos Assembly to Pass Tenancy Bill Within 30 Days, Proposes 5% Agency Fee Cap; See Other Changes",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeVJ5bUR4Y0hEMVRXY3JLbzZMSTlLWlZ5dmlBVmd2TW41SU5nd3pNcXZ1OTlUcVJZN0ZlOUtXRzhrSGg4Mk05TG5OTm1Gb2xwNHdPczg2eV9FQjJNeGg5YVdYdUhkWUdRa3FVdHN3ai1abE9venlrR21rVEVFVXBaWTRvYUxYMFo3QVVISjNOeG4xYWxZYUpMMDl2aTA0M0tzV0YycnRRQ2FOd0VGUUczYW5UaGY3MUk?oc=5",
+            "source": "Arbiterz"
+          }
+        ],
+        "asOf": "2026-11-26"
+      }
+    },
+    {
+      "label": "Veritasi Raising ₦15bn at 23% — Competitor Cost of Capital Confirms Mixta's Funding Floor",
+      "count": 1,
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26",
+      "history": [
+        "2026-11-26"
+      ],
+      "detail": {
+        "what_happened": "Veritasi Homes (affordable segment competitor, 2-bed ₦62.5M, 3-bed ₦82.5M per Mixta's 2026 workbook) opened a ₦15bn Series 1 Non-Interest Commercial Paper at 23% yield under a ₦50bn programme [9].",
+        "why_it_matters_to_mixta": "Veritasi's 23% paper is the market benchmark for mid-market developer funding. Mixta's Garden City Golf Annexe Release 1 is funded at 26% (₦1.5bn, 24-month tenor) — only 300bps wider, confirming Mixta is pricing at the sector ceiling. For Lakowe Annexe, where BAFF contractor payments are already delayed, this signals that any bridge financing will cost 20%+. The 23% floor also limits how much competitors can discount prices without destroying margins — Mixta holds pricing power if it can fund cheaper via MREIF offtake or presales.",
+        "recommendation": "Finance to stress-test Annexe and Garden City cashflows at 25% blended cost of funds for any unfunded phases. Use Veritasi's 23% as the external benchmark in the next pricing review — if Mixta's all-in cost is ≤24%, hold Annexe prices; if >25%, accelerate presales to self-fund. No new debt without MREIF offtake or presales cover.",
+        "confidence": "medium",
+        "novelty": "new",
+        "sources": [
+          {
+            "title": "Veritasi offers 23% on N15 billion non-interest commercial paper",
+            "url": "https://nairametrics.com/2026/11/26/veritasi-offers-23-on-n15-billion-non-interest-commercial-paper/",
+            "source": "Nairametrics"
+          }
+        ],
+        "asOf": "2026-11-26"
+      }
+    },
+    {
+      "label": "Lagos Fire Losses ₦13.24bn Jan-Sep — Insurance Cost Pressure on Premium Assets",
+      "count": 1,
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-11-26",
+      "history": [
+        "2026-11-26"
+      ],
+      "detail": {
+        "what_happened": "Lagos State recorded 1,135 fire outbreaks destroying ₦13.24bn in property between January and September 2026 [10].",
+        "why_it_matters_to_mixta": "Lakowe Lakes Golf Estate (327 occupied households, waterfront plots at ₦783k/sqm) and Lakowe Heights (from ₦217M) carry premium replacement values. Rising fire losses will drive insurance premium increases across Lagos — directly hitting service charge budgets for homeowners and Mixta's own asset insurance. The rental pool case study (2-bed villa ₦310M, pool yield ₦1M/month) assumes stable operating costs; a 20-30% insurance spike erodes net yield and the premium pricing narrative. Also a due-diligence item for institutional buyers at Lakowe Crossings.",
+        "recommendation": "Risk to engage insurers for a corridor-specific fire-risk assessment on Lakowe Lakes and Crossings by end of Q4. Build a 15% insurance escalation buffer into 2027 service charge budgets for all premium estates. Disclose proactively to diaspora buyers — they price in risk transparency.",
+        "confidence": "medium",
+        "novelty": "new",
+        "sources": [
+          {
+            "title": "Lagos records N13.24 billion in property losses from 1,135 fire outbreaks",
+            "url": "https://nairametrics.com/2026/11/26/lagos-records-n13-24-billion-in-property-losses-from-1135-fire-outbreaks/",
+            "source": "Nairametrics"
+          }
+        ],
+        "asOf": "2026-11-26"
+      }
+    },
+    {
+      "label": "Post-Construction Handover Quality as a Sales Differentiator",
       "count": 1,
       "firstSeen": "2026-11-20",
       "lastSeen": "2026-11-20",
@@ -1135,16 +1207,16 @@
         "2026-11-20"
       ],
       "detail": {
-        "what_happened": "The Nigerian Institute of Quantity Surveyors (NIQS) supports legislative efforts to strengthen real estate regulation through independent professional valuation and verification of construction progress, and endorses the Nigeria Capital Market Master Plan 2.0 (2026–2036) to mobilize long-term investments for infrastructure and housing development [1].",
-        "why_it_matters_to_mixta": "Stronger regulation and capital market reforms could unlock new financing channels like housing bonds, REITs, and mortgage-backed securities, providing alternative capital for Mixta's large-scale projects like Lagos New Town and Garden City Golf Annexe, reducing reliance on traditional debt and improving DFI credibility. Enhanced oversight also validates Mixta's commitment to quality delivery, which is crucial for investor confidence.",
-        "recommendation": "Engage NIQS leadership and SEC on the Capital Market Master Plan 2.0 to position Mixta as a preferred partner for housing bonds or REITs, leveraging our track record and project pipeline.",
+        "what_happened": "Flinx Realty's handover of Wells III highlights the importance of quality handover processes and arrangements that support owners in taking possession of their homes or investment assets [0].",
+        "why_it_matters_to_mixta": "As competition intensifies, the quality of post-construction handover and after-sales support becomes a critical differentiator, especially for Mixta's premium and mid-market products like Lakowe Lakes and Lakowe Annexe, where buyer expectations are higher. A smooth transition to ownership enhances customer satisfaction, reduces post-sales issues, and strengthens Mixta's brand reputation, driving repeat business and referrals. This is particularly relevant for Garden City Golf Annexe, where building credibility is key for off-plan sales.",
+        "recommendation": "Mandate the Operations and Customer Experience teams to review and standardize Mixta's handover protocols across all active projects, ensuring a consistent, high-quality experience that can be leveraged in marketing.",
         "confidence": "medium",
         "novelty": "new",
         "sources": [
           {
-            "title": "NIQS backs stronger real estate regulation, capital market reforms",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOelBIT0VscUZ4anJPTUtkZl91LXhLMTI0VEROVkRZME51MFRkenlOWmw2d0Q3OVRaS2YybFd2empMN1RPeHpkMm5rZ3U0RWVnYzZIT0VNaGNkc2JCdmFIMmJEWjE3VFRJb1RraGZWUkh3N25iWUJZblRVVURNYXBlVTV1eWlqd0gzWEFocWR1enFNVDFoTUgtRmZJdDB4OG01TnpzWNIBqgFBVV95cUxPcllCN3hsRm9mVU9JMXZpSUZ6NmNUSlQ2Y0MtWVRwWDVoMHhQOUctN05UWWlyeC01dW8zWVNnbUZvRktLcE9Lckp5ZnBsd3hLLWp0ZW1VYkpudkw2anlrdktteU1DcHZZMVQxQWNQLUh1NnRNeU9pMU1WYU5YT0J6VWdZeEE3eC1fejlBXzNxQ3ZmaFNTS2phX1RtY01YTlR2VW84MlQ4X2EwUQ?oc=5",
-            "source": "Vanguard News"
+            "title": "Flinx Realty hands over Wells III, delivers 21 buildings in six years",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNnlpcFRTbE9VeE1KdVl2dnJWTmtsNHUzMmJVQ291UDl4Uk9Xbmp5cktXUl9zWWNzckRQYnJqdlpEa2hlYXNlY0ZKOTd5R0V3TjZsak1LRFFZVnlXN1lJNkFTWVdqelVCVGEwNXJuaVF4a2RzQWhaQXpNdHZrOW5LMHVKbW9XNWZLV0Q4R3V4aWdZdDdnT3lyTldB?oc=5",
+            "source": "The Guardian Nigeria News"
           }
         ],
         "asOf": "2026-11-20"
@@ -1180,7 +1252,7 @@
       }
     },
     {
-      "label": "Post-Construction Handover Quality as a Sales Differentiator",
+      "label": "Capital Market Reforms & Regulatory Oversight",
       "count": 1,
       "firstSeen": "2026-11-20",
       "lastSeen": "2026-11-20",
@@ -1188,43 +1260,19 @@
         "2026-11-20"
       ],
       "detail": {
-        "what_happened": "Flinx Realty's handover of Wells III highlights the importance of quality handover processes and arrangements that support owners in taking possession of their homes or investment assets [0].",
-        "why_it_matters_to_mixta": "As competition intensifies, the quality of post-construction handover and after-sales support becomes a critical differentiator, especially for Mixta's premium and mid-market products like Lakowe Lakes and Lakowe Annexe, where buyer expectations are higher. A smooth transition to ownership enhances customer satisfaction, reduces post-sales issues, and strengthens Mixta's brand reputation, driving repeat business and referrals. This is particularly relevant for Garden City Golf Annexe, where building credibility is key for off-plan sales.",
-        "recommendation": "Mandate the Operations and Customer Experience teams to review and standardize Mixta's handover protocols across all active projects, ensuring a consistent, high-quality experience that can be leveraged in marketing.",
+        "what_happened": "The Nigerian Institute of Quantity Surveyors (NIQS) supports legislative efforts to strengthen real estate regulation through independent professional valuation and verification of construction progress, and endorses the Nigeria Capital Market Master Plan 2.0 (2026–2036) to mobilize long-term investments for infrastructure and housing development [1].",
+        "why_it_matters_to_mixta": "Stronger regulation and capital market reforms could unlock new financing channels like housing bonds, REITs, and mortgage-backed securities, providing alternative capital for Mixta's large-scale projects like Lagos New Town and Garden City Golf Annexe, reducing reliance on traditional debt and improving DFI credibility. Enhanced oversight also validates Mixta's commitment to quality delivery, which is crucial for investor confidence.",
+        "recommendation": "Engage NIQS leadership and SEC on the Capital Market Master Plan 2.0 to position Mixta as a preferred partner for housing bonds or REITs, leveraging our track record and project pipeline.",
         "confidence": "medium",
         "novelty": "new",
         "sources": [
           {
-            "title": "Flinx Realty hands over Wells III, delivers 21 buildings in six years",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNnlpcFRTbE9VeE1KdVl2dnJWTmtsNHUzMmJVQ291UDl4Uk9Xbmp5cktXUl9zWWNzckRQYnJqdlpEa2hlYXNlY0ZKOTd5R0V3TjZsak1LRFFZVnlXN1lJNkFTWVdqelVCVGEwNXJuaVF4a2RzQWhaQXpNdHZrOW5LMHVKbW9XNWZLV0Q4R3V4aWdZdDdnT3lyTldB?oc=5",
-            "source": "The Guardian Nigeria News"
+            "title": "NIQS backs stronger real estate regulation, capital market reforms",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOelBIT0VscUZ4anJPTUtkZl91LXhLMTI0VEROVkRZME51MFRkenlOWmw2d0Q3OVRaS2YybFd2empMN1RPeHpkMm5rZ3U0RWVnYzZIT0VNaGNkc2JCdmFIMmJEWjE3VFRJb1RraGZWUkh3N25iWUJZblRVVURNYXBlVTV1eWlqd0gzWEFocWR1enFNVDFoTUgtRmZJdDB4OG01TnpzWNIBqgFBVV95cUxPcllCN3hsRm9mVU9JMXZpSUZ6NmNUSlQ2Y0MtWVRwWDVoMHhQOUctN05UWWlyeC01dW8zWVNnbUZvRktLcE9Lckp5ZnBsd3hLLWp0ZW1VYkpudkw2anlrdktteU1DcHZZMVQxQWNQLUh1NnRNeU9pMU1WYU5YT0J6VWdZeEE3eC1fejlBXzNxQ3ZmaFNTS2phX1RtY01YTlR2VW84MlQ4X2EwUQ?oc=5",
+            "source": "Vanguard News"
           }
         ],
         "asOf": "2026-11-20"
-      }
-    },
-    {
-      "label": "New 300-Unit Competitor Estate Emerges in Ibeju-Lekki",
-      "count": 1,
-      "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-19",
-      "history": [
-        "2026-11-19"
-      ],
-      "detail": {
-        "what_happened": "Landgate Investments has announced plans for 'The Pathfinder Bungalows,' a new 300-unit residential scheme along the Ibeju-Lekki-Epe Expressway, following the handover of eight homes in Ajah ([1]).",
-        "why_it_matters_to_mixta": "This introduces new direct competition for Mixta's affordable-to-mid-market offerings in the Ibeju-Lekki corridor, particularly for plot-based products like Lakowe Annexe and built units in Marula Park or Ibudo Wura. A 300-unit scheme represents significant supply, potentially impacting pricing power and absorption pace if Landgate targets similar buyer segments with competitive pricing or value propositions.",
-        "recommendation": "Task the market intelligence team to conduct an immediate competitive analysis of 'The Pathfinder Bungalows' (Landgate Investments), focusing on unit types, pricing, and target market, to inform potential adjustments to Lakowe Annexe's Q4 sales strategy.",
-        "confidence": "medium",
-        "novelty": "new",
-        "sources": [
-          {
-            "title": "Landgate Investments Hands Over Ajah Homes, Plans 300-Unit Ibeju-Lekki Estate",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb1hRVmZtWUVRcHVLdmZTUmlJdmJJNktzTmhrRzZYVm1vSWxWSjhLMWZYUmJmTVI2VmtBVG1ESXFJdjBwNDBfRm1zcGVNQVZRVVhWUlNPdXY4R3djTWwyVnQ3UWhJMGFKclE5ZnZzOXVqb1YwSjI0NW5GdnpnNDl3MjJtcDBndkItTTVKOFJHNXctMnV5Z1U2LUtnSHlTSjRZRnEySWY0ZUdqWjNPRk1SVFJNVHV1U09LcmZhekdhOWc?oc=5",
-            "source": "EIN Presswire"
-          }
-        ],
-        "asOf": "2026-11-19"
       }
     },
     {
@@ -1262,6 +1310,78 @@
       }
     },
     {
+      "label": "New 300-Unit Competitor Estate Emerges in Ibeju-Lekki",
+      "count": 1,
+      "firstSeen": "2026-11-19",
+      "lastSeen": "2026-11-19",
+      "history": [
+        "2026-11-19"
+      ],
+      "detail": {
+        "what_happened": "Landgate Investments has announced plans for 'The Pathfinder Bungalows,' a new 300-unit residential scheme along the Ibeju-Lekki-Epe Expressway, following the handover of eight homes in Ajah ([1]).",
+        "why_it_matters_to_mixta": "This introduces new direct competition for Mixta's affordable-to-mid-market offerings in the Ibeju-Lekki corridor, particularly for plot-based products like Lakowe Annexe and built units in Marula Park or Ibudo Wura. A 300-unit scheme represents significant supply, potentially impacting pricing power and absorption pace if Landgate targets similar buyer segments with competitive pricing or value propositions.",
+        "recommendation": "Task the market intelligence team to conduct an immediate competitive analysis of 'The Pathfinder Bungalows' (Landgate Investments), focusing on unit types, pricing, and target market, to inform potential adjustments to Lakowe Annexe's Q4 sales strategy.",
+        "confidence": "medium",
+        "novelty": "new",
+        "sources": [
+          {
+            "title": "Landgate Investments Hands Over Ajah Homes, Plans 300-Unit Ibeju-Lekki Estate",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb1hRVmZtWUVRcHVLdmZTUmlJdmJJNktzTmhrRzZYVm1vSWxWSjhLMWZYUmJmTVI2VmtBVG1ESXFJdjBwNDBfRm1zcGVNQVZRVVhWUlNPdXY4R3djTWwyVnQ3UWhJMGFKclE5ZnZzOXVqb1YwSjI0NW5GdnpnNDl3MjJtcDBndkItTTVKOFJHNXctMnV5Z1U2LUtnSHlTSjRZRnEySWY0ZUdqWjNPRk1SVFJNVHV1U09LcmZhekdhOWc?oc=5",
+            "source": "EIN Presswire"
+          }
+        ],
+        "asOf": "2026-11-19"
+      }
+    },
+    {
+      "label": "Premium Supply Intensifies Lekki Competition",
+      "count": 1,
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "history": [
+        "2026-11-17"
+      ],
+      "detail": {
+        "what_happened": "Landmark has launched Waterview Apartments, adding new premium units to Lagos’ property market [7].",
+        "why_it_matters_to_mixta": "Increased premium supply in Lagos intensifies competition for high-net-worth buyers, potentially impacting pricing power and absorption rates for Mixta's premium offerings like Lakowe Lakes serviced plots, Park Villas, and Lakowe Heights. This necessitates a sharper differentiation strategy for Mixta's unique value proposition (golf estate, integrated community, infrastructure arbitrage of LNT).",
+        "recommendation": "Task the Head of Commercial to conduct a rapid competitive analysis on Landmark's Waterview Apartments by end-of-week, focusing on pricing, amenities, and target demographic, to refine Mixta's premium product positioning and sales strategy for Lakowe Lakes and Park Villas.",
+        "confidence": "medium",
+        "novelty": "new",
+        "sources": [
+          {
+            "title": "Landmark adds to Lagos’ premium property market with Waterview Apartments",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQXzVHS3FiZ25hTXIzZ3VwaFY2Z2hVNjQwSXM2NDh3MGNVUU02RjR0YnF4YzhsOGVJak5oVkNTZXlQaUtxMlctMkhiMHBxSEZiTkJQTi0zZzBVUVJMOHFXSXZIMG85ZzZ3UVc4czI1N1lnTVdGNnJwSVRZTllIZE1Ha25HN3pkZHJSeW1DLVRySk94T0lDUGNNVjVJc24yaEpiQVBSN1RVZDV0LW1xYlBKdms0ekJrWmM?oc=5",
+            "source": "Business News Nigeria"
+          }
+        ],
+        "asOf": "2026-11-17"
+      }
+    },
+    {
+      "label": "Lagos Rental Yields Signal Investment Opportunity",
+      "count": 1,
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-11-17",
+      "history": [
+        "2026-11-17"
+      ],
+      "detail": {
+        "what_happened": "A new ranking identifies Lagos locations offering average annual rental yields for two-bedroom apartments ranging from 3.28% to 9.32% in 2026 [3].",
+        "why_it_matters_to_mixta": "These yield figures provide a benchmark for Mixta's rental pool offerings, particularly for Lakowe Lakes Golf & Country Estate, which boasts higher occupancy and nightly rates than Lekki averages. Strong rental yields in Lagos reinforce the investment case for Mixta's built units, especially for diaspora buyers seeking passive income, and can be leveraged in sales pitches for Park Villas and Lakowe Heights.",
+        "recommendation": "Instruct the Marketing and Sales teams to integrate the new Lagos rental yield benchmarks into the Lakowe Lakes Rental Pool and Park Villas sales collateral by next week, explicitly highlighting Mixta's competitive advantage in occupancy and returns.",
+        "confidence": "medium",
+        "novelty": "new",
+        "sources": [
+          {
+            "title": "Top 8 Lagos locations with the highest rental yields in 2026",
+            "url": "https://nairametrics.com/2026/11/17/top-8-lagos-locations-with-the-highest-rental-yields-in-2026/",
+            "source": "Nairametrics"
+          }
+        ],
+        "asOf": "2026-11-17"
+      }
+    },
+    {
       "label": "FG Mortgage Push: MREIF & Rent-to-Own Expanding Buyer Pool",
       "count": 1,
       "firstSeen": "2026-11-17",
@@ -1296,55 +1416,7 @@
       }
     },
     {
-      "label": "Lagos Rental Yields Signal Investment Opportunity",
-      "count": 1,
-      "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
-      "history": [
-        "2026-11-17"
-      ],
-      "detail": {
-        "what_happened": "A new ranking identifies Lagos locations offering average annual rental yields for two-bedroom apartments ranging from 3.28% to 9.32% in 2026 [3].",
-        "why_it_matters_to_mixta": "These yield figures provide a benchmark for Mixta's rental pool offerings, particularly for Lakowe Lakes Golf & Country Estate, which boasts higher occupancy and nightly rates than Lekki averages. Strong rental yields in Lagos reinforce the investment case for Mixta's built units, especially for diaspora buyers seeking passive income, and can be leveraged in sales pitches for Park Villas and Lakowe Heights.",
-        "recommendation": "Instruct the Marketing and Sales teams to integrate the new Lagos rental yield benchmarks into the Lakowe Lakes Rental Pool and Park Villas sales collateral by next week, explicitly highlighting Mixta's competitive advantage in occupancy and returns.",
-        "confidence": "medium",
-        "novelty": "new",
-        "sources": [
-          {
-            "title": "Top 8 Lagos locations with the highest rental yields in 2026",
-            "url": "https://nairametrics.com/2026/11/17/top-8-lagos-locations-with-the-highest-rental-yields-in-2026/",
-            "source": "Nairametrics"
-          }
-        ],
-        "asOf": "2026-11-17"
-      }
-    },
-    {
-      "label": "Premium Supply Intensifies Lekki Competition",
-      "count": 1,
-      "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-17",
-      "history": [
-        "2026-11-17"
-      ],
-      "detail": {
-        "what_happened": "Landmark has launched Waterview Apartments, adding new premium units to Lagos’ property market [7].",
-        "why_it_matters_to_mixta": "Increased premium supply in Lagos intensifies competition for high-net-worth buyers, potentially impacting pricing power and absorption rates for Mixta's premium offerings like Lakowe Lakes serviced plots, Park Villas, and Lakowe Heights. This necessitates a sharper differentiation strategy for Mixta's unique value proposition (golf estate, integrated community, infrastructure arbitrage of LNT).",
-        "recommendation": "Task the Head of Commercial to conduct a rapid competitive analysis on Landmark's Waterview Apartments by end-of-week, focusing on pricing, amenities, and target demographic, to refine Mixta's premium product positioning and sales strategy for Lakowe Lakes and Park Villas.",
-        "confidence": "medium",
-        "novelty": "new",
-        "sources": [
-          {
-            "title": "Landmark adds to Lagos’ premium property market with Waterview Apartments",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQXzVHS3FiZ25hTXIzZ3VwaFY2Z2hVNjQwSXM2NDh3MGNVUU02RjR0YnF4YzhsOGVJak5oVkNTZXlQaUtxMlctMkhiMHBxSEZiTkJQTi0zZzBVUVJMOHFXSXZIMG85ZzZ3UVc4czI1N1lnTVdGNnJwSVRZTllIZE1Ha25HN3pkZHJSeW1DLVRySk94T0lDUGNNVjVJc24yaEpiQVBSN1RVZDV0LW1xYlBKdms0ekJrWmM?oc=5",
-            "source": "Business News Nigeria"
-          }
-        ],
-        "asOf": "2026-11-17"
-      }
-    },
-    {
-      "label": "Lekki Power Outages Threaten Liveability & Property Value",
+      "label": "Agent Fraud & Hidden Fees Undermine Lagos Buyer Trust",
       "count": 1,
       "firstSeen": "2026-11-16",
       "lastSeen": "2026-11-16",
@@ -1352,16 +1424,21 @@
         "2026-11-16"
       ],
       "detail": {
-        "what_happened": "Residents of Orchid Road, Lekki, are threatening monthly protests over persistent electricity outages, accusing Eko Electricity Distribution Company and TCN of failing to provide reliable power despite paying premium rates [7].",
-        "why_it_matters_to_mixta": "Persistent power issues and resident protests in Lekki directly undermine the liveability and perceived value of properties in the broader Ibeju-Lekki corridor, including Mixta's Lagos New Town, Lakowe Crossings, and Lakowe Annexe. This general perception can impact buyer sentiment and absorption rates, especially for premium products where reliability is a core expectation, and may increase demand for Mixta's internal power solutions, potentially affecting service charges.",
-        "recommendation": "Instruct the Head of Sales and Marketing to develop a targeted communication strategy by end-of-week that proactively highlights Mixta's robust internal power infrastructure and reliability measures within Lakowe and LNT, differentiating our offerings from the general Lekki experience.",
+        "what_happened": "EasyProperty is tackling hidden charges and fake agents in Nigeria's property market, while the Association of Estate Agents in Nigeria (AEAN) advises property seekers against paying inspection fees, stating the practice is inconsistent with professional standards [2, 3].",
+        "why_it_matters_to_mixta": "This persistent market friction erodes buyer confidence, particularly for first-time buyers and the diaspora segment who explicitly fear being defrauded. This can slow sales conversion for Lakowe Annexe and other Lagos New Town projects, highlighting the value of Mixta's transparent direct sales channels and clear transaction documentation sequence.",
+        "recommendation": "Mandate a review of all sales collateral and agent training materials by end-of-week to explicitly highlight Mixta's transparent pricing, verified sales representatives, and clear transaction documentation sequence, differentiating from prevalent market malpractices.",
         "confidence": "medium",
         "novelty": "new",
         "sources": [
           {
-            "title": "Lekki residents threaten monthly protests over power outages",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZjAxVnNPNFV5eUNrcy0yOGZVZGtOYmZvWlJPOUtzSm1KNWpsY2ticnZ6elBXLTh5OW5pZGxXVnk5bW5tOUNiTGQyNHQ4ZmkzczdENmVsSk04LS1PakluQ1RDMm56VmZtbkxDWWd2eHdtMTFFcHo3LWxfTU81eVZ4dkJ5RnBocjdo?oc=5",
-            "source": "Punch Newspapers"
+            "title": "EasyProperty Tackles Hidden Charges, Fake Agents in Nigeria’s Property Market",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMEVudk15bVJhLU1DN1JaT0ZmMEtnVDBITFZDT1FoNlZjSDZHMktLSlJoX1ZKdzZONlNaRnVKYmZGd3c2MFR2aXRoSG9jYWNFSTBWRlJEVWlkTHVqZGk0dzF3c3FHRS1WOW5pQW02ZGhwdGpxNnR5Y1pSLWN6elVQaGE1YjY3Mkt5NjdYLWlrSmNuYXVhUmRmME5WRVd6MjhXNXdmMkRFdktPZzk0VmQzSldtVE1tQQ?oc=5",
+            "source": "THISDAYLIVE"
+          },
+          {
+            "title": "AEAN urges property seekers to reject inspection fees, decries multiple agency charges",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZlJYWjRWVkVJZHZMWWJIZkUyS3N3eVhiODRXb2l3X2tNSVNzb09pVWRjZ0lHQTA0cDdaUWtWdEhlSnU4UWtwSUtUMHNWUmd1SzhyY0kyVkxLeXRIeFdyVzRBNFI2emtoRE9LZVppTnY1aXlLWkpKNUNPSmwzZHhBLVRMYVlIZVN1VmRpTTNwZWMzN0dZWUNhNjhhZXdyTTdjOUl3Qmw4amk2OG1LdWNOaWUxWGVOUQ?oc=5",
+            "source": "The Guardian Nigeria News"
           }
         ],
         "asOf": "2026-11-16"
@@ -1392,7 +1469,7 @@
       }
     },
     {
-      "label": "Agent Fraud & Hidden Fees Undermine Lagos Buyer Trust",
+      "label": "Lekki Power Outages Threaten Liveability & Property Value",
       "count": 1,
       "firstSeen": "2026-11-16",
       "lastSeen": "2026-11-16",
@@ -1400,53 +1477,19 @@
         "2026-11-16"
       ],
       "detail": {
-        "what_happened": "EasyProperty is tackling hidden charges and fake agents in Nigeria's property market, while the Association of Estate Agents in Nigeria (AEAN) advises property seekers against paying inspection fees, stating the practice is inconsistent with professional standards [2, 3].",
-        "why_it_matters_to_mixta": "This persistent market friction erodes buyer confidence, particularly for first-time buyers and the diaspora segment who explicitly fear being defrauded. This can slow sales conversion for Lakowe Annexe and other Lagos New Town projects, highlighting the value of Mixta's transparent direct sales channels and clear transaction documentation sequence.",
-        "recommendation": "Mandate a review of all sales collateral and agent training materials by end-of-week to explicitly highlight Mixta's transparent pricing, verified sales representatives, and clear transaction documentation sequence, differentiating from prevalent market malpractices.",
+        "what_happened": "Residents of Orchid Road, Lekki, are threatening monthly protests over persistent electricity outages, accusing Eko Electricity Distribution Company and TCN of failing to provide reliable power despite paying premium rates [7].",
+        "why_it_matters_to_mixta": "Persistent power issues and resident protests in Lekki directly undermine the liveability and perceived value of properties in the broader Ibeju-Lekki corridor, including Mixta's Lagos New Town, Lakowe Crossings, and Lakowe Annexe. This general perception can impact buyer sentiment and absorption rates, especially for premium products where reliability is a core expectation, and may increase demand for Mixta's internal power solutions, potentially affecting service charges.",
+        "recommendation": "Instruct the Head of Sales and Marketing to develop a targeted communication strategy by end-of-week that proactively highlights Mixta's robust internal power infrastructure and reliability measures within Lakowe and LNT, differentiating our offerings from the general Lekki experience.",
         "confidence": "medium",
         "novelty": "new",
         "sources": [
           {
-            "title": "EasyProperty Tackles Hidden Charges, Fake Agents in Nigeria’s Property Market",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMEVudk15bVJhLU1DN1JaT0ZmMEtnVDBITFZDT1FoNlZjSDZHMktLSlJoX1ZKdzZONlNaRnVKYmZGd3c2MFR2aXRoSG9jYWNFSTBWRlJEVWlkTHVqZGk0dzF3c3FHRS1WOW5pQW02ZGhwdGpxNnR5Y1pSLWN6elVQaGE1YjY3Mkt5NjdYLWlrSmNuYXVhUmRmME5WRVd6MjhXNXdmMkRFdktPZzk0VmQzSldtVE1tQQ?oc=5",
-            "source": "THISDAYLIVE"
-          },
-          {
-            "title": "AEAN urges property seekers to reject inspection fees, decries multiple agency charges",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZlJYWjRWVkVJZHZMWWJIZkUyS3N3eVhiODRXb2l3X2tNSVNzb09pVWRjZ0lHQTA0cDdaUWtWdEhlSnU4UWtwSUtUMHNWUmd1SzhyY0kyVkxLeXRIeFdyVzRBNFI2emtoRE9LZVppTnY1aXlLWkpKNUNPSmwzZHhBLVRMYVlIZVN1VmRpTTNwZWMzN0dZWUNhNjhhZXdyTTdjOUl3Qmw4amk2OG1LdWNOaWUxWGVOUQ?oc=5",
-            "source": "The Guardian Nigeria News"
+            "title": "Lekki residents threaten monthly protests over power outages",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZjAxVnNPNFV5eUNrcy0yOGZVZGtOYmZvWlJPOUtzSm1KNWpsY2ticnZ6elBXLTh5OW5pZGxXVnk5bW5tOUNiTGQyNHQ4ZmkzczdENmVsSk04LS1PakluQ1RDMm56VmZtbkxDWWd2eHdtMTFFcHo3LWxfTU81eVZ4dkJ5RnBocjdo?oc=5",
+            "source": "Punch Newspapers"
           }
         ],
         "asOf": "2026-11-16"
-      }
-    },
-    {
-      "label": "Deepening Housing Affordability Crisis & Demand-Supply Mismatch",
-      "count": 1,
-      "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-15",
-      "history": [
-        "2026-11-15"
-      ],
-      "detail": {
-        "what_happened": "Despite new estates rising across cities like Lagos, homeownership remains out of reach for many Nigerians due to a widening gap between housing prices and incomes, contributing to a national housing deficit estimated at nearly 15 million units and requiring 700,000 new units annually for the next decade [2, 3].",
-        "why_it_matters_to_mixta": "The persistent affordability crisis directly pressures absorption rates and pricing power for Mixta's affordable and mid-market products like Lakowe Annexe, Marula Park, and Ibudo Wura. While the sheer deficit signals long-term demand for Lagos New Town, the immediate challenge is converting this demand into sales given the income-price gap, reinforcing the strategic priority of pursuing institutional/corporate mortgage programs and scaling Duo Rent-to-Own.",
-        "recommendation": "Accelerate engagement with corporate mortgage partners and expand the Duo Rent-to-Own program's reach to capture buyers struggling with upfront equity, specifically targeting large employers in the Ibeju-Lekki corridor for Marula Park and Ibudo Wura.",
-        "confidence": "high",
-        "novelty": "building",
-        "sources": [
-          {
-            "title": "Why is housing still out of reach in Nigeria?",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNclJEbUV1ZFMzWUEtdVNBUjlhMGhGSHY3Sl9PeGxPM25mRDBsZDFOcVVOV3J1NDVWRF9xd1lFd2xyanhKdGJuaGd1R24xMjh1bnk4U2VISzkyVUJlNlEtbWhyb2tERXpGY1E3SEg0SzFobUtwZUdnTER4NDk5OXlqTHhQaG1kR3RZ0gGOAUFVX3lxTFBiSGxKVHhBdlowbmM3WG8zQ0NSZFVLWXZyQ2pyM2xtV2NBeHdaU2Q0aWlmMjRRQ2xVX1AyTGFKcXhVazY1N1dNaVZDWjl3enBxYUUzNkNVR2NiOXJ0YTdCa0d0SmpjLW9uZTdXbm84YlJJZTJTZzNyb1NiajBIOEdtUzZ4Mm5ScVRHOWd2OFE?oc=5",
-            "source": "Vanguard News"
-          },
-          {
-            "title": "Nigeria needs 700,000 housing units annually to tackle deficit, Durojaye says",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUUNJak5CZEFLdG44Q0d2eFFQcEN6LVBHaFBnSTJaQ0tEYldycEloekFuT01JcWNLVXBWX0RxRGxIQzdOSjJZck5TNnpHeXdGY21udTRybFVxcmtFcmJORzM4dVdtY1dkbU9WTTdZU3ZsMnRJYWpPcXVmbDg0cmlacWRFRlJDMzQ4ZURIYUZ0aktVNmNzVmt6Rlh0Z0ViUVRPdEZJMGhOUEphMWhxbGQtTjV30gG3AUFVX3lxTFBGeHBITTlNc0VIR0lOTVRvclZwMF9hQXRrY3l2RXFrbWplREtVcFI3VVNObmlrcHcySzJIMUFDQ25Sd1ZzUG55QzlBU2VPU01tMENDQTRhMGFMN3FvekxHMkNVQjB0NHJTdXlqSDlxTmdvLV9ISUh0amhnNWVmbU5wMU9ObWt6cS1ydThHdldZdHZDTXZPZG40UWxveDEwVndCMl9acjczWmRFbWNqb0RfUGlDNWdKYw?oc=5",
-            "source": "Vanguard News"
-          }
-        ],
-        "asOf": "2026-11-15"
       }
     },
     {
@@ -1479,90 +1522,32 @@
       }
     },
     {
-      "label": "Dubai Property Exhibitions Compete for Northern Nigerian HNW Capital",
+      "label": "Deepening Housing Affordability Crisis & Demand-Supply Mismatch",
       "count": 1,
-      "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-14",
+      "firstSeen": "2026-11-15",
+      "lastSeen": "2026-11-15",
       "history": [
-        "2026-11-14"
+        "2026-11-15"
       ],
       "detail": {
-        "what_happened": "Dubai-based luxury real estate developer Binghatti, in partnership with Loft & Keys Advisory, hosted a property exhibition in Kano, targeting high-net-worth individuals in Northern Nigeria with international property investment opportunities and Golden Visa incentives [0].",
-        "why_it_matters_to_mixta": "This directly competes for the same high-net-worth capital that Mixta targets for its premium Lakowe Lakes and Lakowe Crossings products, as well as the broader Lagos New Town commercial plots, by offering alternative investment vehicles and residency incentives abroad. It highlights the need to strengthen the value proposition for domestic premium investment.",
-        "recommendation": "Instruct the sales and marketing teams for Lakowe Lakes and Lakowe Crossings to analyze the specific incentives (e.g., Golden Visa, off-plan payment structures) offered by Dubai competitors and develop targeted counter-messaging or value-adds for Mixta's premium offerings.",
-        "confidence": "medium",
-        "novelty": "new",
-        "sources": [
-          {
-            "title": "Binghatti, Loft & Keys target Northern Nigerian investors with Dubai property exhibition",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS0x1SHFSWGxsUEVjX1JEMEttejVQR0VkTkw0a3NqZjFndzJucXpndktfTnRvM1U0Y1lnMWMwemZOcFdiUmpHS0kxaldjZ0QzbGlPWmNYSHNONjdyRzcwOENUOXFRRXpxWGE2ejUyM2ljNEVFZTZmUFY0M21NTUVqV1FWMkd6RGY1NWlVRWlTalF0YXZ2cm9JOGVXVHUxTzBmVXB1TmNXTHRETXdMTXFjcQ?oc=5",
-            "source": "The Guardian Nigeria News"
-          }
-        ],
-        "asOf": "2026-11-14"
-      }
-    },
-    {
-      "label": "FCCPC Enforcement on Developer Non-Delivery Signals Heightened Regulatory Scrutiny",
-      "count": 1,
-      "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-14",
-      "history": [
-        "2026-11-14"
-      ],
-      "detail": {
-        "what_happened": "The FCCPC sealed Peachville Platinum Estate Limited's offices in Abuja for failing to deliver a N140 million property to a customer despite full payment, following a compliance notice, while NIESV warned investors against quackery and fraudulent land transactions [1, 3, 5].",
-        "why_it_matters_to_mixta": "This enforcement action reinforces Mixta's competitive advantage as a reputable developer with a 20+ year track record and 47 projects fully delivered, particularly for diaspora buyers concerned about fraud. It also highlights the importance of timely project delivery, which is an open issue for Lakowe Annexe (BAFF contractor payment delays, road QA/QC failures, manhole installation behind target).",
-        "recommendation": "Leverage Mixta's strong track record and delivery certainty in marketing materials, especially for the diaspora channel, and fast-track resolution of Lakowe Annexe delivery issues to avoid any perception of non-compliance.",
+        "what_happened": "Despite new estates rising across cities like Lagos, homeownership remains out of reach for many Nigerians due to a widening gap between housing prices and incomes, contributing to a national housing deficit estimated at nearly 15 million units and requiring 700,000 new units annually for the next decade [2, 3].",
+        "why_it_matters_to_mixta": "The persistent affordability crisis directly pressures absorption rates and pricing power for Mixta's affordable and mid-market products like Lakowe Annexe, Marula Park, and Ibudo Wura. While the sheer deficit signals long-term demand for Lagos New Town, the immediate challenge is converting this demand into sales given the income-price gap, reinforcing the strategic priority of pursuing institutional/corporate mortgage programs and scaling Duo Rent-to-Own.",
+        "recommendation": "Accelerate engagement with corporate mortgage partners and expand the Duo Rent-to-Own program's reach to capture buyers struggling with upfront equity, specifically targeting large employers in the Ibeju-Lekki corridor for Marula Park and Ibudo Wura.",
         "confidence": "high",
         "novelty": "building",
         "sources": [
           {
-            "title": "Beware of quacks, fake property deals, NIESV warns investors",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZkVrY3pjaDJQYUNPeTRmT3pOelZSdkV3RV9qaWtIaGNRY0FMeENjR0pncUpheXA1NzlLQS1jLUZCeVdpeGFFS1haU29lSEJhWFoxMTktUWV6RWZiOGJpRENlVnlKN05CbndkbmhZdkh0TmF1Y1RMdi15RUNhVHZhcDhYN1o1bDhNcWwxLXV4Nlp5UUc4ZXFyamExVdIBoAFBVV95cUxQY010UHBPaVpraXBtZFdGeGRVNlFiOEtGU0hpSENyc3FfMTNPbW9GNTdXdlltSElpS0NCLTNrY3M1dVlRZ0RWNkw4TlcwMWNFZjhQVFJxcl9QVnhkMFJ6TG5YVXY2UE9nb0FzMkkxTUU0TVphZjhkMlNLZTN2NnZPaE1HaHN5c2FDVWxzYi0tT2xsbnl4dFgySXZNTWxDM3Vf?oc=5",
+            "title": "Why is housing still out of reach in Nigeria?",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNclJEbUV1ZFMzWUEtdVNBUjlhMGhGSHY3Sl9PeGxPM25mRDBsZDFOcVVOV3J1NDVWRF9xd1lFd2xyanhKdGJuaGd1R24xMjh1bnk4U2VISzkyVUJlNlEtbWhyb2tERXpGY1E3SEg0SzFobUtwZUdnTER4NDk5OXlqTHhQaG1kR3RZ0gGOAUFVX3lxTFBiSGxKVHhBdlowbmM3WG8zQ0NSZFVLWXZyQ2pyM2xtV2NBeHdaU2Q0aWlmMjRRQ2xVX1AyTGFKcXhVazY1N1dNaVZDWjl3enBxYUUzNkNVR2NiOXJ0YTdCa0d0SmpjLW9uZTdXbm84YlJJZTJTZzNyb1NiajBIOEdtUzZ4Mm5ScVRHOWd2OFE?oc=5",
             "source": "Vanguard News"
           },
           {
-            "title": "FCCPC Clarifies Sealing Of Peachville Estate Over N140m Property Dispute",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTUdJcS1iYzJjbDROY2FUTVhvWVhxd2RORm1XVEItc3BBWTQ3M3JpcEtubU10Smh2N1RvcUpFT3NMYkFrN0E0Rmx5bWpUR3RCSEpfMV9kV0J1N1RuV081ck9DUDJ4QjdhbGdzeDZ0WmFvZzFVbWtBM2NTdEdFZElPa1F6MWJfVUd2MnMwb05pQ0R4aDBtTFhNbHhCcw?oc=5",
-            "source": "LEADERSHIP Newspapers"
-          },
-          {
-            "title": "FCCPC seals real estate firm over alleged failure to deliver N140 million home",
-            "url": "https://nairametrics.com/2026/11/14/fccpc-seals-real-estate-firm-over-alleged-failure-to-deliver-n140-million-home/",
-            "source": "Nairametrics"
-          }
-        ],
-        "asOf": "2026-11-14"
-      }
-    },
-    {
-      "label": "FG Mortgage & Housing Deficit Drive: Tailwind for Mixta's Affordable & Mid-Market",
-      "count": 1,
-      "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-14",
-      "history": [
-        "2026-11-14"
-      ],
-      "detail": {
-        "what_happened": "The Chairman of Gateway Mortgage Bank stated Nigeria needs 700,000 houses annually for the next decade to address the 28 million-unit housing deficit, while President Tinubu's Renewed Hope Agenda prioritizes expanding housing supply and mortgage access [2, 4].",
-        "why_it_matters_to_mixta": "This sustained federal focus on housing supply and mortgage access directly supports Mixta's strategic priority to pursue institutional/bulk transactions and corporate mortgage programmes, particularly for Lakowe Annexe, Marula Park, Ibudo Wura, and Garden City Golf Annexe, by expanding the addressable buyer pool and improving financing options.",
-        "recommendation": "Accelerate engagement with MOFI MREIF and Access Bank to capitalize on the expanding mortgage-backed buyer pool, specifically targeting bulk purchases for Garden City Golf Annexe Phase 1 and Marula Park.",
-        "confidence": "high",
-        "novelty": "building",
-        "sources": [
-          {
-            "title": "Tinubu’s housing drive and the dream of a home for every Nigerian",
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRlFQVzItQTE4dGd2R3k1YTJTZG85QkRkaWVOY25kd00tZFFOTUMwWlFkYWYxQzVPcVE4N1BvaWVpeFNFajFOR09IM2F0dmJpWDQyT0xmU2JGSkNqYkRGdXZqeGRKN3FsVVEyMlYxX0M3XzluYkNoQTRCOUZqTW9yT2ZPQmI5MG5mZ1loc0xZVGJ1QUh2d2lCcldEVTRmNUc4djdn0gGoAUFVX3lxTE5ONXMyc2VFb0U0NFp3U0xPYXFPUUpzdjhhSVFHbG5BT1U0QnNaMjVxMjZueHA1Z3lfLWVYUDF3VHA0bFRXeVpEYldCTkZFWjlNTUVTaFp1STUyWUNoejZGTTJwZ2ZUU2R3NUJDOW5UOTZDN3lJWmxYcTh2SWJlMGhpd0E5UXVNdjlEQ3JjYmx0SzFrSmZkQmMyYkR5N0U3bU9qR1NuMXBaZg?oc=5",
+            "title": "Nigeria needs 700,000 housing units annually to tackle deficit, Durojaye says",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUUNJak5CZEFLdG44Q0d2eFFQcEN6LVBHaFBnSTJaQ0tEYldycEloekFuT01JcWNLVXBWX0RxRGxIQzdOSjJZck5TNnpHeXdGY21udTRybFVxcmtFcmJORzM4dVdtY1dkbU9WTTdZU3ZsMnRJYWpPcXVmbDg0cmlacWRFRlJDMzQ4ZURIYUZ0aktVNmNzVmt6Rlh0Z0ViUVRPdEZJMGhOUEphMWhxbGQtTjV30gG3AUFVX3lxTFBGeHBITTlNc0VIR0lOTVRvclZwMF9hQXRrY3l2RXFrbWplREtVcFI3VVNObmlrcHcySzJIMUFDQ25Sd1ZzUG55QzlBU2VPU01tMENDQTRhMGFMN3FvekxHMkNVQjB0NHJTdXlqSDlxTmdvLV9ISUh0amhnNWVmbU5wMU9ObWt6cS1ydThHdldZdHZDTXZPZG40UWxveDEwVndCMl9acjczWmRFbWNqb0RfUGlDNWdKYw?oc=5",
             "source": "Vanguard News"
-          },
-          {
-            "title": "Nigeria needs 700,000 houses annually to tackle 28m deficit – Mortgage bank chair",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXFPS1lmQ3d6SDVGMV9uRExOUm9nZURYM2hlZkxzYkQ3MFhjaS01RjV3TnBTZ3RtMk5XY0JhQVhPZlRXcVdMTmFLcFlLbUpvbEZOYlBSZGdYTU1xdHlhZ1dZaS1STlFxbDZvY0Mxa3Jmc2tJTkFuSmlNanZaVXBkYkNBaXdhSVBJbjBZc2tpOFpUcWVqR25SWDBlLTJ4ZWxi?oc=5",
-            "source": "Punch Newspapers"
           }
         ],
-        "asOf": "2026-11-14"
+        "asOf": "2026-11-15"
       }
     }
   ]

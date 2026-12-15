@@ -5234,6 +5234,38 @@
           "count": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "articleCount": 8,
+      "sentimentBreakdown": {
+        "bullish": 2,
+        "bearish": 3,
+        "neutral": 3
+      },
+      "averageSentiment": "bearish",
+      "topTopics": [
+        {
+          "topic": "rental yields",
+          "count": 1
+        },
+        {
+          "topic": "mainland Lagos",
+          "count": 1
+        },
+        {
+          "topic": "Abuja",
+          "count": 1
+        },
+        {
+          "topic": "premium supply test",
+          "count": 1
+        },
+        {
+          "topic": "student housing",
+          "count": 1
+        }
+      ]
     }
   ]
 }

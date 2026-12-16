@@ -5266,6 +5266,38 @@
           "count": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "articleCount": 10,
+      "sentimentBreakdown": {
+        "bearish": 1,
+        "neutral": 6,
+        "bullish": 3
+      },
+      "averageSentiment": "neutral",
+      "topTopics": [
+        {
+          "topic": "housing finance reform",
+          "count": 2
+        },
+        {
+          "topic": "developer funding",
+          "count": 1
+        },
+        {
+          "topic": "project viability",
+          "count": 1
+        },
+        {
+          "topic": "real estate funding",
+          "count": 1
+        },
+        {
+          "topic": "UPDC",
+          "count": 1
+        }
+      ]
     }
   ]
 }

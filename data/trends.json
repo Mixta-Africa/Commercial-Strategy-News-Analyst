@@ -1,95 +1,95 @@
 {
   "7day": {
-    "articleCount": 8,
+    "articleCount": 10,
     "sentimentBreakdown": {
-      "bullish": 2,
-      "bearish": 3,
-      "neutral": 3
+      "bearish": 1,
+      "neutral": 6,
+      "bullish": 3
     },
     "topTopics": [
       {
-        "topic": "rental yields",
+        "topic": "housing finance reform",
+        "count": 2
+      },
+      {
+        "topic": "developer funding",
         "count": 1
       },
       {
-        "topic": "mainland Lagos",
+        "topic": "project viability",
         "count": 1
       },
       {
-        "topic": "Abuja",
+        "topic": "real estate funding",
         "count": 1
       },
       {
-        "topic": "premium supply test",
-        "count": 1
-      },
-      {
-        "topic": "student housing",
+        "topic": "UPDC",
         "count": 1
       }
     ],
-    "averageSentiment": "bearish"
+    "averageSentiment": "neutral"
   },
   "30day": {
-    "articleCount": 8,
+    "articleCount": 10,
     "sentimentBreakdown": {
-      "bullish": 2,
-      "bearish": 3,
-      "neutral": 3
+      "bearish": 1,
+      "neutral": 6,
+      "bullish": 3
     },
     "topTopics": [
       {
-        "topic": "rental yields",
+        "topic": "housing finance reform",
+        "count": 2
+      },
+      {
+        "topic": "developer funding",
         "count": 1
       },
       {
-        "topic": "mainland Lagos",
+        "topic": "project viability",
         "count": 1
       },
       {
-        "topic": "Abuja",
+        "topic": "real estate funding",
         "count": 1
       },
       {
-        "topic": "premium supply test",
-        "count": 1
-      },
-      {
-        "topic": "student housing",
+        "topic": "UPDC",
         "count": 1
       }
     ],
-    "averageSentiment": "bearish"
+    "averageSentiment": "neutral"
   },
   "90day": {
-    "articleCount": 8,
+    "articleCount": 10,
     "sentimentBreakdown": {
-      "bullish": 2,
-      "bearish": 3,
-      "neutral": 3
+      "bearish": 1,
+      "neutral": 6,
+      "bullish": 3
     },
     "topTopics": [
       {
-        "topic": "rental yields",
+        "topic": "housing finance reform",
+        "count": 2
+      },
+      {
+        "topic": "developer funding",
         "count": 1
       },
       {
-        "topic": "mainland Lagos",
+        "topic": "project viability",
         "count": 1
       },
       {
-        "topic": "Abuja",
+        "topic": "real estate funding",
         "count": 1
       },
       {
-        "topic": "premium supply test",
-        "count": 1
-      },
-      {
-        "topic": "student housing",
+        "topic": "UPDC",
         "count": 1
       }
     ],
-    "averageSentiment": "bearish"
+    "averageSentiment": "neutral"
   }
 }

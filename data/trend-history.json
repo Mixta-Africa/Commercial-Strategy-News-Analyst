@@ -5269,32 +5269,32 @@
     },
     {
       "date": "2026-12-16",
-      "articleCount": 10,
+      "articleCount": 9,
       "sentimentBreakdown": {
-        "bearish": 1,
-        "neutral": 6,
-        "bullish": 3
+        "neutral": 2,
+        "bearish": 6,
+        "bullish": 1
       },
-      "averageSentiment": "neutral",
+      "averageSentiment": "bearish",
       "topTopics": [
         {
-          "topic": "housing finance reform",
-          "count": 2
-        },
-        {
-          "topic": "developer funding",
+          "topic": "affordable housing",
           "count": 1
         },
         {
-          "topic": "project viability",
+          "topic": "federal housing",
           "count": 1
         },
         {
-          "topic": "real estate funding",
+          "topic": "private partnership",
           "count": 1
         },
         {
-          "topic": "UPDC",
+          "topic": "corporate website",
+          "count": 1
+        },
+        {
+          "topic": "investment opportunities",
           "count": 1
         }
       ]

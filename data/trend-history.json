@@ -5298,6 +5298,38 @@
           "count": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "articleCount": 13,
+      "sentimentBreakdown": {
+        "bullish": 2,
+        "neutral": 9,
+        "bearish": 2
+      },
+      "averageSentiment": "neutral",
+      "topTopics": [
+        {
+          "topic": "awards",
+          "count": 2
+        },
+        {
+          "topic": "affordable housing",
+          "count": 2
+        },
+        {
+          "topic": "Edo",
+          "count": 2
+        },
+        {
+          "topic": "FAAC",
+          "count": 2
+        },
+        {
+          "topic": "mortgage rates",
+          "count": 2
+        }
+      ]
     }
   ]
 }

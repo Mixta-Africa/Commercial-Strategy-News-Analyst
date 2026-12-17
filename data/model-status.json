@@ -3,7 +3,7 @@
     "provider": "Groq",
     "model": "openai/gpt-oss-20b",
     "status": "DEGRADED",
-    "lastProbed": "2026-12-16T17:40:02.728Z",
+    "lastProbed": "2026-12-17T13:53:15.437Z",
     "error": "401: Invalid API Key",
     "response": null
   },
@@ -11,7 +11,7 @@
     "provider": "Groq",
     "model": "openai/gpt-oss-120b",
     "status": "DEGRADED",
-    "lastProbed": "2026-12-16T17:40:03.585Z",
+    "lastProbed": "2026-12-17T13:53:16.302Z",
     "error": "401: Invalid API Key",
     "response": null
   },
@@ -43,7 +43,7 @@
     "provider": "SambaNova",
     "model": "Meta-Llama-3.3-70B-Instruct",
     "status": "DEGRADED",
-    "lastProbed": "2026-12-16T17:40:05.937Z",
+    "lastProbed": "2026-12-17T13:53:17.432Z",
     "error": "401: Incorrect API key provided: f8976e*****f5da.",
     "response": null
   },
@@ -59,7 +59,7 @@
     "provider": "Mistral",
     "model": "mistral-small-latest",
     "status": "DEGRADED",
-    "lastProbed": "2026-12-16T17:40:06.925Z",
+    "lastProbed": "2026-12-17T13:53:18.411Z",
     "error": "401: Request failed with status code 401",
     "response": null
   },
@@ -67,7 +67,7 @@
     "provider": "Mistral",
     "model": "open-mistral-nemo",
     "status": "DEGRADED",
-    "lastProbed": "2026-12-16T17:40:07.910Z",
+    "lastProbed": "2026-12-17T13:53:19.397Z",
     "error": "401: Request failed with status code 401",
     "response": null
   },
@@ -75,7 +75,7 @@
     "provider": "Together",
     "model": "meta-llama/Llama-3.3-70B-Instruct-Turbo-Free",
     "status": "DEGRADED",
-    "lastProbed": "2026-12-16T17:40:08.993Z",
+    "lastProbed": "2026-12-17T13:53:20.506Z",
     "error": "401: Invalid API key provided. You can find your API key at https://api.together.ai/s",
     "response": null
   },
@@ -83,7 +83,7 @@
     "provider": "Together",
     "model": "meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo",
     "status": "DEGRADED",
-    "lastProbed": "2026-12-16T17:40:10.045Z",
+    "lastProbed": "2026-12-17T13:53:21.450Z",
     "error": "401: Invalid API key provided. You can find your API key at https://api.together.ai/s",
     "response": null
   },
@@ -147,7 +147,7 @@
     "provider": "OpenRouter",
     "model": "nvidia/nemotron-3.5-lightning:free",
     "status": "DEGRADED",
-    "lastProbed": "2026-12-16T17:40:22.731Z",
+    "lastProbed": "2026-12-17T13:53:39.918Z",
     "error": "ERR: Empty response from model",
     "response": null
   },
@@ -227,7 +227,7 @@
     "provider": "OpenRouter",
     "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
     "status": "DEGRADED",
-    "lastProbed": "2026-12-16T17:40:25.913Z",
+    "lastProbed": "2026-12-17T13:53:41.834Z",
     "error": "ERR: Empty response from model",
     "response": null
   },
@@ -235,7 +235,7 @@
     "provider": "OpenRouter",
     "model": "nvidia/nemotron-3.5-super-vl:free",
     "status": "DEGRADED",
-    "lastProbed": "2026-12-16T17:40:18.656Z",
+    "lastProbed": "2026-12-17T13:53:33.542Z",
     "error": "ERR: Empty response from model",
     "response": null
   },
@@ -283,7 +283,7 @@
     "provider": "OpenRouter",
     "model": "liquid/lfm-3-1.7b:free",
     "status": "DEGRADED",
-    "lastProbed": "2026-12-16T17:40:17.009Z",
+    "lastProbed": "2026-12-17T13:53:32.321Z",
     "error": "ERR: Empty response from model",
     "response": null
   },
@@ -331,7 +331,7 @@
     "provider": "OpenRouter",
     "model": "scaledown/toolcall:free",
     "status": "DEGRADED",
-    "lastProbed": "2026-12-16T17:40:15.817Z",
+    "lastProbed": "2026-12-17T13:53:31.204Z",
     "error": "400: The toolcall model requires a non-empty 'tools' array; it can only respond with ",
     "response": null
   },
@@ -339,7 +339,7 @@
     "provider": "OpenRouter",
     "model": "~recursive/flint-latest:free",
     "status": "DEGRADED",
-    "lastProbed": "2026-12-16T17:40:13.270Z",
+    "lastProbed": "2026-12-17T13:53:24.641Z",
     "error": "ERR: Empty response from model",
     "response": null
   },
@@ -347,7 +347,7 @@
     "provider": "OpenRouter",
     "model": "recursive/flint-v1.1:free",
     "status": "DEGRADED",
-    "lastProbed": "2026-12-16T17:40:14.875Z",
+    "lastProbed": "2026-12-17T13:53:30.341Z",
     "error": "ERR: Empty response from model",
     "response": null
   },
@@ -363,23 +363,23 @@
     "provider": "OpenRouter",
     "model": "~z-ai/glm-latest:free",
     "status": "DEGRADED",
-    "lastProbed": "2026-12-16T17:40:20.002Z",
-    "error": "529: Upstream error from Decart: Service temporarily overloaded",
+    "lastProbed": "2026-12-17T13:53:35.467Z",
+    "error": "ERR: Empty response from model",
     "response": null
   },
   "OpenRouter::z-ai/glm-5.3:free": {
     "provider": "OpenRouter",
     "model": "z-ai/glm-5.3:free",
     "status": "DEGRADED",
-    "lastProbed": "2026-12-16T17:40:21.217Z",
-    "error": "429: Provider returned error",
+    "lastProbed": "2026-12-17T13:53:38.657Z",
+    "error": "ERR: Empty response from model",
     "response": null
   },
   "OpenRouter::scaledown/toolcall-fast:free": {
     "provider": "OpenRouter",
     "model": "scaledown/toolcall-fast:free",
     "status": "DEGRADED",
-    "lastProbed": "2026-12-16T17:40:11.757Z",
+    "lastProbed": "2026-12-17T13:53:23.016Z",
     "error": "400: The toolcall model requires a non-empty 'tools' array; it can only respond with ",
     "response": null
   }

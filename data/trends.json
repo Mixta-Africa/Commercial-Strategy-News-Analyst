@@ -1,93 +1,93 @@
 {
   "7day": {
-    "articleCount": 13,
+    "articleCount": 11,
     "sentimentBreakdown": {
-      "bullish": 2,
-      "neutral": 9,
-      "bearish": 2
+      "neutral": 7,
+      "bearish": 2,
+      "bullish": 2
     },
     "topTopics": [
       {
-        "topic": "awards",
-        "count": 2
-      },
-      {
         "topic": "affordable housing",
+        "count": 3
+      },
+      {
+        "topic": "interest rates",
+        "count": 3
+      },
+      {
+        "topic": "infrastructure",
+        "count": 3
+      },
+      {
+        "topic": "mortgage",
         "count": 2
       },
       {
-        "topic": "Edo",
-        "count": 2
-      },
-      {
-        "topic": "FAAC",
-        "count": 2
-      },
-      {
-        "topic": "mortgage rates",
-        "count": 2
+        "topic": "consumer confidence",
+        "count": 1
       }
     ],
     "averageSentiment": "neutral"
   },
   "30day": {
-    "articleCount": 13,
+    "articleCount": 11,
     "sentimentBreakdown": {
-      "bullish": 2,
-      "neutral": 9,
-      "bearish": 2
+      "neutral": 7,
+      "bearish": 2,
+      "bullish": 2
     },
     "topTopics": [
       {
-        "topic": "awards",
-        "count": 2
-      },
-      {
         "topic": "affordable housing",
+        "count": 3
+      },
+      {
+        "topic": "interest rates",
+        "count": 3
+      },
+      {
+        "topic": "infrastructure",
+        "count": 3
+      },
+      {
+        "topic": "mortgage",
         "count": 2
       },
       {
-        "topic": "Edo",
-        "count": 2
-      },
-      {
-        "topic": "FAAC",
-        "count": 2
-      },
-      {
-        "topic": "mortgage rates",
-        "count": 2
+        "topic": "consumer confidence",
+        "count": 1
       }
     ],
     "averageSentiment": "neutral"
   },
   "90day": {
-    "articleCount": 13,
+    "articleCount": 11,
     "sentimentBreakdown": {
-      "bullish": 2,
-      "neutral": 9,
-      "bearish": 2
+      "neutral": 7,
+      "bearish": 2,
+      "bullish": 2
     },
     "topTopics": [
       {
-        "topic": "awards",
-        "count": 2
-      },
-      {
         "topic": "affordable housing",
+        "count": 3
+      },
+      {
+        "topic": "interest rates",
+        "count": 3
+      },
+      {
+        "topic": "infrastructure",
+        "count": 3
+      },
+      {
+        "topic": "mortgage",
         "count": 2
       },
       {
-        "topic": "Edo",
-        "count": 2
-      },
-      {
-        "topic": "FAAC",
-        "count": 2
-      },
-      {
-        "topic": "mortgage rates",
-        "count": 2
+        "topic": "consumer confidence",
+        "count": 1
       }
     ],
     "averageSentiment": "neutral"

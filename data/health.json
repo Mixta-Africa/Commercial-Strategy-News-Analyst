@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T13:29:26.872Z",
+  "timestamp": "2026-12-19T12:51:41.345Z",
   "status": "healthy",
   "sources": {
     "gnews": {
@@ -9,20 +9,20 @@
     },
     "newsapi": {
       "ok": true,
-      "count": 71,
+      "count": 68,
       "error": null
     },
     "googlenews": {
       "ok": true,
-      "count": 120,
+      "count": 104,
       "error": null
     },
     "rss": {
-      "total": 32,
+      "total": 31,
       "feeds": {
         "ThisDay": {
           "ok": true,
-          "count": 6,
+          "count": 4,
           "error": null
         },
         "Premium Times": {
@@ -31,9 +31,9 @@
           "error": null
         },
         "BusinessDay": {
-          "ok": false,
+          "ok": true,
           "count": 0,
-          "error": "timeout of 12000ms exceeded"
+          "error": null
         },
         "Nairametrics": {
           "ok": true,
@@ -42,7 +42,7 @@
         },
         "Daily Trust": {
           "ok": true,
-          "count": 1,
+          "count": 2,
           "error": null
         },
         "The Punch (Business)": {
@@ -79,10 +79,10 @@
     }
   },
   "counts": {
-    "raw": 223,
-    "filtered": 11,
-    "analyzed": 11,
-    "aiFallbacks": 1
+    "raw": 203,
+    "filtered": 6,
+    "analyzed": 6,
+    "aiFallbacks": 0
   },
   "synthesis": {
     "ok": true,
@@ -93,7 +93,7 @@
   },
   "pipelineGate": false,
   "warnings": [
-    "Sources down: RSS BusinessDay (timeout of 12000ms exceeded); RSS Estate Intel (HTTP 403); RSS Guardian Nigeria (Property) (HTTP 403)",
+    "Sources down: RSS Estate Intel (HTTP 403); RSS Guardian Nigeria (Property) (HTTP 403)",
     "Note: GNews (0 articles) — known issue, excluded from down-count"
   ]
 }

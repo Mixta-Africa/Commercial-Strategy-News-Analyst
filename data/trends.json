@@ -1,92 +1,89 @@
 {
   "7day": {
-    "articleCount": 11,
+    "articleCount": 6,
     "sentimentBreakdown": {
-      "neutral": 7,
-      "bearish": 2,
+      "neutral": 4,
       "bullish": 2
     },
     "topTopics": [
       {
-        "topic": "affordable housing",
-        "count": 3
-      },
-      {
-        "topic": "interest rates",
-        "count": 3
+        "topic": "political donations",
+        "count": 1
       },
       {
         "topic": "infrastructure",
-        "count": 3
+        "count": 1
       },
       {
-        "topic": "mortgage",
-        "count": 2
+        "topic": "public‑private partnership",
+        "count": 1
       },
       {
-        "topic": "consumer confidence",
+        "topic": "automotive industry",
+        "count": 1
+      },
+      {
+        "topic": "Gombe",
         "count": 1
       }
     ],
     "averageSentiment": "neutral"
   },
   "30day": {
-    "articleCount": 11,
+    "articleCount": 6,
     "sentimentBreakdown": {
-      "neutral": 7,
-      "bearish": 2,
+      "neutral": 4,
       "bullish": 2
     },
     "topTopics": [
       {
-        "topic": "affordable housing",
-        "count": 3
-      },
-      {
-        "topic": "interest rates",
-        "count": 3
+        "topic": "political donations",
+        "count": 1
       },
       {
         "topic": "infrastructure",
-        "count": 3
+        "count": 1
       },
       {
-        "topic": "mortgage",
-        "count": 2
+        "topic": "public‑private partnership",
+        "count": 1
       },
       {
-        "topic": "consumer confidence",
+        "topic": "automotive industry",
+        "count": 1
+      },
+      {
+        "topic": "Gombe",
         "count": 1
       }
     ],
     "averageSentiment": "neutral"
   },
   "90day": {
-    "articleCount": 11,
+    "articleCount": 6,
     "sentimentBreakdown": {
-      "neutral": 7,
-      "bearish": 2,
+      "neutral": 4,
       "bullish": 2
     },
     "topTopics": [
       {
-        "topic": "affordable housing",
-        "count": 3
-      },
-      {
-        "topic": "interest rates",
-        "count": 3
+        "topic": "political donations",
+        "count": 1
       },
       {
         "topic": "infrastructure",
-        "count": 3
+        "count": 1
       },
       {
-        "topic": "mortgage",
-        "count": 2
+        "topic": "public‑private partnership",
+        "count": 1
       },
       {
-        "topic": "consumer confidence",
+        "topic": "automotive industry",
+        "count": 1
+      },
+      {
+        "topic": "Gombe",
         "count": 1
       }
     ],

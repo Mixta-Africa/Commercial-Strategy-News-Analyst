@@ -5393,6 +5393,37 @@
           "count": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "articleCount": 5,
+      "sentimentBreakdown": {
+        "neutral": 4,
+        "bullish": 1
+      },
+      "averageSentiment": "neutral",
+      "topTopics": [
+        {
+          "topic": "compliance",
+          "count": 2
+        },
+        {
+          "topic": "real-estate-regulation",
+          "count": 1
+        },
+        {
+          "topic": "NRERA",
+          "count": 1
+        },
+        {
+          "topic": "housing-market",
+          "count": 1
+        },
+        {
+          "topic": "investment",
+          "count": 1
+        }
+      ]
     }
   ]
 }

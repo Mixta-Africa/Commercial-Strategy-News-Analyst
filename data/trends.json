@@ -1,90 +1,93 @@
 {
   "7day": {
-    "articleCount": 5,
+    "articleCount": 15,
     "sentimentBreakdown": {
-      "neutral": 4,
-      "bullish": 1
+      "bullish": 4,
+      "neutral": 10,
+      "bearish": 1
     },
     "topTopics": [
       {
-        "topic": "compliance",
+        "topic": "Ikoyi",
+        "count": 4
+      },
+      {
+        "topic": "luxury real estate",
         "count": 2
       },
       {
-        "topic": "real-estate-regulation",
-        "count": 1
+        "topic": "Eko Atlantic",
+        "count": 2
       },
       {
-        "topic": "NRERA",
-        "count": 1
+        "topic": "Victoria Island",
+        "count": 2
       },
       {
-        "topic": "housing-market",
-        "count": 1
-      },
-      {
-        "topic": "investment",
-        "count": 1
+        "topic": "housing deficit",
+        "count": 2
       }
     ],
     "averageSentiment": "neutral"
   },
   "30day": {
-    "articleCount": 5,
+    "articleCount": 15,
     "sentimentBreakdown": {
-      "neutral": 4,
-      "bullish": 1
+      "bullish": 4,
+      "neutral": 10,
+      "bearish": 1
     },
     "topTopics": [
       {
-        "topic": "compliance",
+        "topic": "Ikoyi",
+        "count": 4
+      },
+      {
+        "topic": "luxury real estate",
         "count": 2
       },
       {
-        "topic": "real-estate-regulation",
-        "count": 1
+        "topic": "Eko Atlantic",
+        "count": 2
       },
       {
-        "topic": "NRERA",
-        "count": 1
+        "topic": "Victoria Island",
+        "count": 2
       },
       {
-        "topic": "housing-market",
-        "count": 1
-      },
-      {
-        "topic": "investment",
-        "count": 1
+        "topic": "housing deficit",
+        "count": 2
       }
     ],
     "averageSentiment": "neutral"
   },
   "90day": {
-    "articleCount": 5,
+    "articleCount": 15,
     "sentimentBreakdown": {
-      "neutral": 4,
-      "bullish": 1
+      "bullish": 4,
+      "neutral": 10,
+      "bearish": 1
     },
     "topTopics": [
       {
-        "topic": "compliance",
+        "topic": "Ikoyi",
+        "count": 4
+      },
+      {
+        "topic": "luxury real estate",
         "count": 2
       },
       {
-        "topic": "real-estate-regulation",
-        "count": 1
+        "topic": "Eko Atlantic",
+        "count": 2
       },
       {
-        "topic": "NRERA",
-        "count": 1
+        "topic": "Victoria Island",
+        "count": 2
       },
       {
-        "topic": "housing-market",
-        "count": 1
-      },
-      {
-        "topic": "investment",
-        "count": 1
+        "topic": "housing deficit",
+        "count": 2
       }
     ],
     "averageSentiment": "neutral"

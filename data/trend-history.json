@@ -5424,6 +5424,38 @@
           "count": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "articleCount": 15,
+      "sentimentBreakdown": {
+        "bullish": 4,
+        "neutral": 10,
+        "bearish": 1
+      },
+      "averageSentiment": "neutral",
+      "topTopics": [
+        {
+          "topic": "Ikoyi",
+          "count": 4
+        },
+        {
+          "topic": "luxury real estate",
+          "count": 2
+        },
+        {
+          "topic": "Eko Atlantic",
+          "count": 2
+        },
+        {
+          "topic": "Victoria Island",
+          "count": 2
+        },
+        {
+          "topic": "housing deficit",
+          "count": 2
+        }
+      ]
     }
   ]
 }

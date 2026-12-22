@@ -1,93 +1,93 @@
 {
   "7day": {
-    "articleCount": 15,
+    "articleCount": 12,
     "sentimentBreakdown": {
-      "bullish": 4,
-      "neutral": 10,
+      "neutral": 8,
+      "bullish": 3,
       "bearish": 1
     },
     "topTopics": [
       {
-        "topic": "Ikoyi",
-        "count": 4
-      },
-      {
-        "topic": "luxury real estate",
+        "topic": "regulation",
         "count": 2
       },
       {
-        "topic": "Eko Atlantic",
-        "count": 2
+        "topic": "land-use",
+        "count": 1
       },
       {
-        "topic": "Victoria Island",
-        "count": 2
+        "topic": "encroachment",
+        "count": 1
       },
       {
-        "topic": "housing deficit",
-        "count": 2
+        "topic": "government policy",
+        "count": 1
+      },
+      {
+        "topic": "FRIN",
+        "count": 1
       }
     ],
     "averageSentiment": "neutral"
   },
   "30day": {
-    "articleCount": 15,
+    "articleCount": 12,
     "sentimentBreakdown": {
-      "bullish": 4,
-      "neutral": 10,
+      "neutral": 8,
+      "bullish": 3,
       "bearish": 1
     },
     "topTopics": [
       {
-        "topic": "Ikoyi",
-        "count": 4
-      },
-      {
-        "topic": "luxury real estate",
+        "topic": "regulation",
         "count": 2
       },
       {
-        "topic": "Eko Atlantic",
-        "count": 2
+        "topic": "land-use",
+        "count": 1
       },
       {
-        "topic": "Victoria Island",
-        "count": 2
+        "topic": "encroachment",
+        "count": 1
       },
       {
-        "topic": "housing deficit",
-        "count": 2
+        "topic": "government policy",
+        "count": 1
+      },
+      {
+        "topic": "FRIN",
+        "count": 1
       }
     ],
     "averageSentiment": "neutral"
   },
   "90day": {
-    "articleCount": 15,
+    "articleCount": 12,
     "sentimentBreakdown": {
-      "bullish": 4,
-      "neutral": 10,
+      "neutral": 8,
+      "bullish": 3,
       "bearish": 1
     },
     "topTopics": [
       {
-        "topic": "Ikoyi",
-        "count": 4
-      },
-      {
-        "topic": "luxury real estate",
+        "topic": "regulation",
         "count": 2
       },
       {
-        "topic": "Eko Atlantic",
-        "count": 2
+        "topic": "land-use",
+        "count": 1
       },
       {
-        "topic": "Victoria Island",
-        "count": 2
+        "topic": "encroachment",
+        "count": 1
       },
       {
-        "topic": "housing deficit",
-        "count": 2
+        "topic": "government policy",
+        "count": 1
+      },
+      {
+        "topic": "FRIN",
+        "count": 1
       }
     ],
     "averageSentiment": "neutral"

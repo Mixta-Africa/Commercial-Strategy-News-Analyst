@@ -5456,6 +5456,38 @@
           "count": 2
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "articleCount": 12,
+      "sentimentBreakdown": {
+        "neutral": 8,
+        "bullish": 3,
+        "bearish": 1
+      },
+      "averageSentiment": "neutral",
+      "topTopics": [
+        {
+          "topic": "regulation",
+          "count": 2
+        },
+        {
+          "topic": "land-use",
+          "count": 1
+        },
+        {
+          "topic": "encroachment",
+          "count": 1
+        },
+        {
+          "topic": "government policy",
+          "count": 1
+        },
+        {
+          "topic": "FRIN",
+          "count": 1
+        }
+      ]
     }
   ]
 }

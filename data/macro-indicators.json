@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "fetchedAt": "2026-12-20T12:59:44.829Z",
-  "lastRunAt": "2026-12-21T16:34:59.159Z",
+  "lastRunAt": "2026-12-22T14:46:15.693Z",
   "world_bank": {
     "gdp_growth": {
       "value": 4.01,
@@ -37,10 +37,10 @@
     "fetchedAt": "2026-12-20T12:59:44.829Z"
   },
   "cbn_exchange_rate": {
-    "rate": 1384.26,
+    "rate": 1387.06,
     "source": "open.er-api.com (mid-market)",
-    "asOf": "Mon, 21 Dec 2026 00:02:31 +0000",
-    "fetchedAt": "2026-12-21T16:34:59.159Z"
+    "asOf": "Tue, 22 Dec 2026 00:02:31 +0000",
+    "fetchedAt": "2026-12-22T14:46:15.693Z"
   },
   "nbs_manual": null,
   "status": {
@@ -58,12 +58,12 @@
     },
     "fx": {
       "ok": true,
-      "at": "2026-12-21T16:34:59.159Z",
+      "at": "2026-12-22T14:46:15.693Z",
       "errors": []
     },
     "nbs_manual": {
       "ok": false,
-      "at": "2026-12-21T16:34:59.159Z",
+      "at": "2026-12-22T14:46:15.693Z",
       "errors": [
         "401: Request failed with status code 401"
       ]

@@ -1,93 +1,90 @@
 {
   "7day": {
-    "articleCount": 12,
+    "articleCount": 15,
     "sentimentBreakdown": {
-      "neutral": 8,
-      "bullish": 3,
-      "bearish": 1
+      "neutral": 12,
+      "bullish": 3
     },
     "topTopics": [
       {
-        "topic": "regulation",
+        "topic": "affordable housing",
+        "count": 5
+      },
+      {
+        "topic": "financing",
         "count": 2
       },
       {
-        "topic": "land-use",
-        "count": 1
+        "topic": "housing",
+        "count": 2
       },
       {
-        "topic": "encroachment",
-        "count": 1
+        "topic": "infrastructure",
+        "count": 2
       },
       {
-        "topic": "government policy",
-        "count": 1
-      },
-      {
-        "topic": "FRIN",
-        "count": 1
+        "topic": "construction",
+        "count": 2
       }
     ],
     "averageSentiment": "neutral"
   },
   "30day": {
-    "articleCount": 12,
+    "articleCount": 15,
     "sentimentBreakdown": {
-      "neutral": 8,
-      "bullish": 3,
-      "bearish": 1
+      "neutral": 12,
+      "bullish": 3
     },
     "topTopics": [
       {
-        "topic": "regulation",
+        "topic": "affordable housing",
+        "count": 5
+      },
+      {
+        "topic": "financing",
         "count": 2
       },
       {
-        "topic": "land-use",
-        "count": 1
+        "topic": "housing",
+        "count": 2
       },
       {
-        "topic": "encroachment",
-        "count": 1
+        "topic": "infrastructure",
+        "count": 2
       },
       {
-        "topic": "government policy",
-        "count": 1
-      },
-      {
-        "topic": "FRIN",
-        "count": 1
+        "topic": "construction",
+        "count": 2
       }
     ],
     "averageSentiment": "neutral"
   },
   "90day": {
-    "articleCount": 12,
+    "articleCount": 15,
     "sentimentBreakdown": {
-      "neutral": 8,
-      "bullish": 3,
-      "bearish": 1
+      "neutral": 12,
+      "bullish": 3
     },
     "topTopics": [
       {
-        "topic": "regulation",
+        "topic": "affordable housing",
+        "count": 5
+      },
+      {
+        "topic": "financing",
         "count": 2
       },
       {
-        "topic": "land-use",
-        "count": 1
+        "topic": "housing",
+        "count": 2
       },
       {
-        "topic": "encroachment",
-        "count": 1
+        "topic": "infrastructure",
+        "count": 2
       },
       {
-        "topic": "government policy",
-        "count": 1
-      },
-      {
-        "topic": "FRIN",
-        "count": 1
+        "topic": "construction",
+        "count": 2
       }
     ],
     "averageSentiment": "neutral"

@@ -5519,6 +5519,38 @@
           "count": 2
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "articleCount": 7,
+      "sentimentBreakdown": {
+        "bullish": 2,
+        "bearish": 1,
+        "neutral": 4
+      },
+      "averageSentiment": "neutral",
+      "topTopics": [
+        {
+          "topic": "housing-demand",
+          "count": 2
+        },
+        {
+          "topic": "affordable housing",
+          "count": 1
+        },
+        {
+          "topic": "housing deficit",
+          "count": 1
+        },
+        {
+          "topic": "construction",
+          "count": 1
+        },
+        {
+          "topic": "government policy",
+          "count": 1
+        }
+      ]
     }
   ]
 }

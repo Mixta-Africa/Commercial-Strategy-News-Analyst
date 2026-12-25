@@ -1,92 +1,89 @@
 {
   "7day": {
-    "articleCount": 7,
+    "articleCount": 9,
     "sentimentBreakdown": {
-      "bullish": 2,
-      "bearish": 1,
-      "neutral": 4
+      "neutral": 7,
+      "bullish": 2
     },
     "topTopics": [
       {
-        "topic": "housing-demand",
-        "count": 2
-      },
-      {
-        "topic": "affordable housing",
+        "topic": "price-drop",
         "count": 1
       },
       {
-        "topic": "housing deficit",
+        "topic": "investor-shift",
         "count": 1
       },
       {
-        "topic": "construction",
+        "topic": "foreign-exchange-stability",
         "count": 1
       },
       {
-        "topic": "government policy",
+        "topic": "manufacturing",
+        "count": 1
+      },
+      {
+        "topic": "trading",
         "count": 1
       }
     ],
     "averageSentiment": "neutral"
   },
   "30day": {
-    "articleCount": 7,
+    "articleCount": 9,
     "sentimentBreakdown": {
-      "bullish": 2,
-      "bearish": 1,
-      "neutral": 4
+      "neutral": 7,
+      "bullish": 2
     },
     "topTopics": [
       {
-        "topic": "housing-demand",
-        "count": 2
-      },
-      {
-        "topic": "affordable housing",
+        "topic": "price-drop",
         "count": 1
       },
       {
-        "topic": "housing deficit",
+        "topic": "investor-shift",
         "count": 1
       },
       {
-        "topic": "construction",
+        "topic": "foreign-exchange-stability",
         "count": 1
       },
       {
-        "topic": "government policy",
+        "topic": "manufacturing",
+        "count": 1
+      },
+      {
+        "topic": "trading",
         "count": 1
       }
     ],
     "averageSentiment": "neutral"
   },
   "90day": {
-    "articleCount": 7,
+    "articleCount": 9,
     "sentimentBreakdown": {
-      "bullish": 2,
-      "bearish": 1,
-      "neutral": 4
+      "neutral": 7,
+      "bullish": 2
     },
     "topTopics": [
       {
-        "topic": "housing-demand",
-        "count": 2
-      },
-      {
-        "topic": "affordable housing",
+        "topic": "price-drop",
         "count": 1
       },
       {
-        "topic": "housing deficit",
+        "topic": "investor-shift",
         "count": 1
       },
       {
-        "topic": "construction",
+        "topic": "foreign-exchange-stability",
         "count": 1
       },
       {
-        "topic": "government policy",
+        "topic": "manufacturing",
+        "count": 1
+      },
+      {
+        "topic": "trading",
         "count": 1
       }
     ],

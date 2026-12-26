@@ -1,89 +1,86 @@
 {
   "7day": {
-    "articleCount": 9,
+    "articleCount": 4,
     "sentimentBreakdown": {
-      "neutral": 7,
-      "bullish": 2
+      "neutral": 4
     },
     "topTopics": [
       {
-        "topic": "price-drop",
+        "topic": "tenancy bill",
         "count": 1
       },
       {
-        "topic": "investor-shift",
+        "topic": "rent regulation",
         "count": 1
       },
       {
-        "topic": "foreign-exchange-stability",
+        "topic": "landlord-tenant",
         "count": 1
       },
       {
-        "topic": "manufacturing",
+        "topic": "Lagos real estate",
         "count": 1
       },
       {
-        "topic": "trading",
+        "topic": "enforcement",
         "count": 1
       }
     ],
     "averageSentiment": "neutral"
   },
   "30day": {
-    "articleCount": 9,
+    "articleCount": 4,
     "sentimentBreakdown": {
-      "neutral": 7,
-      "bullish": 2
+      "neutral": 4
     },
     "topTopics": [
       {
-        "topic": "price-drop",
+        "topic": "tenancy bill",
         "count": 1
       },
       {
-        "topic": "investor-shift",
+        "topic": "rent regulation",
         "count": 1
       },
       {
-        "topic": "foreign-exchange-stability",
+        "topic": "landlord-tenant",
         "count": 1
       },
       {
-        "topic": "manufacturing",
+        "topic": "Lagos real estate",
         "count": 1
       },
       {
-        "topic": "trading",
+        "topic": "enforcement",
         "count": 1
       }
     ],
     "averageSentiment": "neutral"
   },
   "90day": {
-    "articleCount": 9,
+    "articleCount": 4,
     "sentimentBreakdown": {
-      "neutral": 7,
-      "bullish": 2
+      "neutral": 4
     },
     "topTopics": [
       {
-        "topic": "price-drop",
+        "topic": "tenancy bill",
         "count": 1
       },
       {
-        "topic": "investor-shift",
+        "topic": "rent regulation",
         "count": 1
       },
       {
-        "topic": "foreign-exchange-stability",
+        "topic": "landlord-tenant",
         "count": 1
       },
       {
-        "topic": "manufacturing",
+        "topic": "Lagos real estate",
         "count": 1
       },
       {
-        "topic": "trading",
+        "topic": "enforcement",
         "count": 1
       }
     ],

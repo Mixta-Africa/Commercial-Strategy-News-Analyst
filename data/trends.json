@@ -1,86 +1,89 @@
 {
   "7day": {
-    "articleCount": 4,
+    "articleCount": 6,
     "sentimentBreakdown": {
+      "bullish": 2,
       "neutral": 4
     },
     "topTopics": [
       {
-        "topic": "tenancy bill",
-        "count": 1
-      },
-      {
-        "topic": "rent regulation",
-        "count": 1
-      },
-      {
-        "topic": "landlord-tenant",
-        "count": 1
-      },
-      {
         "topic": "Lagos real estate",
+        "count": 3
+      },
+      {
+        "topic": "developer ranking",
         "count": 1
       },
       {
-        "topic": "enforcement",
+        "topic": "completed homes",
+        "count": 1
+      },
+      {
+        "topic": "Mixta Africa",
+        "count": 1
+      },
+      {
+        "topic": "Fortren & Company",
         "count": 1
       }
     ],
     "averageSentiment": "neutral"
   },
   "30day": {
-    "articleCount": 4,
+    "articleCount": 6,
     "sentimentBreakdown": {
+      "bullish": 2,
       "neutral": 4
     },
     "topTopics": [
       {
-        "topic": "tenancy bill",
-        "count": 1
-      },
-      {
-        "topic": "rent regulation",
-        "count": 1
-      },
-      {
-        "topic": "landlord-tenant",
-        "count": 1
-      },
-      {
         "topic": "Lagos real estate",
+        "count": 3
+      },
+      {
+        "topic": "developer ranking",
         "count": 1
       },
       {
-        "topic": "enforcement",
+        "topic": "completed homes",
+        "count": 1
+      },
+      {
+        "topic": "Mixta Africa",
+        "count": 1
+      },
+      {
+        "topic": "Fortren & Company",
         "count": 1
       }
     ],
     "averageSentiment": "neutral"
   },
   "90day": {
-    "articleCount": 4,
+    "articleCount": 6,
     "sentimentBreakdown": {
+      "bullish": 2,
       "neutral": 4
     },
     "topTopics": [
       {
-        "topic": "tenancy bill",
-        "count": 1
-      },
-      {
-        "topic": "rent regulation",
-        "count": 1
-      },
-      {
-        "topic": "landlord-tenant",
-        "count": 1
-      },
-      {
         "topic": "Lagos real estate",
+        "count": 3
+      },
+      {
+        "topic": "developer ranking",
         "count": 1
       },
       {
-        "topic": "enforcement",
+        "topic": "completed homes",
+        "count": 1
+      },
+      {
+        "topic": "Mixta Africa",
+        "count": 1
+      },
+      {
+        "topic": "Fortren & Company",
         "count": 1
       }
     ],

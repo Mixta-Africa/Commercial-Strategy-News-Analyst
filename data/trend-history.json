@@ -5612,6 +5612,37 @@
           "count": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "articleCount": 6,
+      "sentimentBreakdown": {
+        "bullish": 2,
+        "neutral": 4
+      },
+      "averageSentiment": "neutral",
+      "topTopics": [
+        {
+          "topic": "Lagos real estate",
+          "count": 3
+        },
+        {
+          "topic": "developer ranking",
+          "count": 1
+        },
+        {
+          "topic": "completed homes",
+          "count": 1
+        },
+        {
+          "topic": "Mixta Africa",
+          "count": 1
+        },
+        {
+          "topic": "Fortren & Company",
+          "count": 1
+        }
+      ]
     }
   ]
 }

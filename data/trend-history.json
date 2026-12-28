@@ -5643,6 +5643,38 @@
           "count": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "articleCount": 15,
+      "sentimentBreakdown": {
+        "neutral": 9,
+        "bullish": 3,
+        "bearish": 3
+      },
+      "averageSentiment": "neutral",
+      "topTopics": [
+        {
+          "topic": "Lagos real estate",
+          "count": 2
+        },
+        {
+          "topic": "awards",
+          "count": 2
+        },
+        {
+          "topic": "celebrity",
+          "count": 1
+        },
+        {
+          "topic": "property",
+          "count": 1
+        },
+        {
+          "topic": "Nollywood",
+          "count": 1
+        }
+      ]
     }
   ]
 }

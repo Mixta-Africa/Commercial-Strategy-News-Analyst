@@ -5707,6 +5707,38 @@
           "count": 1
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "articleCount": 5,
+      "sentimentBreakdown": {
+        "neutral": 3,
+        "bearish": 1,
+        "bullish": 1
+      },
+      "averageSentiment": "neutral",
+      "topTopics": [
+        {
+          "topic": "land grabbers",
+          "count": 1
+        },
+        {
+          "topic": "title security",
+          "count": 1
+        },
+        {
+          "topic": "affordable housing",
+          "count": 1
+        },
+        {
+          "topic": "Ogun State",
+          "count": 1
+        },
+        {
+          "topic": "Affordable Housing",
+          "count": 1
+        }
+      ]
     }
   ]
 }

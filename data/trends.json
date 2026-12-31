@@ -1,92 +1,92 @@
 {
   "7day": {
-    "articleCount": 5,
+    "articleCount": 10,
     "sentimentBreakdown": {
-      "neutral": 3,
-      "bearish": 1,
-      "bullish": 1
+      "neutral": 6,
+      "bullish": 1,
+      "bearish": 3
     },
     "topTopics": [
       {
-        "topic": "land grabbers",
+        "topic": "privacy",
         "count": 1
       },
       {
-        "topic": "title security",
+        "topic": "data",
         "count": 1
       },
       {
-        "topic": "affordable housing",
+        "topic": "advertising",
         "count": 1
       },
       {
-        "topic": "Ogun State",
+        "topic": "opt-out",
         "count": 1
       },
       {
-        "topic": "Affordable Housing",
+        "topic": "AIHS 2027",
         "count": 1
       }
     ],
     "averageSentiment": "neutral"
   },
   "30day": {
-    "articleCount": 5,
+    "articleCount": 10,
     "sentimentBreakdown": {
-      "neutral": 3,
-      "bearish": 1,
-      "bullish": 1
+      "neutral": 6,
+      "bullish": 1,
+      "bearish": 3
     },
     "topTopics": [
       {
-        "topic": "land grabbers",
+        "topic": "privacy",
         "count": 1
       },
       {
-        "topic": "title security",
+        "topic": "data",
         "count": 1
       },
       {
-        "topic": "affordable housing",
+        "topic": "advertising",
         "count": 1
       },
       {
-        "topic": "Ogun State",
+        "topic": "opt-out",
         "count": 1
       },
       {
-        "topic": "Affordable Housing",
+        "topic": "AIHS 2027",
         "count": 1
       }
     ],
     "averageSentiment": "neutral"
   },
   "90day": {
-    "articleCount": 5,
+    "articleCount": 10,
     "sentimentBreakdown": {
-      "neutral": 3,
-      "bearish": 1,
-      "bullish": 1
+      "neutral": 6,
+      "bullish": 1,
+      "bearish": 3
     },
     "topTopics": [
       {
-        "topic": "land grabbers",
+        "topic": "privacy",
         "count": 1
       },
       {
-        "topic": "title security",
+        "topic": "data",
         "count": 1
       },
       {
-        "topic": "affordable housing",
+        "topic": "advertising",
         "count": 1
       },
       {
-        "topic": "Ogun State",
+        "topic": "opt-out",
         "count": 1
       },
       {
-        "topic": "Affordable Housing",
+        "topic": "AIHS 2027",
         "count": 1
       }
     ],

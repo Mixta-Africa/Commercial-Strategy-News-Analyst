@@ -5771,6 +5771,38 @@
           "count": 1
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "articleCount": 11,
+      "sentimentBreakdown": {
+        "bullish": 3,
+        "neutral": 6,
+        "bearish": 2
+      },
+      "averageSentiment": "neutral",
+      "topTopics": [
+        {
+          "topic": "affordable housing",
+          "count": 3
+        },
+        {
+          "topic": "data privacy",
+          "count": 2
+        },
+        {
+          "topic": "thin content",
+          "count": 2
+        },
+        {
+          "topic": "land acquisition",
+          "count": 1
+        },
+        {
+          "topic": "flexible payment",
+          "count": 1
+        }
+      ]
     }
   ]
 }
